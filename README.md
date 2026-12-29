@@ -4,11 +4,12 @@ Prototype d'un site sur l'histoire des communes de France et la mémoire de leur
 
 - `index.html` : la page et sa mise en forme
 - `app.js` : carte, recherche, époques, son, lecture des noms
-- `monde.js` : le paysage animé en 3D
+- `gravure.js` : animation de l'illustration (ciel, vent, rivière, fumées, nuit)
+- `decor.webp`, `ciel.webp`, `masques.png`, `lumieres.png` : l'illustration et ses calques
 - `photo.js` : relevé d'un monument aux morts à partir de photos
 - `france.json` : contours et 8 685 communes
 
-Les noms du recueillement sont fictifs. Les paysages sont générés et ne reconstituent pas les lieux.
+Les noms du recueillement sont fictifs. L'illustration ne représente pas un lieu réel.
 
 Pour l'essayer sur son ordinateur : `python -m http.server`, puis ouvrir http://localhost:8000
 
@@ -16,4 +17,4 @@ Pour l'essayer sur son ordinateur : `python -m http.server`, puis ouvrir http://
 
 - Communes : [GeoNames](https://www.geonames.org/), licence CC BY 4.0
 - Contours : [Natural Earth](https://www.naturalearthdata.com/), domaine public
-- 3D : [three.js](https://threejs.org/), licence MIT
+- Polices : Cormorant Garamond et Source Sans 3, licence SIL Open Font
