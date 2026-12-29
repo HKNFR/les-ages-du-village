@@ -1,7 +1,7 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12292152';
-import { preparerPhoto } from './photo.js?v=12292152';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12292152';
+import { creerGravure } from './gravure.js?v=12292158';
+import { preparerPhoto } from './photo.js?v=12292158';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12292158';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'Le soir tombe sur les moissons. On attend des nouvelles de Paris.'],
@@ -37,7 +37,7 @@ let mode = 'france', intention = 0, epoque = 6, fige = matchMedia('(prefers-redu
 let qual = Math.min(devicePixelRatio, 2); const taille = () => { if (mode === 'village') { decor.bas = $('panneau').offsetHeight; decor.haut = 58; } decor.taille($('scene').clientWidth, $('scene').clientHeight, qual); }; addEventListener('resize', taille); taille();
 addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; px.y = e.clientY / innerHeight * 2 - 1; });
 
-function choisirEpoque(i, sec) { epoque = i; decor.aller(i, sec); $('epoque').textContent = EPOQUES[i][1]; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0 || i === 4); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', k === i)); $('lire').hidden = i < 3; $('ph-ouvrir2').hidden = i !== 5; faits(); regler(); taille(); }
+function choisirEpoque(i, sec) { epoque = i; decor.aller(i, sec); $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0 || i === 4); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', k === i)); $('lire').hidden = i < 3; $('ph-ouvrir2').hidden = i !== 5; document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3))); faits(); regler(); taille(); }
 $('dates').innerHTML = EPOQUES.map((e) => `<button type="button">${e[0]}</button>`).join(''); [...$('dates').children].forEach((d, i) => d.onclick = () => choisirEpoque(i));
 const jour = (n, sec) => { epoque = n ? 7 : 6; decor.aller(epoque, sec); document.body.classList.toggle('nuit', !!n); nommerB($('bascule'), n ? 'Revenir au jour' : 'Faire tomber la nuit'); soir = 1e9; regler(); };
 $('bascule').onclick = () => jour(epoque === 6);
@@ -52,6 +52,7 @@ function accueil(m) {
   setTimeout(() => { mode = 'france'; $('village').hidden = true; document.body.classList.remove('dedans'); decor.bas = 0; scrollTo(0, 0); taille(); jour(0, true); if (m !== undefined) viser(m); $('voile').classList.remove('on'); }, 800);
 }
 $('retour').onclick = $('marque').onclick = () => accueil();
+document.querySelectorAll('[data-v]').forEach((o) => o.onclick = () => { const m = +o.dataset.v; if (mode !== 'village') return; if (m === 2) return accueil(2); choisirEpoque(m ? 3 : 0); });
 const MODES = [['Nom d\'un village ou d\'une ville', 'Entrer'], ['Nom de la commune à honorer', 'Se recueillir'], ['Nom d\'un disparu ou d\'un combattant', 'Rechercher']];
 function viser(i) { intention = i; document.querySelectorAll('[data-m]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.m === i)); $('nom').placeholder = MODES[i][0]; $('nom').setAttribute('aria-label', MODES[i][0]); $('aller').textContent = MODES[i][1]; $('nom').value = ''; $('choix').textContent = i === 2 ? 'Cette recherche ouvrira avec les premiers dépôts des familles.' : ''; }
 document.querySelectorAll('[data-m]').forEach((o) => o.onclick = () => { const m = +o.dataset.m; viser(m); if (mode === 'france') $('nom').focus({ preventScroll: true }); }); viser(0);
