@@ -1,7 +1,7 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12292253';
-import { preparerPhoto } from './photo.js?v=12292253';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12292253';
+import { creerGravure } from './gravure.js?v=12292300';
+import { preparerPhoto } from './photo.js?v=12292300';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12292300';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -10,7 +10,7 @@ const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySe
   ['1944', 'L\'Occupation, avant le couvre-feu', 'La nuit tombe. Devant la boutique, on se presse. Une seule fenêtre restera allumée.'],
   ['2026', 'Aujourd\'hui', 'Même colline, même rivière, même vent. À vous de raconter la suite.'],
 ];
-EPOQUES[11] = ['1946', 'Les noms ajoutés', 'La paix est revenue. Sous les noms de la Grande Guerre, on en grave de nouveaux.'];
+EPOQUES[11] = ['1946', 'Les noms ajoutés', 'La paix est revenue, avec de nouveaux noms à graver. Les chiens de guerre aussi sont là.'];
 const ORDRE = [0, 1, 2, 3, 4, 11, 5], LUS = { 3: [1], 11: [2], 5: [0, 3, 4, 5] }; // ordre des dates, et guerres que l'on lit à chacune
 let decor; try { decor = await creerGravure($('vue'), $('calque')); } catch (e) { console.warn(e); document.body.classList.add('fixe'); decor = { aller() {}, taille() {}, image() {} }; }
 const { villes, terre } = await (await fetch('./france.json?v=12292152')).json(), X = (lo) => (lo - 2.6) * 7.0, Z = (la) => -(la - 46.5) * 10.1;
@@ -42,6 +42,7 @@ addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; 
 let tombee = 0;
 function choisirEpoque(i, sec) { epoque = i; clearTimeout(tombee); decor.aller(i === 4 ? 8 : i === 2 ? 9 : i === 1 ? 10 : i, sec);
   if (i === 1) tombee = setTimeout(() => { decor.aller(1); $('recit').textContent = 'Le soir tombe. Personne ne sait encore que tout va changer.'; }, 10000); // 1789 : la moisson, puis le soir
+  if (i === 11) tombee = setTimeout(() => decor.aller(12), 6000); // 1946 : la pierre, puis ceux qui se souviennent
   if (i === 4) tombee = setTimeout(() => { decor.aller(4); document.body.classList.add('nuit'); }, 8000); // 1944 : le jour, puis la nuit
   if (i === 2) { glas(); tombee = setTimeout(() => { decor.aller(2); $('recit').textContent = 'Les cheminées ne fument plus. Les hommes sont partis.'; }, 11000); } // 1914 : le départ, puis le village vidé
   $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', ORDRE[k] === i)); $('lire').hidden = !LUS[i]; $('lire').textContent = i === 5 ? 'Les autres guerres' : 'Lire les noms'; $('ph-ouvrir2').hidden = i !== 5; document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3 || i === 11))); faits(); regler(); taille(); }
