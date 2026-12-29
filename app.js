@@ -1,10 +1,10 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12292240';
-import { preparerPhoto } from './photo.js?v=12292240';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12292240';
+import { creerGravure } from './gravure.js?v=12292248';
+import { preparerPhoto } from './photo.js?v=12292248';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12292248';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
-  ['1789', 'La veille de la Révolution', 'Le soir tombe sur les moissons. On attend des nouvelles de Paris.'],
+  ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
   ['1914', 'Août, le départ', 'Le tocsin a sonné. Les hommes partent, le village les regarde s\'éloigner.'],
   ['1920', 'Le monument', 'Tout le village est là, autour de ses morts. On lit les noms, un par un.'],
   ['1944', 'L\'Occupation, avant le couvre-feu', 'La nuit tombe. Devant la boutique, on se presse. Une seule fenêtre restera allumée.'],
@@ -38,7 +38,8 @@ let qual = Math.min(devicePixelRatio, 2); const taille = () => { if (mode === 'v
 addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; px.y = e.clientY / innerHeight * 2 - 1; });
 
 let tombee = 0;
-function choisirEpoque(i, sec) { epoque = i; clearTimeout(tombee); decor.aller(i === 4 ? 8 : i === 2 ? 9 : i, sec);
+function choisirEpoque(i, sec) { epoque = i; clearTimeout(tombee); decor.aller(i === 4 ? 8 : i === 2 ? 9 : i === 1 ? 10 : i, sec);
+  if (i === 1) tombee = setTimeout(() => { decor.aller(1); $('recit').textContent = 'Le soir tombe. Personne ne sait encore que tout va changer.'; }, 10000); // 1789 : la moisson, puis le soir
   if (i === 4) tombee = setTimeout(() => { decor.aller(4); document.body.classList.add('nuit'); }, 8000); // 1944 : le jour, puis la nuit
   if (i === 2) { glas(); tombee = setTimeout(() => { decor.aller(2); $('recit').textContent = 'Les cheminées ne fument plus. Les hommes sont partis.'; }, 11000); } // 1914 : le départ, puis le village vidé
   $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', k === i)); $('lire').hidden = i < 3; $('ph-ouvrir2').hidden = i !== 5; document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3))); faits(); regler(); taille(); }
