@@ -2,26 +2,31 @@
 export const L = 1344, Ht = 756; // dimensions de repère de l'illustration
 const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
 const FS = `precision highp float;
-uniform sampler2D decor,masques,lumieres,ciel;uniform vec2 res;uniform vec4 cadre;uniform vec2 regard;uniform float t,nuit,brume,couleur,chaud,fen,seule,portrait,voile;
+uniform sampler2D decorA,masquesA,lumieresA,decorB,masquesB,lumieresB,ciel;uniform float fondu;float K;uniform vec2 res;uniform vec4 cadre;uniform vec2 regard;uniform float t,nuit,brume,couleur,chaud,fen,seule,portrait,voile;
 float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
 float fbm(vec2 p){float a=.5,s=0.;for(int k=0;k<5;k++){s+=a*vn(p);p=mat2(1.6,1.2,-1.2,1.6)*p+7.3;a*=.5;}return s;}
+vec4 D(vec2 p){return K<.002?texture2D(decorA,p):K>.998?texture2D(decorB,p):mix(texture2D(decorA,p),texture2D(decorB,p),K);}
+vec4 M(vec2 p){return mix(texture2D(masquesA,p),texture2D(masquesB,p),K);}
+vec4 Lu(vec2 p){return mix(texture2D(lumieresA,p),texture2D(lumieresB,p),K);}
 void main(){
   vec2 px=vec2(gl_FragCoord.x,res.y-gl_FragCoord.y);vec2 I=(px-cadre.xy)/cadre.z; // coordonnées de l'illustration
   float prof=smoothstep(180.,720.,I.y);I+=regard*(prof-.45)*9.;
+  // l'aquarelle se répand depuis la colline
+  float av=fbm(I*.011)*.55+fbm(I*.05)*.12+distance(I,vec2(700.,330.))/1500.;K=smoothstep(av-.09,av+.09,fondu*1.32-.10);
   vec2 uv=I/vec2(1344.,756.);vec2 cu=clamp(uv,.002,.998);
   vec3 pap=vec3(.945,.905,.822)-.05*fbm(I*.012+3.)-.03*fbm(I*vec2(.7,.6));
   float dedans=smoothstep(43.,49.,I.x)*smoothstep(1301.,1295.,I.x)*smoothstep(37.,43.,I.y)*smoothstep(719.,713.,I.y);
-  vec4 m=texture2D(masques,cu);float eau=m.b*(1.-smoothstep(.35,.7,m.g));
+  vec4 m=M(cu);float eau=m.b*(1.-smoothstep(.35,.7,m.g));
   float g=vn(I*.006+vec2(-t*.42,t*.05)),fr=vn(I*.05+vec2(-t*1.6,t*.7))-.5;
   vec2 dep=vec2((pow(g,1.6)*6.5-1.6)+fr*2.4,fr*1.3)*m.g;
   vec2 o=vec2(vn(I*vec2(.05,.22)+vec2(t*1.5,-t*.2)),vn(I*vec2(.045,.2)+vec2(t*1.1+9.,t*.3)))-.5;dep+=o*vec2(9.,3.)*eau;
   vec2 du=clamp((I-dep)/vec2(1344.,756.),.002,.998);
-  vec3 c=texture2D(decor,du).rgb;
+  vec3 c=D(du).rgb;
   // ciel : la plaque glisse derrière le clocher
   float sy=clamp((I.y-46.)/262.,0.,1.);vec2 su=vec2((I.x+t*5.5)/1568.,sy);su+=(vec2(fbm(I*.006+t*.02),fbm(I*.006+5.-t*.02))-.5)*vec2(.012,.03);
   vec3 cl=texture2D(ciel,vec2(fract(su.x),clamp(su.y,.01,.99))).rgb;float lc=dot(cl,vec3(.3,.59,.11));
-  float sk=smoothstep(.45,.55,texture2D(masques,cu).r)*dedans;
+  float sk=smoothstep(.45,.55,M(cu).r)*dedans;
   float ny=fbm(vec2(I.x*.0042+t*.022,I.y*.010)+fbm(I*.008+t*.012));
   // jour : couleur et chaleur
   float l=dot(c,vec3(.3,.59,.11));c=mix(vec3(l)*vec3(1.05,1.,.90),c,couleur);
@@ -31,13 +36,13 @@ void main(){
   cj=mix(cj,cj*mix(vec3(1.05,.72,.46),vec3(.80,.70,.70),1.-sy),chaud);
   // nuit
   vec3 cn=pow(max(c,0.),vec3(1.35))*vec3(.20,.27,.47);cn+=vec3(.05,.07,.13)*smoothstep(.35,.8,l)*.7;
-  vec4 lu=texture2D(lumieres,du);float vac=.88+.12*sin(t*3.+I.x*.3)*sin(t*1.7+I.y*.2);
+  vec4 lu=Lu(du);float vac=.88+.12*sin(t*3.+I.x*.3)*sin(t*1.7+I.y*.2);
   vec3 feu=vec3(1.,.60,.22);
   cn+=(vec3(1.,.72,.32)*lu.r*1.15+(c*feu*1.5+feu*.10)*lu.g*.75)*fen*vac;
   cn+=((vec3(1.,.72,.32)*step(.97,lu.b)+(c*feu*1.7+feu*.08)*lu.b)*seule)*vac;
   cn+=eau*vec3(.30,.40,.62)*pow(max(o.x+o.y+.32,0.),3.)*1.1;
   vec3 sn=mix(vec3(.035,.055,.14),vec3(.15,.19,.36),pow(sy,1.4));
-  vec2 lun=vec2(650.,104.);float dl=length(I-lun);float nua=smoothstep(.46,.78,ny);
+  vec2 lun=vec2(556.,98.);float dl=length(I-lun);float nua=smoothstep(.46,.78,ny);
   vec2 ce=vec2(449.,-260.);float an=t*.006;vec2 q=I-ce;q=mat2(cos(an),-sin(an),sin(an),cos(an))*q;vec2 gi=floor(q/11.),gf=fract(q/11.)-.5;float r=h21(gi);
   vec2 dc=(vec2(h21(gi+3.),h21(gi+7.))-.5)*.6;float et=step(.86,r)*exp(-dot(gf-dc,gf-dc)*(60.+r*70.))*(.6+.4*sin(t*(1.+r*5.)+r*40.));
   sn+=vec3(.95,.92,.80)*et*1.5*(1.-nua)*(1.-sy*.6);
@@ -51,20 +56,21 @@ void main(){
   float br=smoothstep(.22,.86,fbm(I*vec2(.0045,.013)+vec2(t*.05,0.))+.27)*brume*smoothstep(215.,330.,I.y)*(1.-smoothstep(560.,700.,I.y)*.65)*(1.-eg);
   c=mix(c,mix(vec3(.90,.87,.80),vec3(.22,.27,.42)+vec3(.30,.13,.03)*fen,nuit),br*.96);
   // papier et marge de la gravure
-  vec3 marge=mix(texture2D(decor,cu).rgb,vec3(.055,.065,.12)+.02*l,nuit*.93);
+  vec3 marge=mix(D(cu).rgb,vec3(.040,.052,.115),nuit*.985);
   c=mix(marge,c,dedans);
   vec3 fond=mix(pap,vec3(.040,.052,.115)+vec3(.9,.88,.78)*step(.992,h21(floor(px/3.)))*.5*(.5+.5*sin(t+px.x)),nuit);
   float bord=mix(1.,smoothstep(60.,215.,I.y),portrait);c=mix(fond,c,bord);
-  float dehors=step(0.,uv.x)*step(uv.x,1.)*step(0.,uv.y)*step(uv.y,1.);c=mix(fond,c,dehors);
+  float dehors=smoothstep(2.,26.,I.x)*smoothstep(1342.,1318.,I.x)*step(0.,uv.y)*smoothstep(754.,734.,I.y);c=mix(fond,c,dehors);
   gl_FragColor=vec4(mix(c,pap,voile),1.);}`;
 const ROUTE = [[862, 706], [905, 684], [960, 660], [1030, 625], [1058, 596], [1040, 574], [1000, 560], [935, 547], [860, 540], [790, 526], [730, 512], [680, 503], [610, 498], [548, 490], [505, 505]];
 const long = [0]; for (let i = 1; i < ROUTE.length; i++) long[i] = long[i - 1] + Math.hypot(ROUTE[i][0] - ROUTE[i - 1][0], ROUTE[i][1] - ROUTE[i - 1][1]);
 const surRoute = (u) => { const d = u * long.at(-1); let i = 1; while (i < long.length - 1 && long[i] < d) i++; const k = (d - long[i - 1]) / (long[i] - long[i - 1]), a = ROUTE[i - 1], b = ROUTE[i]; return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k]; };
 
 const REGLAGES = ['nuit', 'brume', 'couleur', 'chaud', 'fen', 'seule', 'torches', 'fumee', 'oiseaux', 'fleurs'];
-const E = (...v) => Object.fromEntries(REGLAGES.map((k, i) => [k, v[i]]));
-//                nuit  brume couleur chaud fen seule torches fumee oiseaux fleurs
-export const ETATS = [E(.94, .95, 1, 0, .10, 0, 1, .2, 0, 0), E(0, .10, 1.05, .85, 0, 0, 0, 1, 1, 0), E(0, .55, .30, 0, 0, 0, 0, 0, 0, 0), E(0, .28, .55, 0, 0, 0, 0, .3, 0, 1), E(1, .16, .8, 0, 0, 1, 0, 0, 0, 0), E(0, 0, 1.75, 0, 0, 0, 0, .15, 1, .5), E(0, .06, 1, 0, 0, 0, 0, 1, 1, 0), E(1, .10, 1, 0, 1, 0, 1, .9, 0, 0)];
+const E = (s, ...v) => ({ s, ...Object.fromEntries(REGLAGES.map((k, i) => [k, v[i]])) });
+// scène (0 village, 1 Moyen Âge, 2 monument), nuit, brume, couleur, chaud, fenêtres, seule, torches, fumée, oiseaux, fleurs
+export const ETATS = [E(1, 1, .24, 1, 0, 1, 0, 1, .8, 0, 0), E(0, 0, .10, 1.05, .85, 0, 0, 0, 1, 1, 0), E(0, 0, .55, .30, 0, 0, 0, 0, 0, 0, 0), E(2, 0, .10, .92, 0, 0, 0, 0, .35, 0, 1), E(0, 1, .16, .8, 0, 0, 1, 0, 0, 0, 0), E(0, 0, 0, 1.75, 0, 0, 0, 0, .15, 1, .5), E(0, 0, .06, 1, 0, 0, 0, 0, 1, 1, 0), E(1, 1, .10, 1, 0, 1, 0, 1, .9, 0, 0)];
+const FICHIERS = [['decor.webp', 'masques.png', 'lumieres.png'], ['moyenage.webp', 'moyenage-masques.png', 'moyenage-lumieres.png'], ['monument.webp', 'monument-masques.png', null]], CENTRE = [505, 560, 800];
 
 export async function creerGravure(toile, calque) {
   const gl = toile.getContext('webgl', { antialias: false, alpha: true }); if (!gl) throw new Error('webgl');
@@ -72,26 +78,30 @@ export async function creerGravure(toile, calque) {
   const P = gl.createProgram(); gl.attachShader(P, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(P, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(P); gl.useProgram(P);
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const a = gl.getAttribLocation(P, 'p'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
   const u = {}; const U = (n) => u[n] ??= gl.getUniformLocation(P, n);
-  await Promise.all([['decor', 'decor.webp'], ['masques', 'masques.png'], ['lumieres', 'lumieres.png'], ['ciel', 'ciel.webp']].map(async ([n, f], i) => {
-    const im = await createImageBitmap(await (await fetch('./' + f)).blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' }); gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
-    for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v); gl.uniform1i(U(n), i);
-  }));
+  const texture = async (f) => { const im = f ? await createImageBitmap(await (await fetch('./' + f)).blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' }) : null, x = gl.createTexture(); gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, x); if (im) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im); else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([0, 0, 0, 255])); for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v); im?.close(); return x; };
+  const scenes = [], charger = (i) => scenes[i] ??= Promise.all(FICHIERS[i].map(texture)).then((v) => (scenes[i].pret = v)).catch(() => { scenes[i] = undefined; });
+  const lier = (n, x, u0) => { gl.activeTexture(gl.TEXTURE0 + u0); gl.bindTexture(gl.TEXTURE_2D, x); gl.uniform1i(U(n), u0); }, poser = (c, i) => ['decor', 'masques', 'lumieres'].forEach((n, k) => lier(n + c, scenes[i].pret[k], (c === 'A' ? 0 : 3) + k));
+  const [tc] = await Promise.all([texture('ciel.webp'), charger(0)]); lier('ciel', tc, 6); let sA = 0, sB = 0, fondu = 1, veut = 0, centre = CENTRE[0]; poser('A', 0); poser('B', 0);
+  const suivre = () => { if (veut === sB || !scenes[veut]?.pret) { if (veut !== sB) charger(veut); return; } if (veut === sA && fondu < 1) { [sA, sB] = [sB, sA]; fondu = 1 - fondu; } else { if (fondu > 0.5) sA = sB; sB = veut; fondu = 0; } poser('A', sA); poser('B', sB); };
+  setTimeout(() => { charger(1); charger(2); }, 1500);
   const cx = calque.getContext('2d'), e = { ...ETATS[6] }; let but = ETATS[6], t = 0, W = 1, H = 1, q = 1, por = false, reg = [0, 0];
   const bouffees = Array.from({ length: 34 }, (_, i) => ({ c: i % 4, k: i / 34 })), CH = [[281, 320], [369, 322], [727, 325], [683, 322]], ois = Array.from({ length: 9 }, (_, i) => i), pet = Array.from({ length: 26 }, (_, i) => [(i * 0.618) % 1, (i * 0.377) % 1, 0.6 + (i % 5) * 0.12, i % 3]);
   return {
-    e, monter: 0, aller(i, sec) { but = ETATS[i]; if (sec) Object.assign(e, but); },
+    e, bas: 0, prete: (i) => charger(ETATS[i].s), aller(i, sec) { but = ETATS[i]; veut = but.s; if (sec) { Object.assign(e, but); charger(veut).then(() => { suivre(); fondu = 1; centre = CENTRE[veut]; }); } },
     taille(w, h, d) { W = w; H = h; q = d; por = w < h; for (const c of [toile, calque]) { c.width = Math.round(w * d); c.height = Math.round(h * d); } gl.viewport(0, 0, toile.width, toile.height); },
     image(dt, rx, ry) {
       t += dt; const k = 1 - Math.exp(-dt * 0.9); for (const n of REGLAGES) e[n] += (but[n] - e[n]) * k; reg = [rx, ry];
-      const z = 1.025 + Math.sin(t * 0.045) * 0.018, haut = por ? H * 0.40 : 0; let s = (por ? (H - haut) / 650 : Math.max(W / L, (H - 40) / 700)) * z; const x = por ? W * 0.5 - (505 + Math.sin(t * 0.05) * 70) * s : (W - L * s) / 2 + Math.sin(t * 0.06) * 5, y = por ? H - 735 * s - this.monter * H * 0.2 : (H - 6 - Ht * s) * (H * 1.0 > Ht * s ? 1 : 0.62) + 0;
+      suivre(); fondu = Math.min(1, fondu + dt / 3.2); centre += (CENTRE[veut] - centre) * (1 - Math.exp(-dt * 0.8)); gl.uniform1f(U('fondu'), fondu); const vm = sB === 1 ? fondu : sA === 1 ? 1 - fondu : 0;
+      const z = 1.025 + Math.sin(t * 0.045) * 0.018, haut = por ? H * 0.40 : 0; let s = (por ? (H - haut) / 650 : this.bas ? Math.min(W / 1290, (H - this.bas + 44) / Ht) : Math.max(W / L, (H - 40) / 700)) * (this.bas ? 1 + (z - 1) * 0.35 : z); const x = por ? W * 0.5 - (centre + Math.sin(t * 0.05) * (60 - 20 * (sB === 2))) * s : (W - L * s) / 2 + Math.sin(t * 0.06) * 5, y = por ? H - 735 * s - this.bas * 0.94 : this.bas ? -6 * s : (H - 6 - Ht * s) * (H > Ht * s ? 1 : 0.62);
       for (const n of ['nuit', 'brume', 'couleur', 'chaud', 'fen', 'seule']) gl.uniform1f(U(n), e[n]);
       gl.uniform1f(U('t'), t); gl.uniform1f(U('portrait'), por ? 1 : 0); gl.uniform1f(U('voile'), 0); gl.uniform2f(U('res'), toile.width, toile.height); gl.uniform4f(U('cadre'), x * q, y * q, s * q, 0); gl.uniform2f(U('regard'), rx, ry); gl.drawArrays(gl.TRIANGLES, 0, 3);
       cx.setTransform(q, 0, 0, q, 0, 0); cx.clearRect(0, 0, W, H); const T = (X, Y) => { const p = Math.min(1, Math.max(0, (Y - 180) / 540)); const pr = p * p * (3 - 2 * p); return [x + (X - rx * (pr - 0.45) * 9) * s, y + (Y - ry * (pr - 0.45) * 9) * s]; };
       cx.save(); cx.beginPath(); cx.rect(x + 46 * s, por ? 0 : y + 40 * s, 1252 * s, por ? H : 676 * s); cx.clip();
       if (e.fumee > 0.03) for (const b of bouffees) { b.k += dt * 0.075; if (b.k > 1) b.k -= 1; const c = CH[b.c], v = b.k, [X, Y] = T(c[0] + v * v * 70 + Math.sin(t * 0.8 + v * 9 + b.c) * 7 * v, c[1] - v * 105), r = (3 + v * 21) * s, al = Math.min(1, v * 8) * (1 - v) * 0.42 * e.fumee, g = cx.createRadialGradient(X, Y, 0, X, Y, r), co = e.nuit > 0.5 ? '120,125,150' : '150,140,128'; g.addColorStop(0, `rgba(${co},${al})`); g.addColorStop(1, `rgba(${co},0)`); cx.fillStyle = g; cx.fillRect(X - r, Y - r, r * 2, r * 2); }
+      if (vm > 0.4) for (const [fx, fy, n] of [[634, 122, 19], [692, 136, 15]]) { cx.globalAlpha = Math.min(1, (vm - 0.4) * 2.5); cx.fillStyle = e.nuit > 0.5 ? '#6b4a48' : '#cf7f52'; cx.strokeStyle = e.nuit > 0.5 ? '#1a1826' : '#5b3a26'; cx.lineWidth = 0.8 * s; cx.beginPath(); for (let k = 0; k <= 8; k++) { const [X, Y] = T(fx + k / 8 * n, fy + 1 + Math.sin(t * 5 - k * 0.8 + n) * k * 0.28); k ? cx.lineTo(X, Y) : cx.moveTo(X, Y); } for (let k = 8; k >= 0; k--) { const [X, Y] = T(fx + k / 8 * n, fy + 9 - k * 0.55 + Math.sin(t * 5 - k * 0.8 + n) * k * 0.28); cx.lineTo(X, Y); } cx.closePath(); cx.fill(); cx.stroke(); cx.globalAlpha = 1; }
       if (e.oiseaux > 0.03) { cx.strokeStyle = `rgba(52,38,28,${0.8 * e.oiseaux})`; cx.lineWidth = 1.5 * s; cx.lineCap = 'round'; for (const i of ois) { const an = t * 0.10 + i * 0.13 + Math.sin(i * 5) * 0.2, [X, Y] = T(560 + Math.cos(an) * (250 + Math.sin(i * 3) * 40), 165 + Math.sin(an) * 62 + Math.sin(i * 7) * 18), b = Math.sin(t * 6 + i * 2) * 3.4 * s, l = (5.5 + (i % 3)) * s; cx.beginPath(); cx.moveTo(X - l, Y - b); cx.quadraticCurveTo(X - l * 0.4, Y - Math.abs(b) * 0.4 - 1.5 * s, X, Y); cx.quadraticCurveTo(X + l * 0.4, Y - Math.abs(b) * 0.4 - 1.5 * s, X + l, Y - b); cx.stroke(); } }
       if (e.fleurs > 0.03) for (const [a0, b0, r0, c0] of pet) { const k2 = (b0 + t * 0.028 * r0) % 1, X = ((a0 + t * 0.012 + Math.sin(t * 0.5 + a0 * 30) * 0.012) % 1) * W, Y = k2 * H, r = 5 * r0 * Math.max(0.8, s), an = t * r0 + a0 * 9; cx.save(); cx.translate(X, Y); cx.rotate(an); cx.scale(1, 0.45 + 0.5 * Math.abs(Math.sin(an * 1.3))); cx.globalAlpha = 0.85 * e.fleurs * Math.sin(k2 * Math.PI); cx.fillStyle = c0 ? '#3d5fae' : '#b83a28'; cx.beginPath(); cx.ellipse(0, 0, r, r * 0.55, 0, 0, 7); cx.fill(); cx.restore(); }
-      if (e.torches > 0.03) { const N = 17; for (let i = 0; i < N; i++) { const uu = (i / N * 0.92 + t * 0.0075) % 1, [rx0, ry0] = surRoute(uu), ec = 0.42 + 0.58 * Math.min(1, Math.max(0, (ry0 - 480) / 220)), [X, Y] = T(rx0 + (i % 2 ? 5 : -5) * ec, ry0), h = 25 * ec * s, pas = Math.abs(Math.sin(t * 3 + i)) * 1.2 * ec * s, al = Math.min(1, uu * 14, (1 - uu) * 9) * e.torches;
+      if (e.torches > 0.03) { const N = 17; for (let i = 0; i < N; i++) { const uu = (i / N * 0.92 + t * 0.0075) % 1, [rx0, ry0] = surRoute(uu), ec = 0.42 + 0.58 * Math.min(1, Math.max(0, (ry0 - 480) / 220)), [X, Y] = T(rx0 + (i % 2 ? 5 : -5) * ec, ry0), h = 25 * ec * s, pas = Math.abs(Math.sin(t * 3 + i)) * 1.2 * ec * s, porte = vm * Math.max(0, 1 - Math.abs(rx0 - 1012) / 34) * (ry0 < 600 ? 1 : 0), al = Math.min(1, uu * 14, (1 - uu) * 9) * e.torches * (1 - Math.min(1, porte * 2.4));
         cx.globalAlpha = al; cx.fillStyle = '#0a0910'; cx.beginPath(); cx.moveTo(X - h * 0.20, Y - pas); cx.lineTo(X - h * 0.13, Y - h * 0.74 - pas); cx.lineTo(X + h * 0.13, Y - h * 0.74 - pas); cx.lineTo(X + h * 0.22, Y - pas); cx.fill(); cx.beginPath(); cx.arc(X, Y - h * 0.86 - pas, h * 0.13, 0, 7); cx.fill(); cx.strokeStyle = '#0a0910'; cx.lineWidth = Math.max(0.8, h * 0.05); cx.beginPath(); cx.moveTo(X + h * 0.12, Y - h * 0.5 - pas); cx.lineTo(X + h * 0.3, Y - h * 1.05 - pas); cx.stroke();
         cx.globalCompositeOperation = 'lighter'; const fx = X + h * 0.3, fy = Y - h * 1.2 - pas, v = 0.85 + 0.15 * Math.sin(t * 11 + i * 4), R = h * 2.7 * v; let g = cx.createRadialGradient(fx, fy, 0, fx, fy, R); g.addColorStop(0, 'rgba(255,150,50,.50)'); g.addColorStop(0.3, 'rgba(230,95,25,.17)'); g.addColorStop(1, 'rgba(200,60,10,0)'); cx.fillStyle = g; cx.fillRect(fx - R, fy - R, R * 2, R * 2);
         cx.fillStyle = 'rgba(255,205,110,.95)'; const fl = h * (0.26 + 0.05 * Math.sin(t * 13 + i * 2)); cx.beginPath(); cx.moveTo(fx - h * 0.07, fy + h * 0.1); cx.quadraticCurveTo(fx - h * 0.09, fy - fl * 0.4, fx + Math.sin(t * 9 + i) * h * 0.05, fy - fl); cx.quadraticCurveTo(fx + h * 0.1, fy - fl * 0.4, fx + h * 0.07, fy + h * 0.1); cx.fill(); cx.globalCompositeOperation = 'source-over'; } cx.globalAlpha = 1; }

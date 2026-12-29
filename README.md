@@ -5,7 +5,7 @@ Prototype d'un site sur l'histoire des communes de France et la mémoire de leur
 - `index.html` : la page et sa mise en forme
 - `app.js` : carte, recherche, époques, son, lecture des noms
 - `gravure.js` : animation de l'illustration (ciel, vent, rivière, fumées, nuit)
-- `decor.webp`, `ciel.webp`, `masques.png`, `lumieres.png` : l'illustration et ses calques
+- `decor.webp`, `moyenage.webp`, `monument.webp` : les trois illustrations, avec leurs calques `*masques.png` et `*lumieres.png`
 - `photo.js` : relevé d'un monument aux morts à partir de photos
 - `france.json` : contours et 8 685 communes
 
