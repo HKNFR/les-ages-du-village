@@ -41,7 +41,7 @@ void main(){
   cn+=((vec3(1.,.72,.32)*step(.97,lu.b)+(c*feu*1.7+feu*.08)*lu.b)*seule)*vac;
   cn+=eau*vec3(.30,.40,.62)*pow(max(o.x+o.y+.32,0.),3.)*1.1;
   vec3 sn=mix(vec3(.035,.055,.14),vec3(.15,.19,.36),pow(sy,1.4));
-  vec2 lun=vec2(556.,98.);float dl=length(I-lun);float nua=smoothstep(.46,.78,ny);
+  vec2 lun=vec2(556.,117.);float dl=length(I-lun);float nua=smoothstep(.46,.78,ny);
   vec2 ce=vec2(449.,-260.);float an=t*.006;vec2 q=I-ce;q=mat2(cos(an),-sin(an),sin(an),cos(an))*q;vec2 gi=floor(q/11.),gf=fract(q/11.)-.5;float r=h21(gi);
   vec2 dc=(vec2(h21(gi+3.),h21(gi+7.))-.5)*.6;float et=step(.86,r)*exp(-dot(gf-dc,gf-dc)*(60.+r*70.))*(.6+.4*sin(t*(1.+r*5.)+r*40.));
   sn+=vec3(.95,.92,.80)*et*1.5*(1.-nua)*(1.-sy*.6);
@@ -72,8 +72,8 @@ const surRoute = (u) => { const d = u * long.at(-1); let i = 1; while (i < long.
 const REGLAGES = ['nuit', 'brume', 'couleur', 'chaud', 'fen', 'seule', 'torches', 'fumee', 'oiseaux', 'fleurs'];
 const E = (s, ...v) => ({ s, ...Object.fromEntries(REGLAGES.map((k, i) => [k, v[i]])) });
 // scène (0 village, 1 Moyen Âge, 2 monument), nuit, brume, couleur, chaud, fenêtres, seule, torches, fumée, oiseaux, fleurs
-export const ETATS = [E(1, 1, .24, 1, 0, 1, 0, 1, .8, 0, 0), E(0, 0, .10, 1.05, .85, 0, 0, 0, 1, 1, 0), E(0, 0, .55, .30, 0, 0, 0, 0, 0, 0, 0), E(2, 0, .10, .92, 0, 0, 0, 0, .35, 0, 1), E(0, 1, .16, .8, 0, 0, 1, 0, 0, 0, 0), E(3, 0, 0, 1.45, 0, 0, 0, 0, .15, 1, .5), E(0, 0, .06, 1, 0, 0, 0, 0, 1, 1, 0), E(1, 1, .10, 1, 0, 1, 0, 1, .9, 0, 0)];
-const FICHIERS = [['decor.webp', 'masques.png', 'lumieres.png'], ['moyenage.webp', 'moyenage-masques.png', 'moyenage-lumieres.png'], ['monument.webp', 'monument-masques.png', null], ['aujourdhui.webp', 'aujourdhui-masques.png', null]], CENTRE = [505, 560, 800, 610];
+export const ETATS = [E(1, 1, .24, 1, 0, 1, 0, 1, .8, 0, 0), E(0, 0, .10, 1.05, .85, 0, 0, 0, 1, 1, 0), E(0, 0, .55, .30, 0, 0, 0, 0, 0, 0, 0), E(2, 0, .10, .92, 0, 0, 0, 0, .35, 0, 1), E(4, .86, .10, .85, 0, 0, 1, 0, 0, 0, 0), E(3, 0, 0, 1.45, 0, 0, 0, 0, .15, 1, .5), E(0, 0, .06, 1, 0, 0, 0, 0, 1, 1, 0), E(1, 1, .10, 1, 0, 1, 0, 1, .9, 0, 0), E(4, 0, .08, .72, .1, 0, 0, 0, .25, 0, 0)];
+const FICHIERS = [['decor.webp', 'masques.png', 'lumieres.png'], ['moyenage.webp', 'moyenage-masques.png', 'moyenage-lumieres.png'], ['monument.webp', 'monument-masques.png', null], ['aujourdhui.webp', 'aujourdhui-masques.png', null], ['occupation.webp', 'occupation-masques.png', 'lumieres.png']], CENTRE = [505, 560, 800, 610, 640];
 // aujourd'hui : éoliennes (moyeu, pale) et trajet du cycliste, en pixels de l'image d'origine
 const EOL = [[2225, 487, 36], [2306, 487, 38], [2367, 507, 26], [2420, 507, 23]], VELO = [[2062, 1116], [1990, 1090], [1930, 1073], [1846, 1050.5], [1800, 1038], [1750, 1031], [1690, 1029], [1630, 1022], [1570, 1008]], K0 = 1344 / 2576;
 
@@ -89,7 +89,7 @@ export async function creerGravure(toile, calque) {
   const lier = (n, x, u0) => { gl.activeTexture(gl.TEXTURE0 + u0); gl.bindTexture(gl.TEXTURE_2D, x); gl.uniform1i(U(n), u0); }, poser = (c, i) => ['decor', 'masques', 'lumieres'].forEach((n, k) => lier(n + c, scenes[i].pret[k], (c === 'A' ? 0 : 3) + k));
   const [tc] = await Promise.all([texture('ciel.webp'), charger(0)]); lier('ciel', tc, 6); let sA = 0, sB = 0, fondu = 1, veut = 0, centre = CENTRE[0]; poser('A', 0); poser('B', 0);
   const suivre = () => { if (veut === sB || !scenes[veut]?.pret) { if (veut !== sB) charger(veut); return; } if (veut === sA && fondu < 1) { [sA, sB] = [sB, sA]; fondu = 1 - fondu; } else { if (fondu > 0.5) sA = sB; sB = veut; fondu = 0; } poser('A', sA); poser('B', sB); };
-  setTimeout(() => { charger(1); charger(2); charger(3); }, 1500);
+  setTimeout(() => { charger(1); charger(2); charger(3); charger(4); }, 1500);
   const cx = calque.getContext('2d'), e = { ...ETATS[6] }; let dec = 60, but = ETATS[6], t = 0, W = 1, H = 1, q = 1, por = false, reg = [0, 0];
   const velo = new Image(); velo.src = './cycliste.png';
   const bouffees = Array.from({ length: 34 }, (_, i) => ({ c: i % 4, k: i / 34 })), CH = [[281, 320], [369, 322], [727, 325], [683, 322]], ois = Array.from({ length: 9 }, (_, i) => i), pet = Array.from({ length: 26 }, (_, i) => [(i * 0.618) % 1, (i * 0.377) % 1, 0.6 + (i % 5) * 0.12, i % 3]);
@@ -99,7 +99,7 @@ export async function creerGravure(toile, calque) {
     image(dt, rx, ry) {
       t += dt; const k = 1 - Math.exp(-dt * 0.9); for (const n of REGLAGES) e[n] += (but[n] - e[n]) * k; reg = [rx, ry];
       suivre(); fondu = Math.min(1, fondu + dt / 3.2); centre += (CENTRE[veut] - centre) * (1 - Math.exp(-dt * 0.8)); gl.uniform1f(U('fondu'), fondu); const vm = sB === 1 ? fondu : sA === 1 ? 1 - fondu : 0;
-      const z = 1.025 + Math.sin(t * 0.045) * 0.018, haut = por ? H * 0.40 : 0; let s = (por ? (H - haut) / 650 : this.bas ? Math.min(Math.max(W / 1290, (H - this.haut) / 700), (H - this.bas - this.haut) / 430) : Math.max(W / L, (H - 40) / 700)) * (this.bas ? 1 + (z - 1) * 0.35 : z); const x = por ? W * 0.5 - (centre + Math.sin(t * 0.05) * (60 - 20 * (sB === 2))) * s : (W - L * s) / 2 + Math.sin(t * 0.06) * 5, y = por ? H - 735 * s - this.bas * 0.94 : this.bas ? this.haut - (dec += ((sB === 2 ? Math.max(60, Math.min(122, 655 - (H - this.bas - this.haut) / s)) : sB === 3 ? 88 : 60) - dec) * (fondu >= 1 ? 1 : 0.04)) * s : (H - 6 - Ht * s) * (H > Ht * s ? 1 : 0.62);
+      const z = 1.025 + Math.sin(t * 0.045) * 0.018, haut = por ? H * 0.40 : 0; let s = (por ? (H - haut) / 650 : this.bas ? Math.min(Math.max(W / 1290, (H - this.haut) / 700), (H - this.bas - this.haut) / 430) : Math.max(W / L, (H - 40) / 700)) * (this.bas ? 1 + (z - 1) * 0.35 : z); const x = por ? W * 0.5 - (centre + Math.sin(t * 0.05) * (60 - 20 * (sB === 2))) * s : (W - L * s) / 2 + Math.sin(t * 0.06) * 5, y = por ? H - 735 * s - this.bas * 0.94 : this.bas ? this.haut - (dec += ((sB === 2 ? Math.max(60, Math.min(122, 655 - (H - this.bas - this.haut) / s)) : sB > 2 ? 88 : 60) - dec) * (fondu >= 1 ? 1 : 0.04)) * s : (H - 6 - Ht * s) * (H > Ht * s ? 1 : 0.62);
       for (const n of ['nuit', 'brume', 'couleur', 'chaud', 'fen', 'seule']) gl.uniform1f(U(n), e[n]);
       gl.uniform1f(U('t'), t); gl.uniform1f(U('portrait'), por ? 1 : 0); gl.uniform1f(U('voile'), 0); gl.uniform2f(U('res'), toile.width, toile.height); gl.uniform4f(U('cadre'), x * q, y * q, s * q, 0); gl.uniform2f(U('regard'), rx, ry); gl.drawArrays(gl.TRIANGLES, 0, 3);
       cx.setTransform(q, 0, 0, q, 0, 0); cx.clearRect(0, 0, W, H); const T = (X, Y) => { const p = Math.min(1, Math.max(0, (Y - 180) / 540)); const pr = p * p * (3 - 2 * p); return [x + (X - rx * (pr - 0.45) * 9) * s, y + (Y - ry * (pr - 0.45) * 9) * s]; };
@@ -118,6 +118,15 @@ export async function creerGravure(toile, calque) {
       }
       if (e.fumee > 0.03) for (const b of bouffees) { b.k += dt * 0.075; if (b.k > 1) b.k -= 1; const c = CH[b.c], v = b.k, [X, Y] = T(c[0] + v * v * 70 + Math.sin(t * 0.8 + v * 9 + b.c) * 7 * v, c[1] - v * 105), r = (3 + v * 21) * s, al = Math.min(1, v * 8) * (1 - v) * 0.42 * e.fumee, g = cx.createRadialGradient(X, Y, 0, X, Y, r), co = e.nuit > 0.5 ? '120,125,150' : '150,140,128'; g.addColorStop(0, `rgba(${co},${al})`); g.addColorStop(1, `rgba(${co},0)`); cx.fillStyle = g; cx.fillRect(X - r, Y - r, r * 2, r * 2); }
       if (vm > 0.4) for (const [fx, fy, n] of [[634, 122, 19], [692, 136, 15]]) { cx.globalAlpha = Math.min(1, (vm - 0.4) * 2.5); cx.fillStyle = e.nuit > 0.5 ? '#6b4a48' : '#cf7f52'; cx.strokeStyle = e.nuit > 0.5 ? '#1a1826' : '#5b3a26'; cx.lineWidth = 0.8 * s; cx.beginPath(); for (let k = 0; k <= 8; k++) { const [X, Y] = T(fx + k / 8 * n, fy + 1 + Math.sin(t * 5 - k * 0.8 + n) * k * 0.28); k ? cx.lineTo(X, Y) : cx.moveTo(X, Y); } for (let k = 8; k >= 0; k--) { const [X, Y] = T(fx + k / 8 * n, fy + 9 - k * 0.55 + Math.sin(t * 5 - k * 0.8 + n) * k * 0.28); cx.lineTo(X, Y); } cx.closePath(); cx.fill(); cx.stroke(); cx.globalAlpha = 1; }
+      const vo = Math.min(1, Math.max(0, (sB === 4 ? fondu : sA === 4 ? 1 - fondu : 0) * 2.4 - 1.2)) * Math.min(1, e.nuit * 1.2);
+      if (vo > 0.01) { // 1944 : lueurs lointaines, lanterne du poste, patrouille sur le pont
+        cx.save(); cx.globalCompositeOperation = 'lighter'; cx.beginPath(); [[1200, 100], [1200, 580], [1480, 565], [1760, 585], [1920, 598], [2060, 566], [2200, 544], [2492, 545], [2492, 100]].forEach(([X, Y], n) => cx[n ? 'lineTo' : 'moveTo'](...T(X * K0, Y * K0))); cx.clip();
+        for (const [X0, Y0, pe, ph] of [[1560, 590, 11, 0], [1840, 610, 17, 6], [2300, 560, 23, 13]]) { const v = ((t + ph) % pe) / 3.4, al = v < 1 ? Math.sin(v * Math.PI) ** 2 * 0.34 * vo : 0; if (al < 0.01) continue; const [X, Y] = T(X0 * K0, Y0 * K0), r = 125 * s, g = cx.createRadialGradient(X, Y, 0, X, Y, r); g.addColorStop(0, `rgba(255,150,80,${al})`); g.addColorStop(1, 'rgba(255,110,50,0)'); cx.fillStyle = g; cx.fillRect(X - r, Y - r, 2 * r, 2 * r); } cx.restore();
+        const lampe = (X, Y, r, al) => { cx.globalCompositeOperation = 'lighter'; const g = cx.createRadialGradient(X, Y, 0, X, Y, r); g.addColorStop(0, `rgba(255,190,95,${0.75 * al})`); g.addColorStop(0.12, `rgba(255,165,70,${0.34 * al})`); g.addColorStop(1, 'rgba(255,130,40,0)'); cx.fillStyle = g; cx.fillRect(X - r, Y - r, r * 2, r * 2); cx.globalCompositeOperation = 'source-over'; };
+        { const [X, Y] = T((1612 + Math.sin(t * 1.3) * 3) * K0, 978 * K0); lampe(X, Y, 44 * s, vo * (0.88 + 0.12 * Math.sin(t * 7))); }
+        const c0 = (t / 46) % 1, al2 = c0 < 0.5 ? c0 * 2 : 2 - c0 * 2, u2 = al2 * al2 * (3 - 2 * al2), f = 1.2 + u2 * 4.6, i = Math.floor(f), w = f - i, X0 = VELO[i][0] + (VELO[i + 1][0] - VELO[i][0]) * w, Y0 = VELO[i][1] + (VELO[i + 1][1] - VELO[i][1]) * w, [X, Y1] = T(X0 * K0, Y0 * K0), h = 26 * s, Y = Y1 - Math.abs(Math.sin(t * 3)) * 0.8 * s, dir = c0 < 0.5 ? -1 : 1;
+        cx.globalAlpha = vo; cx.fillStyle = '#0c0b12'; cx.beginPath(); cx.moveTo(X - h * 0.15, Y); cx.lineTo(X - h * 0.13, Y - h * 0.76); cx.lineTo(X + h * 0.13, Y - h * 0.76); cx.lineTo(X + h * 0.15, Y); cx.fill(); cx.beginPath(); cx.arc(X, Y - h * 0.87, h * 0.11, 0, 7); cx.fill(); cx.globalAlpha = 1; lampe(X + dir * h * 0.3, Y - h * 0.32, 36 * s, vo);
+      }
       const va = Math.min(1, Math.max(0, (sB === 3 ? fondu : sA === 3 ? 1 - fondu : 0) * 2.4 - 1.2));
       if (va > 0.01) {
         cx.globalAlpha = va; cx.strokeStyle = '#4b3c2f'; cx.fillStyle = '#f1e7d0'; cx.lineWidth = 0.75 * s;
