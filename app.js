@@ -1,6 +1,7 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12292144';
-import { preparerPhoto } from './photo.js?v=12292144';
+import { creerGravure } from './gravure.js?v=12292152';
+import { preparerPhoto } from './photo.js?v=12292152';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12292152';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'Le soir tombe sur les moissons. On attend des nouvelles de Paris.'],
@@ -10,7 +11,7 @@ const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySe
   ['2026', 'Aujourd\'hui', 'Même colline, même rivière, même vent. À vous de raconter la suite.'],
 ];
 let decor; try { decor = await creerGravure($('vue'), $('calque')); } catch (e) { console.warn(e); document.body.classList.add('fixe'); decor = { aller() {}, taille() {}, image() {} }; }
-const { villes, terre } = await (await fetch('./france.json')).json(), X = (lo) => (lo - 2.6) * 7.0, Z = (la) => -(la - 46.5) * 10.1;
+const { villes, terre } = await (await fetch('./france.json?v=12292152')).json(), X = (lo) => (lo - 2.6) * 7.0, Z = (la) => -(la - 46.5) * 10.1;
 
 // ---------- la carte, dessinée à partir des communes réelles
 const CT = 1500, carte = $('carte'), cx = carte.getContext('2d'); carte.width = carte.height = CT;
@@ -25,22 +26,23 @@ function dessinerCarte() {
   const route = (n, vois, l, c) => { cx.lineWidth = l; cx.strokeStyle = c; for (let i = 1; i < n; i++) { const p = P[i], d = []; for (let k = 0; k < Math.max(3, i); k++) if (k !== i && P[k]) d.push([Math.hypot(P[k][0] - p[0], P[k][1] - p[1]), k]); d.sort((x, y) => x[0] - y[0]); for (const [D, k] of d.slice(0, vois)) { if (D > 210 || D < 2) continue; const o = P[k]; cx.beginPath(); cx.moveTo(p[0], p[1]); cx.bezierCurveTo(p[0] + (o[0] - p[0]) * 0.33 + (al() - 0.5) * D * 0.25, p[1] + (o[1] - p[1]) * 0.33 + (al() - 0.5) * D * 0.25, p[0] + (o[0] - p[0]) * 0.66 + (al() - 0.5) * D * 0.25, p[1] + (o[1] - p[1]) * 0.66 + (al() - 0.5) * D * 0.25, o[0], o[1]); cx.stroke(); } } };
   route(2600, 2, 0.8, '#8c6a4a80'); route(420, 2, 1.7, '#7a4a30b0'); route(70, 3, 2.8, '#9c4a34c0'); cx.restore();
   chemin(); cx.lineWidth = 2; cx.strokeStyle = '#5b4a38'; cx.stroke();
-  cx.fillStyle = '#4a3527'; for (let i = 0; i < NV; i++) { const r = i < 40 ? 3.6 : i < 400 ? 1.9 : 0.8; cx.beginPath(); cx.arc(MX(villes[i][1]), MY(villes[i][2]), r, 0, 7); cx.fill(); }
+  cx.fillStyle = '#4a3527'; for (let i = 0; i < NV; i++) { const r = i < 40 ? 3.6 : i < 400 ? 1.9 : i < 8000 ? 0.8 : 0.5; cx.beginPath(); cx.arc(MX(villes[i][1]), MY(villes[i][2]), r, 0, 7); cx.fill(); }
   const pris = []; cx.textAlign = 'left'; cx.lineWidth = 4; cx.strokeStyle = '#efe3c6d0';
   for (let i = 0; i < 90 && pris.length < 34; i++) { const x = MX(villes[i][1]) + 7, y = MY(villes[i][2]) - 6; if (pris.some((p) => Math.abs(p[0] - x) < 100 && Math.abs(p[1] - y) < 34)) continue; pris.push([x, y]); cx.font = `italic ${i < 12 ? 25 : 19}px "Cormorant Garamond",Georgia,serif`; cx.strokeText(villes[i][0], x, y); cx.fillText(villes[i][0], x, y); }
 }
 document.fonts.load('italic 600 20px "Cormorant Garamond"').catch(() => 0).then(dessinerCarte);
 
+let ici = null, fiche = null; const faits = () => { $('faits').textContent = fiche && epoque < 6 ? phrase(fiche, epoque) : ''; $('fc-ouvrir').hidden = !fiche; }; $('fc-ouvrir').onclick = () => fiche && ouvrirFiche(ici, fiche);
 let mode = 'france', intention = 0, epoque = 6, fige = matchMedia('(prefers-reduced-motion: reduce)').matches, soir = 14, filtre; const T = { value: 0 }, px = { x: 0, y: 0, u: 0, v: 0 };
 let qual = Math.min(devicePixelRatio, 2); const taille = () => { if (mode === 'village') { decor.bas = $('panneau').offsetHeight; decor.haut = 58; } decor.taille($('scene').clientWidth, $('scene').clientHeight, qual); }; addEventListener('resize', taille); taille();
 addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; px.y = e.clientY / innerHeight * 2 - 1; });
 
-function choisirEpoque(i, sec) { epoque = i; decor.aller(i, sec); $('epoque').textContent = EPOQUES[i][1]; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0 || i === 4); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', k === i)); $('lire').hidden = i < 3; $('ph-ouvrir2').hidden = i !== 5; regler(); taille(); }
+function choisirEpoque(i, sec) { epoque = i; decor.aller(i, sec); $('epoque').textContent = EPOQUES[i][1]; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0 || i === 4); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', k === i)); $('lire').hidden = i < 3; $('ph-ouvrir2').hidden = i !== 5; faits(); regler(); taille(); }
 $('dates').innerHTML = EPOQUES.map((e) => `<button type="button">${e[0]}</button>`).join(''); [...$('dates').children].forEach((d, i) => d.onclick = () => choisirEpoque(i));
 const jour = (n, sec) => { epoque = n ? 7 : 6; decor.aller(epoque, sec); document.body.classList.toggle('nuit', !!n); nommerB($('bascule'), n ? 'Revenir au jour' : 'Faire tomber la nuit'); soir = 1e9; regler(); };
 $('bascule').onclick = () => jour(epoque === 6);
 function entrer(v) {
-  if (mode !== 'france') return; mode = 'passage'; decor.prete?.(intention === 1 ? 3 : 0); $('nom').blur(); $('voile').classList.add('on');
+  if (mode !== 'france') return; mode = 'passage'; ici = v; fiche = null; charger(v[4]).then((f) => { if (ici !== v) return; fiche = f; if (mode === 'village') { faits(); taille(); } }); decor.prete?.(intention === 1 ? 3 : 0); $('nom').blur(); $('voile').classList.add('on');
   setTimeout(() => { mode = 'village'; $('lieu').textContent = v[0]; document.body.classList.add('dedans');  scrollTo(0, 0); $('village').hidden = false; choisirEpoque(intention === 1 ? 3 : 0, true); taille(); $('voile').classList.remove('on'); }, 800);
 }
 function accueil(m) {
@@ -53,9 +55,10 @@ $('retour').onclick = $('marque').onclick = () => accueil();
 const MODES = [['Nom d\'un village ou d\'une ville', 'Entrer'], ['Nom de la commune à honorer', 'Se recueillir'], ['Nom d\'un disparu ou d\'un combattant', 'Rechercher']];
 function viser(i) { intention = i; document.querySelectorAll('[data-m]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.m === i)); $('nom').placeholder = MODES[i][0]; $('nom').setAttribute('aria-label', MODES[i][0]); $('aller').textContent = MODES[i][1]; $('nom').value = ''; $('choix').textContent = i === 2 ? 'Cette recherche ouvrira avec les premiers dépôts des familles.' : ''; }
 document.querySelectorAll('[data-m]').forEach((o) => o.onclick = () => { const m = +o.dataset.m; viser(m); if (mode === 'france') $('nom').focus({ preventScroll: true }); }); viser(0);
-const net = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[-' ]+/g, ' ').trim(), noms = villes.map((x) => net(x[0]));
-function trouver(q) { q = net(q); if (!q) return []; const d = [], c = []; noms.forEach((n, i) => { if (n === q) d.unshift(i); else if (n.startsWith(q)) d.push(i); else if (n.includes(q)) c.push(i); }); return [...d, ...c].slice(0, 4).map((i) => villes[i]); }
-const montrer = (L, ou = $('choix'), vide) => { ou.textContent = vide ? 'Cette commune n\'est pas encore dans l\'essai.' : ''; L.forEach((x) => { const o = document.createElement('button'); o.type = 'button'; o.textContent = x[0]; o.onclick = () => entrer(x); ou.append(o); }); };
+const net = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[-' ]+/g, ' ').trim(), noms = villes.map((x) => net(x[0])), combien = {}; noms.forEach((n) => combien[n] = (combien[n] || 0) + 1);
+const depart = (v) => v[4].startsWith('97') ? v[4].slice(0, 3) : v[4].slice(0, 2), titre = (v) => combien[net(v[0])] > 1 ? `${v[0]} (${depart(v)})` : v[0];
+function trouver(q) { const m = q.match(/\((\w+)\)\s*$/); q = net(q.replace(/\(.*$/, '')); if (!q) return []; const e = [], d = [], c = []; noms.forEach((n, i) => { if (m && depart(villes[i]) !== m[1].toUpperCase()) return; if (n === q) e.push(i); else if (n.startsWith(q)) d.push(i); else if (n.includes(q)) c.push(i); }); return [...e.slice(0, 12), ...d, ...c].slice(0, Math.max(5, Math.min(12, e.length))).map((i) => villes[i]); }
+const montrer = (L, ou = $('choix'), vide) => { ou.textContent = vide ? 'Aucune commune de ce nom.' : ''; L.forEach((x) => { const o = document.createElement('button'); o.type = 'button'; o.textContent = titre(x); o.onclick = () => entrer(x); ou.append(o); }); };
 $('nom').oninput = (e) => { if (intention === 2) return; const L = trouver(e.target.value); montrer(L, $('choix'), e.target.value.trim().length > 2 && !L.length); };
 $('forme').onsubmit = (e) => { e.preventDefault(); if (intention === 2) return; const L = trouver($('nom').value); L.length ? entrer(L[0]) : montrer([], $('choix'), true); };
 $('hasard').onclick = () => entrer(villes[60 + Math.floor(Math.random() * (NV - 60))]);
