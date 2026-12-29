@@ -1,7 +1,7 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12292040';
-import { preparerPhoto } from './photo.js?v=12292040';
-const $ = (i) => document.getElementById(i), EPOQUES = [
+import { creerGravure } from './gravure.js?v=12292044';
+import { preparerPhoto } from './photo.js?v=12292044';
+const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'Le soir tombe sur les moissons. On attend des nouvelles de Paris.'],
   ['1914', 'Août, le départ', 'Les cheminées ne fument plus. Les hommes sont partis.'],
@@ -37,7 +37,7 @@ addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; 
 
 function choisirEpoque(i, sec) { epoque = i; decor.aller(i, sec); $('epoque').textContent = EPOQUES[i][1]; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0 || i === 4); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', k === i)); $('lire').hidden = i < 3; $('ph-ouvrir2').hidden = i !== 5; regler(); taille(); }
 $('dates').innerHTML = EPOQUES.map((e) => `<button type="button">${e[0]}</button>`).join(''); [...$('dates').children].forEach((d, i) => d.onclick = () => choisirEpoque(i));
-const jour = (n, sec) => { epoque = n ? 7 : 6; decor.aller(epoque, sec); document.body.classList.toggle('nuit', !!n); $('bascule').textContent = n ? 'Revenir au jour' : 'Faire tomber la nuit'; soir = 1e9; regler(); };
+const jour = (n, sec) => { epoque = n ? 7 : 6; decor.aller(epoque, sec); document.body.classList.toggle('nuit', !!n); nommerB($('bascule'), n ? 'Revenir au jour' : 'Faire tomber la nuit'); soir = 1e9; regler(); };
 $('bascule').onclick = () => jour(epoque === 6);
 function entrer(v) {
   if (mode !== 'france') return; mode = 'passage'; decor.prete?.(intention === 1 ? 3 : 0); $('nom').blur(); $('voile').classList.add('on');
@@ -61,7 +61,7 @@ $('forme').onsubmit = (e) => { e.preventDefault(); if (intention === 2) return; 
 $('hasard').onclick = () => entrer(villes[60 + Math.floor(Math.random() * (NV - 60))]);
 carte.onclick = (e) => { const B = carte.getBoundingClientRect(), x = (e.clientX - B.left) / B.width * CT, y = (e.clientY - B.top) / B.height * CT, d = []; for (let i = 0; i < NV; i++) { const k = Math.hypot(MX(villes[i][1]) - x, MY(villes[i][2]) - y); if (k < 45) d.push([k, i]); } d.sort((a, b) => a[0] - b[0]); Object.assign($('repere').style, { left: x / CT * 100 + '%', top: y / CT * 100 + '%', opacity: 1 }); $('ici').textContent = d.length ? 'Près de votre clic :' : 'Aucune commune ici. Cliquez plus près d\'un point.'; montrer(d.slice(0, 5).map((k) => villes[k[1]]), $('choix2')); };
 const ouvrirPhoto = preparerPhoto(villes, trouver); $('ph-ouvrir').onclick = () => ouvrirPhoto(); $('ph-ouvrir2').onclick = () => ouvrirPhoto($('lieu').textContent);
-$('pause').onclick = $('pause0').onclick = () => { fige = !fige; majPause(); }; const majPause = () => { for (const b of [$('pause'), $('pause0')]) { b.textContent = fige ? 'Animer' : 'Figer'; b.setAttribute('aria-pressed', fige); } }; majPause();
+$('pause').onclick = $('pause0').onclick = () => { fige = !fige; majPause(); }; const majPause = () => { for (const b of [$('pause'), $('pause0')]) { nommerB(b, fige ? 'Animer' : 'Figer'); b.setAttribute('aria-pressed', fige); } }; majPause();
 document.querySelectorAll('[data-d]').forEach((b) => b.onclick = () => $(b.dataset.d).showModal()); document.querySelectorAll('[data-x]').forEach((b) => b.onclick = () => b.closest('dialog').close());
 
 // ---------- son, fabriqué sur place : vent, feu, glas
@@ -76,7 +76,7 @@ $('son0').onclick = $('son').onclick = () => {
       const W = ac.createBuffer(1, ac.sampleRate, ac.sampleRate), w = W.getChannelData(0); for (let i = 0; i < w.length; i++) w[i] = Math.random() * 2 - 1;
       souffle = setInterval(() => { if (!son || epoque % 7 || fige || Math.random() > 0.55) return; const c = ac.createBufferSource(), g = ac.createGain(), f = ac.createBiquadFilter(), t = ac.currentTime; c.buffer = W; f.type = 'bandpass'; f.frequency.value = 800 + Math.random() * 2800; g.gain.setValueAtTime(0.03 + Math.random() * 0.10, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.06); c.connect(f).connect(g).connect(ac.destination); c.start(t, Math.random() * 0.9, 0.08); }, 80);
     }
-    ac.resume(); son = !son; for (const b of [$('son'), $('son0')]) { b.textContent = son ? 'Couper le son' : 'Son'; b.setAttribute('aria-pressed', son); } regler();
+    ac.resume(); son = !son; for (const b of [$('son'), $('son0')]) { nommerB(b, son ? 'Couper le son' : 'Son'); b.setAttribute('aria-pressed', son); } regler();
   } catch (e) { $('son').hidden = true; }
 };
 
