@@ -2,7 +2,7 @@
 export const L = 1344, Ht = 756; // dimensions de repère de l'illustration
 const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
 const FS = `precision highp float;
-uniform sampler2D decorA,masquesA,lumieresA,decorB,masquesB,lumieresB,ciel;uniform float fondu;float K;uniform vec2 res;uniform vec4 cadre;uniform vec2 regard;uniform float t,nuit,brume,couleur,chaud,fen,seule,portrait,voile;
+uniform sampler2D decorA,masquesA,lumieresA,decorB,masquesB,lumieresB,ciel;uniform float fondu;float K;uniform vec2 res;uniform vec4 cadre;uniform vec2 regard;uniform float t,marche,nuit,brume,couleur,chaud,fen,seule,portrait,voile;
 float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
 float fbm(vec2 p){float a=.5,s=0.;for(int k=0;k<5;k++){s+=a*vn(p);p=mat2(1.6,1.2,-1.2,1.6)*p+7.3;a*=.5;}return s;}
@@ -20,6 +20,11 @@ void main(){
   float g=vn(I*.006+vec2(-t*.42,t*.05)),fr=vn(I*.05+vec2(-t*1.6,t*.7))-.5;
   vec2 dep=vec2((pow(g,1.6)*6.5-1.6)+fr*2.4,fr*1.3)*m.g;
   vec2 o=vec2(vn(I*vec2(.05,.22)+vec2(t*1.5,-t*.2)),vn(I*vec2(.045,.2)+vec2(t*1.1+9.,t*.3)))-.5;dep+=o*vec2(9.,3.)*eau;
+  if(marche>.01){ // 1914 : la colonne marche, le drapeau flotte
+    float a=clamp((I.x-882.)/151.,0.,1.),dc=abs(I.y-mix(641.,601.,a)),lg=mix(40.,24.,a);float w=(1.-smoothstep(lg*.72,lg,dc))*smoothstep(866.,876.,I.x)*(1.-smoothstep(1036.,1048.,I.x));
+    float b=clamp((I.x-543.)/164.,0.,1.);w+=.55*(1.-smoothstep(13.,20.,abs(I.y-mix(480.,457.,b))))*smoothstep(538.,546.,I.x)*(1.-smoothstep(702.,710.,I.x));
+    dep+=marche*w*vec2(.35*sin(t*3.1+I.x*.24),.95*sin(t*6.2+I.x*.48));
+    vec2 q=I-vec2(676.,419.);dep+=marche*(1.-smoothstep(11.,18.,length(q)))*smoothstep(-13.,9.,q.y)*vec2(1.9*sin(t*4.2-q.y*.42),.8*sin(t*3.3-q.x*.4));}
   vec2 du=clamp((I-dep)/vec2(1344.,756.),.002,.998);
   vec3 c=D(du).rgb;
   // ciel : la plaque glisse derrière le clocher
@@ -72,8 +77,8 @@ const surRoute = (u) => { const d = u * long.at(-1); let i = 1; while (i < long.
 const REGLAGES = ['nuit', 'brume', 'couleur', 'chaud', 'fen', 'seule', 'torches', 'fumee', 'oiseaux', 'fleurs'];
 const E = (s, ...v) => ({ s, ...Object.fromEntries(REGLAGES.map((k, i) => [k, v[i]])) });
 // scène (0 village, 1 Moyen Âge, 2 monument), nuit, brume, couleur, chaud, fenêtres, seule, torches, fumée, oiseaux, fleurs
-export const ETATS = [E(1, 1, .24, 1, 0, 1, 0, 1, .8, 0, 0), E(0, 0, .10, 1.05, .85, 0, 0, 0, 1, 1, 0), E(0, 0, .55, .30, 0, 0, 0, 0, 0, 0, 0), E(2, 0, .10, .92, 0, 0, 0, 0, .35, 0, 1), E(4, .86, .10, .85, 0, 0, 1, 0, 0, 0, 0), E(3, 0, 0, 1.45, 0, 0, 0, 0, .15, 1, .5), E(0, 0, .06, 1, 0, 0, 0, 0, 1, 1, 0), E(1, 1, .10, 1, 0, 1, 0, 1, .9, 0, 0), E(4, 0, .08, .72, .1, 0, 0, 0, .25, 0, 0)];
-const FICHIERS = [['decor.webp', 'masques.png', 'lumieres.png'], ['moyenage.webp', 'moyenage-masques.png', 'moyenage-lumieres.png'], ['monument.webp', 'monument-masques.png', null], ['aujourdhui.webp', 'aujourdhui-masques.png', null], ['occupation.webp', 'occupation-masques.png', 'lumieres.png']], CENTRE = [505, 560, 800, 610, 640];
+export const ETATS = [E(1, 1, .24, 1, 0, 1, 0, 1, .8, 0, 0), E(0, 0, .10, 1.05, .85, 0, 0, 0, 1, 1, 0), E(0, 0, .55, .30, 0, 0, 0, 0, 0, 0, 0), E(2, 0, .10, .92, 0, 0, 0, 0, .35, 0, 1), E(4, .86, .10, .85, 0, 0, 1, 0, 0, 0, 0), E(3, 0, 0, 1.45, 0, 0, 0, 0, .15, 1, .5), E(0, 0, .06, 1, 0, 0, 0, 0, 1, 1, 0), E(1, 1, .10, 1, 0, 1, 0, 1, .9, 0, 0), E(4, 0, .08, .72, .1, 0, 0, 0, .25, 0, 0), E(5, 0, .06, 1.2, .12, 0, 0, 0, .7, 1, 0)];
+const FICHIERS = [['decor.webp', 'masques.png', 'lumieres.png'], ['moyenage.webp', 'moyenage-masques.png', 'moyenage-lumieres.png'], ['monument.webp', 'monument-masques.png', null], ['aujourdhui.webp', 'aujourdhui-masques.png', null], ['occupation.webp', 'occupation-masques.png', 'lumieres.png'], ['depart.webp', 'depart-masques.png', null]], CENTRE = [505, 560, 800, 610, 640, 760];
 // aujourd'hui : éoliennes (moyeu, pale) et trajet du cycliste, en pixels de l'image d'origine
 const EOL = [[2225, 487, 36], [2306, 487, 38], [2367, 507, 26], [2420, 507, 23]], VELO = [[2062, 1116], [1990, 1090], [1930, 1073], [1846, 1050.5], [1800, 1038], [1750, 1031], [1690, 1029], [1630, 1022], [1570, 1008]], K0 = 1344 / 2576;
 
@@ -89,19 +94,21 @@ export async function creerGravure(toile, calque) {
   const lier = (n, x, u0) => { gl.activeTexture(gl.TEXTURE0 + u0); gl.bindTexture(gl.TEXTURE_2D, x); gl.uniform1i(U(n), u0); }, poser = (c, i) => ['decor', 'masques', 'lumieres'].forEach((n, k) => lier(n + c, scenes[i].pret[k], (c === 'A' ? 0 : 3) + k));
   const [tc] = await Promise.all([texture('ciel.webp'), charger(0)]); lier('ciel', tc, 6); let sA = 0, sB = 0, fondu = 1, veut = 0, centre = CENTRE[0]; poser('A', 0); poser('B', 0);
   const suivre = () => { if (veut === sB || !scenes[veut]?.pret) { if (veut !== sB) charger(veut); return; } if (veut === sA && fondu < 1) { [sA, sB] = [sB, sA]; fondu = 1 - fondu; } else { if (fondu > 0.5) sA = sB; sB = veut; fondu = 0; } poser('A', sA); poser('B', sB); };
-  setTimeout(() => { charger(1); charger(2); charger(3); charger(4); }, 1500);
-  const cx = calque.getContext('2d'), e = { ...ETATS[6] }; let dec = 60, but = ETATS[6], t = 0, W = 1, H = 1, q = 1, por = false, reg = [0, 0];
+  setTimeout(() => { charger(1); charger(2); charger(3); charger(4); charger(5); }, 1500);
+  const cx = calque.getContext('2d'), e = { ...ETATS[6] }; let net = true; // cadrage : jusqu'où descendre pour que l'essentiel reste au-dessus du panneau
+  const bas2 = (pied, vue, mi, ma) => Math.max(mi, Math.min(ma, pied - vue)), viser = (vue) => sB === 2 ? bas2(655, vue, 60, 122) : sB === 5 ? bas2(682, vue, 88, 185) : sB === 4 && but === ETATS[8] ? bas2(652, vue, 88, 150) : sB > 2 ? 88 : 60;
+  let dec = 60, but = ETATS[6], t = 0, W = 1, H = 1, q = 1, por = false, reg = [0, 0];
   const velo = new Image(); velo.src = './cycliste.png';
   const bouffees = Array.from({ length: 34 }, (_, i) => ({ c: i % 4, k: i / 34 })), CH = [[281, 320], [369, 322], [727, 325], [683, 322]], ois = Array.from({ length: 9 }, (_, i) => i), pet = Array.from({ length: 26 }, (_, i) => [(i * 0.618) % 1, (i * 0.377) % 1, 0.6 + (i % 5) * 0.12, i % 3]);
   return {
-    e, bas: 0, haut: 0, prete: (i) => charger(ETATS[i].s), aller(i, sec) { but = ETATS[i]; veut = but.s; if (sec) { Object.assign(e, but); charger(veut).then(() => { suivre(); fondu = 1; centre = CENTRE[veut]; }); } },
+    e, bas: 0, haut: 0, prete: (i) => charger(ETATS[i].s), aller(i, sec) { but = ETATS[i]; veut = but.s; if (sec) { Object.assign(e, but); charger(veut).then(() => { suivre(); fondu = 1; net = true; centre = CENTRE[veut]; }); } },
     taille(w, h, d) { W = w; H = h; q = d; por = w < h; for (const c of [toile, calque]) { c.width = Math.round(w * d); c.height = Math.round(h * d); } gl.viewport(0, 0, toile.width, toile.height); },
     image(dt, rx, ry) {
       t += dt; const k = 1 - Math.exp(-dt * 0.9); for (const n of REGLAGES) e[n] += (but[n] - e[n]) * k; reg = [rx, ry];
       suivre(); fondu = Math.min(1, fondu + dt / 3.2); centre += (CENTRE[veut] - centre) * (1 - Math.exp(-dt * 0.8)); gl.uniform1f(U('fondu'), fondu); const vm = sB === 1 ? fondu : sA === 1 ? 1 - fondu : 0;
-      const z = 1.025 + Math.sin(t * 0.045) * 0.018, haut = por ? H * 0.40 : 0; let s = (por ? (H - haut) / 650 : this.bas ? Math.min(Math.max(W / 1290, (H - this.haut) / 700), (H - this.bas - this.haut) / 430) : Math.max(W / L, (H - 40) / 700)) * (this.bas ? 1 + (z - 1) * 0.35 : z); const x = por ? W * 0.5 - (centre + Math.sin(t * 0.05) * (60 - 20 * (sB === 2))) * s : (W - L * s) / 2 + Math.sin(t * 0.06) * 5, y = por ? H - 735 * s - this.bas * 0.94 : this.bas ? this.haut - (dec += ((sB === 2 ? Math.max(60, Math.min(122, 655 - (H - this.bas - this.haut) / s)) : sB > 2 ? 88 : 60) - dec) * (fondu >= 1 ? 1 : 0.04)) * s : (H - 6 - Ht * s) * (H > Ht * s ? 1 : 0.62);
+      const z = 1.025 + Math.sin(t * 0.045) * 0.018, haut = por ? H * 0.40 : 0; let s = (por ? (H - haut) / 650 : this.bas ? Math.min(Math.max(W / 1290, (H - this.haut) / 700), (H - this.bas - this.haut) / 430) : Math.max(W / L, (H - 40) / 700)) * (this.bas ? 1 + (z - 1) * 0.35 : z); const x = por ? W * 0.5 - (centre + Math.sin(t * 0.05) * (60 - 20 * (sB === 2))) * s : (W - L * s) / 2 + Math.sin(t * 0.06) * 5, y = por ? H - 735 * s - this.bas * 0.94 : this.bas ? this.haut - (dec += (viser((H - this.bas - this.haut) / s) - dec) * (net ? 1 : 1 - Math.exp(-dt * 0.7))) * s : (H - 6 - Ht * s) * (H > Ht * s ? 1 : 0.62);
       for (const n of ['nuit', 'brume', 'couleur', 'chaud', 'fen', 'seule']) gl.uniform1f(U(n), e[n]);
-      gl.uniform1f(U('t'), t); gl.uniform1f(U('portrait'), por ? 1 : 0); gl.uniform1f(U('voile'), 0); gl.uniform2f(U('res'), toile.width, toile.height); gl.uniform4f(U('cadre'), x * q, y * q, s * q, 0); gl.uniform2f(U('regard'), rx, ry); gl.drawArrays(gl.TRIANGLES, 0, 3);
+      net = false; gl.uniform1f(U('t'), t); gl.uniform1f(U('marche'), sB === 5 ? fondu : sA === 5 ? 1 - fondu : 0); gl.uniform1f(U('portrait'), por ? 1 : 0); gl.uniform1f(U('voile'), 0); gl.uniform2f(U('res'), toile.width, toile.height); gl.uniform4f(U('cadre'), x * q, y * q, s * q, 0); gl.uniform2f(U('regard'), rx, ry); gl.drawArrays(gl.TRIANGLES, 0, 3);
       cx.setTransform(q, 0, 0, q, 0, 0); cx.clearRect(0, 0, W, H); const T = (X, Y) => { const p = Math.min(1, Math.max(0, (Y - 180) / 540)); const pr = p * p * (3 - 2 * p); return [x + (X - rx * (pr - 0.45) * 9) * s, y + (Y - ry * (pr - 0.45) * 9) * s]; };
       cx.save(); cx.beginPath(); cx.rect(x + 46 * s, por ? 0 : y + 40 * s, 1252 * s, por ? H : 676 * s); cx.clip();
       const lum = e.torches * Math.max(0, vm * 1.6 - 0.6);
