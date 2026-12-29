@@ -52,7 +52,7 @@ function accueil(m) {
 $('retour').onclick = $('marque').onclick = () => accueil();
 const MODES = [['Nom d\'un village ou d\'une ville', 'Entrer'], ['Nom de la commune à honorer', 'Se recueillir'], ['Nom d\'un disparu ou d\'un combattant', 'Rechercher']];
 function viser(i) { intention = i; document.querySelectorAll('[data-m]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.m === i)); $('nom').placeholder = MODES[i][0]; $('nom').setAttribute('aria-label', MODES[i][0]); $('aller').textContent = MODES[i][1]; $('nom').value = ''; $('choix').textContent = i === 2 ? 'Cette recherche ouvrira avec les premiers dépôts des familles.' : ''; }
-document.querySelectorAll('[data-m]').forEach((o) => o.onclick = () => { const m = +o.dataset.m; if (o.closest('header')) accueil(m); viser(m); if (mode === 'france') $('nom').focus({ preventScroll: true }); }); viser(0);
+document.querySelectorAll('[data-m]').forEach((o) => o.onclick = () => { const m = +o.dataset.m; viser(m); if (mode === 'france') $('nom').focus({ preventScroll: true }); }); viser(0);
 const net = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[-' ]+/g, ' ').trim(), noms = villes.map((x) => net(x[0]));
 function trouver(q) { q = net(q); if (!q) return []; const d = [], c = []; noms.forEach((n, i) => { if (n === q) d.unshift(i); else if (n.startsWith(q)) d.push(i); else if (n.includes(q)) c.push(i); }); return [...d, ...c].slice(0, 4).map((i) => villes[i]); }
 const montrer = (L, ou = $('choix'), vide) => { ou.textContent = vide ? 'Cette commune n\'est pas encore dans l\'essai.' : ''; L.forEach((x) => { const o = document.createElement('button'); o.type = 'button'; o.textContent = x[0]; o.onclick = () => entrer(x); ou.append(o); }); };
