@@ -1,6 +1,6 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js';
-import { preparerPhoto } from './photo.js';
+import { creerGravure } from './gravure.js?v=12292040';
+import { preparerPhoto } from './photo.js?v=12292040';
 const $ = (i) => document.getElementById(i), EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'Le soir tombe sur les moissons. On attend des nouvelles de Paris.'],
