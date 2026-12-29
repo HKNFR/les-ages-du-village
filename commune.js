@@ -10,6 +10,7 @@ export function phrase(f, i) {
     const [s, an] = [[13, 1350], [17, 1789]][i], L = f.m.filter((m) => m[2] <= s);
     return L.length ? `Un lieu protégé plus ancien que ${an} : ${L[0][0]}${L.length > 1 ? `, et ${L.length - 1} autre${L.length > 2 ? 's' : ''}` : ''}.` : '';
   }
+  if (i === 11) { const n = en(f, 1954), v = en(f, 1936); return n == null ? '' : `${hab(n)} en 1954${v != null ? `, contre ${nb(v)} en 1936` : ''}.`; }
   const a = [1911, 1921, 1936, 2025][i - 2], n = en(f, a), v = en(f, 1911); if (n == null) return '';
   return i === 3 && v != null ? `${hab(n)} en 1921, contre ${nb(v)} en 1911.` : `${hab(n)} en ${a}.`;
 }
