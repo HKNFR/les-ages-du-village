@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mémoire de nos villages</title>
+<meta name="claude:search" content="Prototype de site mémoriel sur les communes de France, comme une gravure ancienne qui bouge : papier vieilli, carte routière, bleuets et coquelicots. On cherche sa commune, on entre dans un paysage 3D animé et on traverse six époques, du Moyen Âge à aujourd'hui, avec une page pour photographier un monument aux morts et en relever les noms, et un recueillement où les noms des morts de chaque guerre apparaissent un par un au son du glas.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--papier:#f4ebd7;--encre:#33241a;--brun:#7d5a37;--trait:#c9b48e;--t:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--papier);color:var(--encre);font:17px/1.4 "Source Sans 3",system-ui,sans-serif;overflow:hidden}
+#vue{position:fixed;inset:0;width:100%;height:100%;display:block}
+[hidden]{display:none!important}
+button,input{font:600 17px "Source Sans 3",system-ui,sans-serif;color:var(--encre);min-height:44px;border:1px solid var(--trait);background:#fbf6ea;border-radius:6px;padding:6px 14px}
+button{cursor:pointer}button:hover{background:#efe2c6}button:focus-visible,input:focus-visible,#carte:focus-visible{outline:3px solid #2f55a4;outline-offset:2px}
+h1,h2{font-family:var(--t);font-weight:700;line-height:1;margin:0;text-wrap:balance}p{margin:0}
+#voile{position:fixed;inset:0;background:var(--papier);opacity:0;pointer-events:none;transition:opacity .9s;z-index:5}#voile.on{opacity:1}
+header{position:fixed;inset:0 0 auto;z-index:4;height:62px;display:flex;align-items:center;gap:14px;padding:0 clamp(12px,4vw,48px);background:#faf4e6;border-top:5px solid #3a2a1c;border-bottom:1px solid var(--trait)}
+header svg{flex:none;align-self:flex-start;margin-top:-5px}
+header strong{font:700 21px/1.05 var(--t);text-transform:uppercase}
+header nav{margin-left:auto;display:flex;align-self:stretch}header nav button{border:0;border-bottom:4px solid transparent;border-radius:0;background:none;font-weight:400}header nav button[aria-pressed=true]{background:#efe2cd;border-color:var(--brun)}
+@media(max-width:820px){header nav{display:none}}
+.p{position:fixed;inset:62px 0 0;pointer-events:none}.p>*{pointer-events:auto}
+#fr{position:absolute;right:clamp(10px,4vw,90px);top:6px;height:min(72vh,50vw);aspect-ratio:1;mix-blend-mode:multiply;transition:opacity .8s}
+#carte{width:100%;height:100%;display:block;transition:transform 2.4s cubic-bezier(.6,0,.3,1);cursor:crosshair}
+.part #carte{transform:scale(5)}.part #tete{opacity:0;pointer-events:none}
+#repere{position:absolute;width:34px;height:34px;margin:-17px;border:3px solid #a3271c;border-radius:50%;opacity:0;transition:opacity .4s}.part #repere{opacity:1}
+#tete{position:absolute;left:clamp(20px,6vw,120px);top:clamp(12px,5vh,56px);width:min(480px,42vw);display:grid;gap:10px;transition:opacity .5s}
+h1{font-size:clamp(33px,5.6vw,64px);text-transform:uppercase}#tete>p{font-size:18px;max-width:440px}
+.boite{width:min(520px,100%);background:#fbf6eaf2;border:1px solid var(--trait);border-radius:9px;box-shadow:0 3px 14px #5a3d1c33;padding:0 10px 10px;margin-top:6px;overflow:hidden}
+.onglets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 -10px 10px}.onglets button{border:0;border-radius:0;background:#eadcc0;min-height:58px;padding:6px;line-height:1.15}.onglets button[aria-pressed=true]{background:none}
+.ligne{display:flex;gap:8px}.ligne input{flex:1;font-weight:400;background:#fff}.ligne input::placeholder{color:#6d5d4c}#aller,#hasard{background:var(--brun);border-color:var(--brun);color:#fff}#hasard{background:none;border:0;color:#6b4420;text-decoration:underline;width:100%}
+#choix{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#choix:not(:empty){padding-top:10px}
+.fl{z-index:1;position:absolute;pointer-events:none;transform-origin:50% 100%;animation:v 5s ease-in-out infinite alternate}@keyframes v{from{rotate:-3.5deg}to{rotate:4.5deg}}
+.nuit #tete h1,.nuit #tete>p,.nuit footer{color:#fff3d8;text-shadow:0 2px 18px #050a1c,0 0 4px #050a1c}
+#carte{filter:none}.nuit #fr{mix-blend-mode:screen;opacity:.8}.nuit #carte{filter:invert(1) sepia(1) saturate(2.2) hue-rotate(-12deg) contrast(1.45) brightness(.8)}
+#ciel{position:absolute;left:50%;translate:-50%;bottom:30px;display:flex;gap:8px;white-space:nowrap}
+footer{position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:13px;pointer-events:none}
+#village{display:flex;flex-direction:column;justify-content:space-between;padding:12px clamp(16px,5vw,64px) 10px}
+.haut{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.outils{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+h2{font-size:clamp(34px,5vw,56px)}#epoque{font:italic 600 21px var(--t)}
+.bas{display:grid;gap:10px;pointer-events:none}.bas>*{pointer-events:auto}#recit{font:600 clamp(20px,2.2vw,25px)/1.25 var(--t);max-width:620px;min-height:2.5em;display:flex;align-items:end}
+#dates{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}#dates button{border:0;border-top:4px solid var(--trait);border-radius:0;background:none;padding:6px 0;text-align:left;font:700 clamp(18px,4.6vw,27px) var(--t)}#dates button[aria-pressed=true]{border-color:#a3271c;color:#a3271c}
+small{font-size:13px}
+body:has(dialog[open]) :is(header,#village){visibility:hidden}#lieu,#epoque,#recit{text-shadow:0 0 5px #f4ebd7,0 0 10px #f4ebd7,0 0 18px #f4ebd7,0 0 26px #f4ebd7}#dates,#guerres,#rang{font-variant-numeric:lining-nums}
+#ph-ouvrir{width:100%;margin-top:4px}#hasard{min-height:40px}
+dialog#photo{background:var(--papier);color:var(--encre);overflow-y:auto}dialog#photo[open]{display:block}
+#photo button{color:var(--encre);background:#fbf6ea;border-color:var(--trait)}#photo button:hover{background:#efe2c6}#photo button.fort{background:#a3271c;border-color:#a3271c;color:#fff}#photo button:disabled{background:#e4d8bf;border-color:#e4d8bf;color:#6d5d4c;cursor:default}
+#photo .col{max-width:860px;margin:auto;display:grid;gap:26px;padding-bottom:40px}#photo .haut button{flex:none}#photo select{font-family:"Source Sans 3",system-ui,sans-serif}#photo section{display:grid;gap:10px;justify-items:start}#photo h3{font:700 27px/1.1 var(--t);margin:0}
+#photo label.btn{display:inline-flex;align-items:center;min-height:48px;padding:6px 18px;border-radius:6px;background:var(--brun);color:#fff;font-weight:600;cursor:pointer}#photo label.btn:focus-within{outline:3px solid #2f55a4;outline-offset:2px}#ph-fichiers{position:absolute;opacity:0;width:1px;height:1px}
+#ph-photos{display:flex;flex-wrap:wrap;gap:10px;--f:none}#ph-photos>div{display:grid;gap:6px}#ph-photos img{height:190px;max-width:100%;border:6px solid #fff;box-shadow:0 2px 8px #4a321a66;filter:var(--f);cursor:zoom-in;object-fit:contain}#ph-photos img.grand{height:auto;width:100%;cursor:zoom-out}#ph-photos>div:has(.grand){flex-basis:100%}
+#photo input[type=text],#photo select{background:#fff;font-weight:400;font-size:17px;min-height:44px;border:1px solid #a88e64;border-radius:6px;color:var(--encre);padding:6px 10px;width:100%}#photo input[type=range]{accent-color:#a3271c;width:min(320px,80vw);padding:0}
+#ph-commune{max-width:420px}#ph-propos{display:flex;flex-wrap:wrap;gap:8px}#ph-etat:not(:empty){background:#fbf6ea;border:1px solid var(--trait);border-radius:6px;padding:10px 14px}
+#ph-lignes{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:8px}#ph-lignes li{display:grid;grid-template-columns:1.3fr 1.3fr 1.3fr 1.1fr auto;gap:6px;padding:6px;border-radius:8px}#ph-lignes li.doute{background:#f3d9a5}
+@media(max-width:700px){#ph-lignes li{grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--trait)}#ph-lignes li button{grid-column:1/-1}}
+.act{display:flex;flex-wrap:wrap;gap:8px}
+#lire{background:#a3271c;border-color:#a3271c;color:#fff}
+dialog{border:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;padding:18px clamp(16px,5vw,64px);background:#14100dde;color:#f7eedb;opacity:1}dialog::backdrop{background:none}
+dialog[open]{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:14px}
+dialog .haut{align-items:center}dialog h2{font-size:clamp(28px,4vw,42px)}
+dialog button{background:none;color:#f7eedb;border-color:#a8926c}dialog button:hover{background:#3a2d22}
+#guerres{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 8px}#guerres button{flex:none}#guerres button[aria-pressed=true]{background:#f7eedb;color:#33241a}
+#fiche{align-self:center;justify-self:center;text-align:center;display:grid;gap:10px;opacity:0;transition:opacity .3s}#fiche.la{opacity:1;transition:opacity 2.2s}
+#qui{font:700 clamp(40px,8vw,88px)/1 var(--t);text-wrap:balance}#quoi{font:600 clamp(20px,2.6vw,27px) var(--t)}#sort{font:italic 600 clamp(20px,2.6vw,27px) var(--t)}
+.pied{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}.pied p{flex-basis:100%;text-align:center}
+@media(orientation:portrait){header{display:none}.p{inset:0}#tete{left:16px;right:16px;width:auto;top:16px;gap:8px;text-align:center}h1{font-size:clamp(32px,9.6vw,60px)}#tete>p{display:none}#fr{left:50%;right:auto;top:clamp(330px,41vh,400px);height:auto;width:min(92vw,40vh);translate:-50% 0}.fl{scale:.62!important;bottom:-10px!important}}
+@media(max-height:640px) and (orientation:landscape){#tete>p,#hasard{display:none}}
+@media(prefers-reduced-motion:reduce){.fl{animation:none}#carte{transition:none}}
+#attente{position:fixed;inset:0;z-index:9;display:grid;place-content:center;text-align:center;padding:24px;background:var(--papier);transition:opacity 1s;font:italic 600 24px var(--t)}
+</style>
+</head>
+<body>
+<canvas id="vue" role="img" aria-label="Gravure animée d'un village, de sa rivière et de son monument aux morts"></canvas>
+<header>
+  <svg width="42" height="66" viewBox="0 0 42 66" aria-hidden="true"><path d="M8 0H17V64L12 59L8 64Z" fill="#27428c"/><path d="M17 0H26V64H17Z" fill="#fff"/><path d="M26 0H35V64L31 59L26 64Z" fill="#b5281e"/><circle cx="21" cy="32" r="18" fill="#c39a68" stroke="#8a6238" stroke-width="2"/><circle cx="21" cy="32" r="14" fill="none" stroke="#8a6238"/><path d="M12 40V31L16 27L19 30V40Z M19 40V24L21.500 17L24 24V40Z M24 40V30L28 27L31 31V40Z" fill="#6d4823"/></svg>
+  <strong>Mémoire de nos villages</strong>
+  <nav aria-label="Rubriques"><button data-m="0">Histoire des villages</button><button data-m="1">Mémoire de guerre</button><button data-m="2">Recherche des disparus</button></nav>
+</header>
+<main id="france" class="p">
+  <div id="fr"><canvas id="carte" aria-label="Carte de France, touchez une commune"></canvas><div id="repere"></div></div>
+  <div id="tete"><h1>Mémoire de nos villages</h1><p>L'histoire de chaque commune de France, et la mémoire de ses guerres, de ses morts et de ses disparus.</p>
+    <form class="boite" id="forme"><div class="onglets"><button type="button" data-m="0">Un village</button><button type="button" data-m="1">Ses morts</button><button type="button" data-m="2">Un disparu</button></div>
+      <div class="ligne"><input id="nom" type="text" autocomplete="off"><button id="aller">Entrer</button></div><div id="choix" aria-live="polite"></div><button type="button" id="hasard">Un village au hasard</button><button type="button" id="ph-ouvrir">J'ai photographié un monument</button></form></div>
+  <div id="ciel"><button type="button" id="bascule">Faire tomber la nuit</button><button type="button" id="son0" aria-pressed="false">Son</button></div>
+  <footer>Essai avec 8 685 communes, source GeoNames</footer>
+</main>
+<main id="village" class="p" hidden>
+  <div class="haut"><div><h2 id="lieu"></h2><p id="epoque"></p></div><div class="outils"><button id="retour">La carte</button><button id="son" aria-pressed="false">Son</button><button id="pause" aria-pressed="false">Figer</button></div></div>
+  <div class="bas"><p id="recit" aria-live="polite"></p><div><button id="lire" type="button" hidden>Lire les noms</button> <button id="ph-ouvrir2" type="button" hidden>Photographier le monument</button></div><nav id="dates" aria-label="Époques"></nav><small>Paysage d'ambiance généré, pas une reconstitution du lieu.</small></div>
+</main>
+<dialog id="photo" aria-labelledby="ph-titre"><div class="col">
+  <div class="haut"><h2 id="ph-titre">J'ai photographié un monument</h2><button type="button" id="ph-fermer">Fermer</button></div>
+  <section><h3>Les photos</h3><p>Une par face, de près et bien droites. Le matin ou le soir, la lumière rasante fait ressortir les lettres.</p>
+    <label class="btn" for="ph-fichiers">Prendre ou choisir des photos</label><input id="ph-fichiers" type="file" accept="image/*" multiple>
+    <div id="ph-photos"></div><div hidden><label for="ph-contraste">Faire ressortir les lettres</label><br><input id="ph-contraste" type="range" min="0" max="100" value="0"></div></section>
+  <section><h3><label for="ph-commune">La commune</label></h3><input id="ph-commune" type="text" autocomplete="off" placeholder="Nom de la commune"><p id="ph-gps"></p><div id="ph-propos"></div></section>
+  <section><h3>Les noms</h3><p>Les photos sont lues par Claude, avec votre accord. Rien n'est envoyé au site.</p><button type="button" class="fort" id="ph-lire" disabled>Lire les noms sur les photos</button><p id="ph-etat" role="status"></p>
+    <p><strong id="ph-compte"></strong></p><ol id="ph-lignes"></ol><div class="act"><button type="button" id="ph-ajout">Ajouter un nom</button><button type="button" id="ph-copier">Copier la liste</button></div></section>
+</div></dialog>
+<dialog id="recueil" aria-labelledby="titreR">
+  <div class="haut"><h2 id="titreR">Village d'exemple</h2><button type="button" id="fermer">Fermer</button></div>
+  <nav id="guerres" aria-label="Guerres"></nav>
+  <div id="fiche" aria-live="polite"><p id="qui"></p><p id="quoi"></p><p id="sort"></p></div>
+  <div class="pied"><p><strong>Noms fictifs, pour l'essai.</strong> <span id="rang"></span></p><button type="button" id="suivant">Nom suivant</button><button type="button" id="cloche">Entendre la cloche</button></div>
+</dialog>
+<div id="voile"></div>
+<div id="attente"><p id="etat">On déplie la carte…</p></div>
+<script>
+{const pet=(n,r,f)=>Array.from({length:n},(_,i)=>`<path transform="rotate(${i*360/n})" d="${f}" />`).join('');
+const bl=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><g fill="#3f63b8" stroke="#27407f" stroke-width=".8">${pet(9,0,'M0 -4L-7 -20L-3 -18L0 -24L3 -18L7 -20Z')}</g><circle r="6" fill="#3b2c66"/></g>`;
+const co=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><g fill="#c8402c" stroke="#8f2418" stroke-width=".8">${pet(4,0,'M0 0C-20 -6 -17 -25 0 -24C17 -25 20 -6 0 0Z')}</g><circle r="5.500" fill="#2a1a18"/></g>`;
+const tige=d=>`<path d="${d}" fill="none" stroke="#66733f" stroke-width="3"/>`;
+const b=(c,h)=>document.getElementById('france').insertAdjacentHTML('beforeend',`<svg class="fl" style="${c}" width="130" height="170" viewBox="0 0 130 170" aria-hidden="true">${h}</svg>`);
+b('left:-12px;bottom:40px',tige('M60 170Q50 110 40 50M60 170Q74 120 92 84')+bl(40,46,1.15)+bl(92,80,.9));
+b('right:-14px;bottom:-24px;scale:.8;animation-delay:-2s',tige('M66 170Q58 110 44 62M66 170Q80 120 90 44M66 170Q50 140 26 116')+co(90,42,1.2)+bl(44,60,1)+co(26,114,.85));}
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
