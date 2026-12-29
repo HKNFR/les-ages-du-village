@@ -1,6 +1,6 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12292052';
-import { preparerPhoto } from './photo.js?v=12292052';
+import { creerGravure } from './gravure.js?v=12292144';
+import { preparerPhoto } from './photo.js?v=12292144';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'Le soir tombe sur les moissons. On attend des nouvelles de Paris.'],
@@ -32,7 +32,7 @@ function dessinerCarte() {
 document.fonts.load('italic 600 20px "Cormorant Garamond"').catch(() => 0).then(dessinerCarte);
 
 let mode = 'france', intention = 0, epoque = 6, fige = matchMedia('(prefers-reduced-motion: reduce)').matches, soir = 14, filtre; const T = { value: 0 }, px = { x: 0, y: 0, u: 0, v: 0 };
-let qual = Math.min(devicePixelRatio, 1.6); const taille = () => { if (mode === 'village') { decor.bas = $('panneau').offsetHeight; decor.haut = 58; } decor.taille($('scene').clientWidth, $('scene').clientHeight, qual); }; addEventListener('resize', taille); taille();
+let qual = Math.min(devicePixelRatio, 2); const taille = () => { if (mode === 'village') { decor.bas = $('panneau').offsetHeight; decor.haut = 58; } decor.taille($('scene').clientWidth, $('scene').clientHeight, qual); }; addEventListener('resize', taille); taille();
 addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; px.y = e.clientY / innerHeight * 2 - 1; });
 
 function choisirEpoque(i, sec) { epoque = i; decor.aller(i, sec); $('epoque').textContent = EPOQUES[i][1]; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0 || i === 4); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', k === i)); $('lire').hidden = i < 3; $('ph-ouvrir2').hidden = i !== 5; regler(); taille(); }
@@ -107,6 +107,12 @@ $('recueil').addEventListener('close', () => clearTimeout(suite));
 // ---------- boucle
 let avant = performance.now(), lent = 0, vu = 0;
 function image(dt) { const d = fige ? 0 : dt; T.value += d; px.u += (px.x - px.u) * 0.04; px.v += (px.y - px.v) * 0.04; if (mode === 'france' && scrollY < 80 && (soir -= d) < 0 && document.activeElement !== $('nom')) jour(1); decor.image(fige ? 1e-6 : dt, fige ? 0 : px.u, fige ? 0 : px.v); if (filtre && son) filtre.frequency.value = 330 + 170 * Math.sin(T.value * 0.4) * Math.sin(T.value * 0.17); }
-function boucle(n) { requestAnimationFrame(boucle); const brut = n - avant; avant = n; if (scrollY > innerHeight * 1.1) return; image(Math.min(0.05, brut / 1000)); if (++vu > 40 && !document.hidden) { lent = lent * 0.95 + brut * 0.05; if (lent > 32 && qual > 0.7) { qual = Math.max(0.7, qual * 0.82); taille(); vu = 0; lent = 0; } } }
+// Si l'appareil peine, on affiche moins d'images par seconde avant de toucher à la netteté, qui ne descend jamais sous 1.
+let saut = 1, tour = 0, cumul = 0; const net1 = Math.min(1, devicePixelRatio);
+function boucle(n) {
+  requestAnimationFrame(boucle); const brut = n - avant; avant = n; if (scrollY > innerHeight * 1.1 || document.hidden) return; cumul += brut; if (++tour % saut) return;
+  image(Math.min(0.1, cumul / 1000)); lent = lent * 0.95 + cumul / saut * 0.05; cumul = 0;
+  if (++vu > 45 && lent > 24) { if (qual > 1.35) qual = 1.35; else if (saut < 2) saut = 2; else if (qual > net1) qual = Math.max(net1, qual * 0.85); else if (saut < 3) saut = 3; else return; taille(); vu = 0; lent = 0; }
+}
 image(0.016); $('attente').style.opacity = 0; setTimeout(() => $('attente').remove(), 900);
 window.__essai = { image, entrer, trouver, choisirEpoque, jour }; requestAnimationFrame(boucle);

@@ -7,15 +7,14 @@ float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
 float fbm(vec2 p){float a=.5,s=0.;for(int k=0;k<5;k++){s+=a*vn(p);p=mat2(1.6,1.2,-1.2,1.6)*p+7.3;a*=.5;}return s;}
 vec4 D(vec2 p){return K<.002?texture2D(decorA,p):K>.998?texture2D(decorB,p):mix(texture2D(decorA,p),texture2D(decorB,p),K);}
-vec4 M(vec2 p){return mix(texture2D(masquesA,p),texture2D(masquesB,p),K);}
-vec4 Lu(vec2 p){return mix(texture2D(lumieresA,p),texture2D(lumieresB,p),K);}
+vec4 M(vec2 p){return K<.002?texture2D(masquesA,p):K>.998?texture2D(masquesB,p):mix(texture2D(masquesA,p),texture2D(masquesB,p),K);}
+vec4 Lu(vec2 p){return K<.002?texture2D(lumieresA,p):K>.998?texture2D(lumieresB,p):mix(texture2D(lumieresA,p),texture2D(lumieresB,p),K);}
 void main(){
   vec2 px=vec2(gl_FragCoord.x,res.y-gl_FragCoord.y);vec2 I=(px-cadre.xy)/cadre.z; // coordonnées de l'illustration
   float prof=smoothstep(180.,720.,I.y);I+=regard*(prof-.45)*9.;
   // l'aquarelle se répand depuis la colline
-  float av=fbm(I*.011)*.55+fbm(I*.05)*.12+distance(I,vec2(700.,330.))/1500.;K=smoothstep(av-.09,av+.09,fondu*1.32-.10);
+  if(fondu>.999)K=1.;else{float av=fbm(I*.011)*.55+fbm(I*.05)*.12+distance(I,vec2(700.,330.))/1500.;K=smoothstep(av-.09,av+.09,fondu*1.32-.10);}
   vec2 uv=I/vec2(1344.,756.);vec2 cu=clamp(uv,.002,.998);
-  vec3 pap=vec3(.945,.905,.822)-.05*fbm(I*.012+3.)-.03*fbm(I*vec2(.7,.6));
   float dedans=smoothstep(43.,49.,I.x)*smoothstep(1301.,1295.,I.x)*smoothstep(37.,43.,I.y)*smoothstep(719.,713.,I.y);
   vec4 m=M(cu);float eau=m.b*(1.-smoothstep(.35,.7,m.g));
   float g=vn(I*.006+vec2(-t*.42,t*.05)),fr=vn(I*.05+vec2(-t*1.6,t*.7))-.5;
@@ -26,8 +25,8 @@ void main(){
   // ciel : la plaque glisse derrière le clocher
   float sy=clamp((I.y-46.)/262.,0.,1.);vec2 su=vec2((I.x+t*5.5)/1568.,sy);su+=(vec2(fbm(I*.006+t*.02),fbm(I*.006+5.-t*.02))-.5)*vec2(.012,.03);
   vec3 cl=texture2D(ciel,vec2(fract(su.x),clamp(su.y,.01,.99))).rgb;float lc=dot(cl,vec3(.3,.59,.11));
-  float sk=smoothstep(.45,.55,M(cu).r)*dedans;
-  float ny=fbm(vec2(I.x*.0042+t*.022,I.y*.010)+fbm(I*.008+t*.012));
+  float sk=smoothstep(.45,.55,m.r)*dedans;
+  float ny=sk>0.?fbm(vec2(I.x*.0042+t*.022,I.y*.010)+fbm(I*.008+t*.012)):.5;
   // jour : couleur et chaleur
   float l=dot(c,vec3(.3,.59,.11));c=mix(vec3(l)*vec3(1.05,1.,.90),c,couleur);
   c*=mix(vec3(1.),vec3(1.10,.93,.74),chaud*.8);
@@ -53,14 +52,15 @@ void main(){
   c+=eau*(1.-nuit)*pow(max(o.x+o.y+.25,0.),3.)*.42;
   // brume : elle cache ce que l'on ignore encore
   float eg=smoothstep(120.,60.,abs(I.x-470.))*smoothstep(385.,300.,I.y);
-  float br=smoothstep(.22,.86,fbm(I*vec2(.0045,.013)+vec2(t*.05,0.))+.27)*brume*smoothstep(215.,330.,I.y)*(1.-smoothstep(560.,700.,I.y)*.65)*(1.-eg);
-  c=mix(c,mix(vec3(.90,.87,.80),vec3(.22,.27,.42)+vec3(.30,.13,.03)*fen,nuit),br*.96);
+  if(brume>.01){float br=smoothstep(.22,.86,fbm(I*vec2(.0045,.013)+vec2(t*.05,0.))+.27)*brume*smoothstep(215.,330.,I.y)*(1.-smoothstep(560.,700.,I.y)*.65)*(1.-eg);
+  c=mix(c,mix(vec3(.90,.87,.80),vec3(.22,.27,.42)+vec3(.30,.13,.03)*fen,nuit),br*.96);}
   // papier et marge de la gravure
   vec3 marge=mix(D(cu).rgb,vec3(.040,.052,.115),nuit*.985);
   c=mix(marge,c,dedans);
+  vec3 pap=vec3(.905,.862,.772);if(dedans<1.||portrait>.5)pap=vec3(.945,.905,.822)-.05*fbm(I*.012+3.)-.03*fbm(I*vec2(.7,.6));
   vec3 fond=mix(pap,vec3(.040,.052,.115)+vec3(.9,.88,.78)*step(.992,h21(floor(px/3.)))*.5*(.5+.5*sin(t+px.x)),nuit);
-  float bord=mix(1.,smoothstep(60.,215.,I.y),portrait);c=mix(fond,c,bord);
-  float dehors=smoothstep(2.,26.,I.x)*smoothstep(1342.,1318.,I.x)*step(0.,uv.y)*smoothstep(754.,734.,I.y);c=mix(fond,c,dehors);
+  float dehors=smoothstep(2.,26.,I.x)*smoothstep(1342.,1318.,I.x)*step(0.,uv.y)*smoothstep(754.,734.,I.y);
+  float bord=mix(1.,smoothstep(60.,215.,I.y),portrait);c=mix(fond,c,bord*dehors);
   gl_FragColor=vec4(mix(c,pap,voile),1.);}`;
 // chemin relevé sur l'illustration : route, porte du châtelet, tablier du pont, rue
 const ROUTE = [[720, 698], [800, 687], [855, 667], [900, 655], [950, 638], [1000, 620], [1042, 603], [1060, 589], [1050, 576], [1030, 567], [1018, 561], [974, 551], [956, 547], [938, 543.5], [922, 541], [905, 539.5], [888, 539], [870, 538.5], [850, 533], [830, 528], [800, 521.5], [778, 515.5], [762, 508], [735, 503], [702, 501], [670, 495.5], [645, 491], [622, 486], [596, 484.5], [560, 491], [525, 500], [496, 511]];
@@ -76,13 +76,14 @@ export const ETATS = [E(1, 1, .24, 1, 0, 1, 0, 1, .8, 0, 0), E(0, 0, .10, 1.05, 
 const FICHIERS = [['decor.webp', 'masques.png', 'lumieres.png'], ['moyenage.webp', 'moyenage-masques.png', 'moyenage-lumieres.png'], ['monument.webp', 'monument-masques.png', null]], CENTRE = [505, 560, 800];
 
 export async function creerGravure(toile, calque) {
-  const gl = toile.getContext('webgl', { antialias: false, alpha: true }); if (!gl) throw new Error('webgl');
+  const gl = toile.getContext('webgl2', { antialias: false, alpha: true, powerPreference: 'high-performance' }) || toile.getContext('webgl', { antialias: false, alpha: true }); if (!gl) throw new Error('webgl');
   const sh = (ty, s) => { const o = gl.createShader(ty); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o)); return o; };
   const P = gl.createProgram(); gl.attachShader(P, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(P, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(P); gl.useProgram(P);
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const a = gl.getAttribLocation(P, 'p'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
   const u = {}; const U = (n) => u[n] ??= gl.getUniformLocation(P, n);
-  const texture = async (f) => { const im = f ? await createImageBitmap(await (await fetch('./' + f)).blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' }) : null, x = gl.createTexture(); gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, x); if (im) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im); else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([0, 0, 0, 255])); for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v); im?.close(); return x; };
-  const scenes = [], charger = (i) => scenes[i] ??= Promise.all(FICHIERS[i].map(texture)).then((v) => (scenes[i].pret = v)).catch(() => { scenes[i] = undefined; });
+  const texture = async (f) => { const im = f ? await createImageBitmap(await (await fetch('./' + f)).blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' }) : null, x = gl.createTexture(); gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, x); if (im) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im); else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([0, 0, 0, 255])); for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v); if (im && gl.texStorage2D && !f.startsWith('ciel')) { gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); } im?.close(); return x; };
+  const grand = Math.max(innerWidth, innerHeight * 1.6) * Math.min(devicePixelRatio, 2) > 1250 && gl.getParameter(gl.MAX_TEXTURE_SIZE) >= 4096;
+  const scenes = [], charger = (i) => scenes[i] ??= Promise.all(FICHIERS[i].map((f) => texture(grand && f ? f.replace('.webp', '-hd.webp') : f))).then((v) => (scenes[i].pret = v)).catch(() => { scenes[i] = undefined; });
   const lier = (n, x, u0) => { gl.activeTexture(gl.TEXTURE0 + u0); gl.bindTexture(gl.TEXTURE_2D, x); gl.uniform1i(U(n), u0); }, poser = (c, i) => ['decor', 'masques', 'lumieres'].forEach((n, k) => lier(n + c, scenes[i].pret[k], (c === 'A' ? 0 : 3) + k));
   const [tc] = await Promise.all([texture('ciel.webp'), charger(0)]); lier('ciel', tc, 6); let sA = 0, sB = 0, fondu = 1, veut = 0, centre = CENTRE[0]; poser('A', 0); poser('B', 0);
   const suivre = () => { if (veut === sB || !scenes[veut]?.pret) { if (veut !== sB) charger(veut); return; } if (veut === sA && fondu < 1) { [sA, sB] = [sB, sA]; fondu = 1 - fondu; } else { if (fondu > 0.5) sA = sB; sB = veut; fondu = 0; } poser('A', sA); poser('B', sB); };
