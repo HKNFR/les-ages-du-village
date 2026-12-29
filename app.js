@@ -1,7 +1,7 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12292158';
-import { preparerPhoto } from './photo.js?v=12292158';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12292158';
+import { creerGravure } from './gravure.js?v=12292209';
+import { preparerPhoto } from './photo.js?v=12292209';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12292209';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'Le soir tombe sur les moissons. On attend des nouvelles de Paris.'],
