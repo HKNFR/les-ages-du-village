@@ -1,9 +1,9 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300213';
-import { preparerPhoto } from './photo.js?v=12300213';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300213';
-import { actif, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300213';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300213';
+import { creerGravure } from './gravure.js?v=12300221';
+import { preparerPhoto } from './photo.js?v=12300221';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300221';
+import { actif, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300221';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300221';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -122,7 +122,7 @@ function temoigner(b) {
   Promise.all([...new Set([b[11], b[12]].filter(Boolean))].map(publies)).then((L) => { if (liste()[rang] === b) montrerPublies(L.flat().filter((p) => p.personne_ref === refDe(b)), $('souvenirs')); });
 }
 const refDe = (b) => b[13] || `${b[0]}|${b[1]}|${b[4]}`.slice(0, 60);
-$('savoir').onclick = () => { clearTimeout(suite); const b = liste()[rang], c = b.cle ? b[12] || b[11] : lieuR[4]; ouvrirDepot({ code: c, commune: nomC(c), ref: b.cle ? refDe(b) : null, personne: b.cle ? nomDe(b) : null }); };
+$('savoir').onclick = (e) => { const g = e.target.dataset.g; if (!g) return; clearTimeout(suite); const b = liste()[rang], c = b.cle ? b[12] || b[11] : lieuR[4]; ouvrirDepot({ code: c, commune: nomC(c), ref: b.cle ? refDe(b) : null, personne: b.cle ? nomDe(b) : null }, g); };
 const choisirGuerre = (i, r = 0) => { guerre = i; rang = r; $('compte').textContent = vrais?.[i]?.[0]?.cle ? compte(vrais[i], lieuR[4], ['', 'en 14-18', 'en 39-45', 'en Indochine'][i]) : ''; voirListe(false); [...$('guerres').children].forEach((b, k) => { b.setAttribute('aria-pressed', k === i); if (k === i) b.scrollIntoView({ inline: 'center', block: 'nearest' }); }); nommer(); };
 function voirListe(on) {
   $('liste').hidden = !on; $('fiche').hidden = on; $('tous').textContent = on ? 'Revenir au nom' : 'Voir la liste'; if (!on) return; clearTimeout(suite);

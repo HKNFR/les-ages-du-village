@@ -1,16 +1,20 @@
 // « Je sais quelque chose » : dépôts des familles, relus avant toute publication.
 export const BASE = 'https://wyciqtbeukoegtfjorqi.supabase.co', CLE = 'sb_publishable_5qinLHqK5u0fZuGjn7WCAg_O5KGttoW';
 const OUVERT = false; // passera à true quand le contact et les mentions légales seront complets
-export const actif = OUVERT || new URLSearchParams(location.search).has('essai');
+// ?essai=1 allume le mode essai sur cet appareil, ?essai=0 l'éteint
+function essai() { const q = new URLSearchParams(location.search).get('essai'); try { if (q === '0') localStorage.removeItem('essai'); else if (q !== null) localStorage.setItem('essai', '1'); return q !== '0' && (q !== null || localStorage.getItem('essai') === '1'); } catch { return q !== null && q !== '0'; } }
+export const actif = OUVERT || essai();
 const $ = (i) => document.getElementById(i), T = { apikey: CLE, 'Content-Type': 'application/json' };
 const GENRES = [['souvenir', 'Un souvenir ou une histoire'], ['photo', 'Une photo ou un document'], ['correction', 'Une erreur à corriger'], ['recherche', 'Je cherche cette personne ou sa famille'], ['retrait', 'Je demande un retrait']];
+const DEMANDE = { souvenir: 'Racontez, même en quelques mots', photo: 'Que montre cette photo ou ce document ?', correction: 'Qu\'est-ce qui est faux, et quelle est la bonne information ?', recherche: 'Que savez-vous de cette personne ?', retrait: 'Que faut-il retirer, et pourquoi ?' };
 let sujet = {}, fichiers = [];
+const demander = () => { $('dp-ml').textContent = DEMANDE[$('dp-g').value]; };
 
 const html = `<form id="dp-f" class="col" novalidate><div class="haut"><h2 id="dp-t">Je sais quelque chose</h2><button type="button" id="dp-x">Fermer</button></div>
 <p id="dp-qui"></p>
 <label for="dp-g">Vous apportez</label><select id="dp-g">${GENRES.map((g) => `<option value="${g[0]}">${g[1]}</option>`).join('')}</select>
 <div id="dp-cz"><label for="dp-c">Commune concernée <small>Si vous la connaissez</small></label><input id="dp-c" maxlength="120"></div>
-<label for="dp-m">Racontez, même en quelques mots</label><textarea id="dp-m" rows="7" maxlength="6000" required></textarea>
+<label for="dp-m" id="dp-ml"></label><textarea id="dp-m" rows="7" maxlength="6000" required></textarea>
 <label for="dp-s">D'où vient cette information ? <small>Souvenir de famille, livret militaire, acte d'état civil…</small></label><input id="dp-s" maxlength="500">
 <label for="dp-p">Photos ou documents <small>Quatre au plus, en image ou en PDF</small></label><input id="dp-p" type="file" accept="image/*,application/pdf" multiple><ul id="dp-l"></ul>
 <label for="dp-a">Votre nom <small>Facultatif. Il sera affiché avec votre texte si vous le remplissez.</small></label><input id="dp-a" maxlength="120" autocomplete="name">
@@ -22,12 +26,12 @@ const html = `<form id="dp-f" class="col" novalidate><div class="haut"><h2 id="d
 
 function monter() {
   if ($('depot')) return; const d = document.createElement('dialog'); d.id = 'depot'; d.className = 'texte'; d.setAttribute('aria-labelledby', 'dp-t'); d.innerHTML = html; document.body.append(d);
-  $('dp-x').onclick = () => d.close(); $('dp-p').onchange = (e) => { for (const f of e.target.files) if (fichiers.length < 4) fichiers.push(f); e.target.value = ''; lister(); }; $('dp-f').onsubmit = envoyer;
+  $('dp-g').onchange = demander; $('dp-x').onclick = () => d.close(); $('dp-p').onchange = (e) => { for (const f of e.target.files) if (fichiers.length < 4) fichiers.push(f); e.target.value = ''; lister(); }; $('dp-f').onsubmit = envoyer;
 }
 function lister() { $('dp-l').replaceChildren(...fichiers.map((f, i) => { const l = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.textContent = 'Retirer'; b.onclick = () => { fichiers.splice(i, 1); lister(); }; l.append(f.name + ' ', b); return l; })); }
 
 export function ouvrirDepot(s, genre = 'souvenir') {
-  monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').value = genre; $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
+  monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').value = genre; demander(); $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
   $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('depot').showModal(); $('depot').scrollTop = 0;
 }
 // Redessiner l'image retire aussi la position GPS et les autres données cachées.
