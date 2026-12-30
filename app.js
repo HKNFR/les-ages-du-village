@@ -1,10 +1,10 @@
 // Les âges du village : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300411';
-import { preparerPhoto } from './photo.js?v=12300411';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300411';
-import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300411';
-import { REPERES, decorDe, sommet } from './reperes.js?v=12300411';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300411';
+import { creerGravure } from './gravure.js?v=12300415';
+import { preparerPhoto } from './photo.js?v=12300415';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300415';
+import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300415';
+import { REPERES, decorDe, sommet } from './reperes.js?v=12300415';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300415';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -188,4 +188,6 @@ function boucle(n) {
   if (++vu > 45 && lent > 24) { if (qual > 1.35) qual = 1.35; else if (saut < 2) saut = 2; else if (qual > net1) qual = Math.max(net1, qual * 0.85); else if (saut < 3) saut = 3; else return; taille(); vu = 0; lent = 0; }
 }
 image(0.016); $('attente').style.opacity = 0; setTimeout(() => $('attente').remove(), 900);
+// arrivée directe dans un village, depuis le QR code d'une affiche : ?commune=11259
+const venu = villes.find((v) => v[4] === new URLSearchParams(location.search).get('commune')); if (venu) entrer(venu);
 window.__essai = { image, entrer, trouver, choisirEpoque, jour }; requestAnimationFrame(boucle);
