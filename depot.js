@@ -32,7 +32,7 @@ function lister() { $('dp-l').replaceChildren(...fichiers.map((f, i) => { const 
 
 export function ouvrirDepot(s, genre = 'souvenir') {
   monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').value = genre; demander(); $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
-  $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('depot').showModal(); $('depot').scrollTop = 0;
+  $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('dp-f').classList.toggle('ferme', !actif); if (!actif) $('dp-qui').textContent += ' Les envois ne sont pas encore ouverts. Bientôt, vous pourrez ajouter ici un souvenir ou une photo, ou corriger une erreur. Chaque envoi sera relu avant d\'être publié.'; $('depot').showModal(); $('depot').scrollTop = 0;
 }
 // Redessiner l'image retire aussi la position GPS et les autres données cachées.
 async function alleger(f) {
@@ -42,7 +42,7 @@ async function alleger(f) {
   return [await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.86)), 'jpg', 'image/jpeg'];
 }
 async function envoyer(e) {
-  e.preventDefault(); const dit = (t) => { $('dp-i').textContent = t; }, m = $('dp-m').value.trim(), mail = $('dp-e').value.trim(); if ($('dp-w').value) return;
+  e.preventDefault(); const dit = (t) => { $('dp-i').textContent = t; }, m = $('dp-m').value.trim(), mail = $('dp-e').value.trim(); if ($('dp-w').value || !actif) return;
   if (m.length < 5) { dit('Écrivez quelques mots avant d\'envoyer.'); return $('dp-m').focus(); }
   if (mail && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) { dit('Cette adresse e-mail semble incomplète.'); return $('dp-e').focus(); }
   if (!$('dp-ok').checked) { dit('Cochez la case d\'accord pour envoyer.'); return $('dp-ok').focus(); }
