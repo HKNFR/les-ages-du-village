@@ -1,9 +1,10 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300228';
-import { preparerPhoto } from './photo.js?v=12300228';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300228';
-import { actif, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300228';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300228';
+import { creerGravure } from './gravure.js?v=12300301';
+import { preparerPhoto } from './photo.js?v=12300301';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300301';
+import { actif, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300301';
+import { REPERES, decorDe, sommet } from './reperes.js?v=12300301';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300301';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -37,25 +38,40 @@ function dessinerCarte() {
 }
 document.fonts.load('italic 600 20px "Cormorant Garamond"').catch(() => 0).then(dessinerCarte);
 
-let ici = null, fiche = null; const faits = () => { $('faits').textContent = fiche && ORDRE.includes(epoque) ? phrase(fiche, epoque) : ''; $('fc-ouvrir').hidden = !fiche; }; $('fc-ouvrir').onclick = () => { if (!fiche) return; const v = ici; ouvrirFiche(v, fiche); if (connu(v[4])) chargerNoms(v[4]).then((P) => { if (ici !== v) return; const L = P.filter((x) => x[11] === v[4] || x[12] === v[4]), h = document.createElement('h3'), p = document.createElement('p'); h.textContent = 'Ses morts à la guerre'; p.textContent = compte(L, v[4], 'à la guerre'); $('fc-corps').prepend(h, p); }).catch(() => {}); };
+let ici = null, fiche = null; const faits = () => {
+  if (repere) { $('faits').textContent = 'Source : '; if (repere.url) $('faits').append(Object.assign(document.createElement('a'), { href: repere.url, target: '_blank', rel: 'noopener', textContent: `${repere.src} ↗` })); else $('faits').append(repere.src); }
+  else $('faits').textContent = fiche && ORDRE.includes(epoque) ? phrase(fiche, epoque) : ''; $('fc-ouvrir').hidden = !fiche && !souvenirsV.length;
+}; $('fc-ouvrir').onclick = () => { if (!fiche && !souvenirsV.length) return; const v = ici; ouvrirFiche(v, fiche || { p: [] }); if (souvenirsV.length) { const h = document.createElement('h3'), d = document.createElement('div'); h.textContent = 'Les souvenirs des habitants'; d.className = 'souvenirs'; montrerPublies(souvenirsV, d); $('fc-corps').prepend(h, d); } if (connu(v[4])) chargerNoms(v[4]).then((P) => { if (ici !== v) return; const L = P.filter((x) => x[11] === v[4] || x[12] === v[4]), h = document.createElement('h3'), p = document.createElement('p'); h.textContent = 'Ses morts à la guerre'; p.textContent = compte(L, v[4], 'à la guerre'); $('fc-corps').prepend(h, p); }).catch(() => {}); };
 let mode = 'france', intention = 0, epoque = 6, fige = matchMedia('(prefers-reduced-motion: reduce)').matches, soir = 14, filtre; const T = { value: 0 }, px = { x: 0, y: 0, u: 0, v: 0 };
 let qual = Math.min(devicePixelRatio, 2); const taille = () => { if (mode === 'village') { decor.bas = $('panneau').offsetHeight; decor.haut = 58; } decor.taille($('scene').clientWidth, $('scene').clientHeight, qual); }; addEventListener('resize', taille); taille();
 addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; px.y = e.clientY / innerHeight * 2 - 1; });
 
-let tombee = 0;
-function choisirEpoque(i, sec) { epoque = i; clearTimeout(tombee); decor.aller(i === 4 ? 8 : i === 2 ? 9 : i === 1 ? 10 : i, sec);
+let tombee = 0, repere = null, frise = [], proposees = [], souvenirsV = [];
+// La frise : les dates communes à tous, celles du village, et celles proposées par les habitants puis relues
+function tracer() {
+  const R0 = REPERES[ici?.[4]], communes = ORDRE.filter((n) => !R0?.sans.includes(n)).map((n) => ({ y: +EPOQUES[n][0], e: n })), S = [...communes, ...(R0?.L || []), ...proposees], m = sommet(fiche, S.map((x) => x.y)); if (m) S.push(m);
+  frise = S.sort((p, q) => p.y - q.y); $('dates').replaceChildren(...frise.map((x) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x.y; if (x.e == null) { b.className = 'propre'; b.title = x.titre; } b.onclick = () => aller(x); return b; })); $('dates').classList.toggle('longue', frise.length > 8); marquer();
+}
+const marquer = () => [...$('dates').children].forEach((d, k) => { const on = repere ? frise[k] === repere : frise[k].e === epoque; d.setAttribute('aria-pressed', on); if (on && mode === 'village') $('dates').scrollTo({ left: d.offsetLeft - $('dates').clientWidth / 2 + d.offsetWidth / 2, behavior: 'smooth' }); });
+const aller = (x, sec) => x.e != null ? choisirEpoque(x.e, sec) : choisirRepere(x, sec);
+function choisirRepere(r, sec) {
+  repere = r; epoque = r.s; clearTimeout(tombee); decor.aller(r.s, sec); $('epoque').textContent = r.titre; $('recit').textContent = r.recit; document.body.classList.toggle('nuit', r.s === 0);
+  for (const i of ['lire', 'ph-ouvrir2', 'emmenes']) $(i).hidden = true; marquer(); faits(); regler(); taille();
+}
+function choisirEpoque(i, sec) { repere = null; epoque = i; clearTimeout(tombee); decor.aller(i === 4 ? 8 : i === 2 ? 9 : i === 1 ? 10 : i, sec);
   if (i === 1) tombee = setTimeout(() => { decor.aller(1); $('recit').textContent = 'Le soir tombe. Personne ne sait encore que tout va changer.'; }, 10000); // 1789 : la moisson, puis le soir
   if (i === 13) tombee = setTimeout(() => { decor.aller(14); document.body.classList.add('nuit'); }, 11000); // 1936 : la fête, puis les lampions
   if (i === 11) tombee = setTimeout(() => decor.aller(12), 6000); // 1946 : la pierre, puis ceux qui se souviennent
   if (i === 4) tombee = setTimeout(() => { decor.aller(4); document.body.classList.add('nuit'); }, 8000); // 1944 : le jour, puis la nuit
   if (i === 2) { glas(); tombee = setTimeout(() => { decor.aller(2); $('recit').textContent = 'Les cheminées ne fument plus. Les hommes sont partis.'; }, 11000); } // 1914 : le départ, puis le village vidé
-  $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', ORDRE[k] === i)); $('lire').hidden = !LUS[i]; $('lire').textContent = i === 5 ? 'Les autres guerres' : 'Lire les noms'; $('ph-ouvrir2').hidden = i !== 5; $('emmenes').hidden = i !== 4 || !connu(ici?.[4]); document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3 || i === 11))); faits(); regler(); taille(); }
-$('dates').innerHTML = ORDRE.map((n) => `<button type="button">${EPOQUES[n][0]}</button>`).join(''); [...$('dates').children].forEach((d, i) => d.onclick = () => choisirEpoque(ORDRE[i]));
+  $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); marquer(); $('lire').hidden = !LUS[i]; $('lire').textContent = i === 5 ? 'Les autres guerres' : 'Lire les noms'; $('ph-ouvrir2').hidden = i !== 5; $('emmenes').hidden = i !== 4 || !connu(ici?.[4]); document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3 || i === 11))); faits(); regler(); taille(); }
+$('dateP').onclick = () => ouvrirDepot({ code: ici[4], commune: ici[0] }, 'date');
 const jour = (n, sec) => { epoque = n ? 7 : 6; decor.aller(epoque, sec); document.body.classList.toggle('nuit', !!n); nommerB($('bascule'), n ? 'Revenir au jour' : 'Faire tomber la nuit'); soir = 1e9; regler(); };
 $('bascule').onclick = () => jour(epoque === 6);
 function entrer(v) {
-  if (mode !== 'france') return; mode = 'passage'; ici = v; fiche = null; charger(v[4]).then((f) => { if (ici !== v) return; fiche = f; if (mode === 'village') { faits(); taille(); } }); decor.prete?.(intention === 1 ? 3 : 0); $('nom').blur(); $('voile').classList.add('on');
-  setTimeout(() => { mode = 'village'; $('lieu').textContent = v[0]; document.body.classList.add('dedans');  scrollTo(0, 0); $('village').hidden = false; choisirEpoque(intention === 1 ? 3 : 0, true); taille(); $('voile').classList.remove('on'); }, 800);
+  if (mode !== 'france') return; mode = 'passage'; ici = v; fiche = null; repere = null; proposees = []; souvenirsV = []; tracer(); charger(v[4]).then((f) => { if (ici !== v) return; fiche = f; tracer(); if (mode === 'village') { faits(); taille(); } });
+  if (actif) publies(v[4]).then((P) => { if (ici !== v) return; proposees = P.filter((p) => p.annee != null).map((p) => ({ y: p.annee, s: decorDe(p.annee), titre: p.titre || 'Une date du village', recit: p.texte, src: [p.source, p.signature && `proposé par ${p.signature}`].filter(Boolean).join(', ') || 'Proposé par un habitant' })); souvenirsV = P.filter((p) => p.annee == null && !p.personne_ref); tracer(); if (mode === 'village') { faits(); taille(); } }); decor.prete?.(intention === 1 ? 3 : 0); $('nom').blur(); $('voile').classList.add('on');
+  setTimeout(() => { mode = 'village'; $('lieu').textContent = v[0]; document.body.classList.add('dedans');  scrollTo(0, 0); $('village').hidden = false; intention === 1 ? choisirEpoque(3, true) : aller(frise[0], true); taille(); $('voile').classList.remove('on'); }, 800);
 }
 function accueil(m) {
   if (mode === 'passage') return; for (const d of document.querySelectorAll('dialog[open]')) d.close();

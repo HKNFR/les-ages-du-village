@@ -5,15 +5,16 @@ const OUVERT = false; // passera à true quand le contact et les mentions légal
 function essai() { const q = new URLSearchParams(location.search).get('essai'); try { if (q === '0') localStorage.removeItem('essai'); else if (q !== null) localStorage.setItem('essai', '1'); return q !== '0' && (q !== null || localStorage.getItem('essai') === '1'); } catch { return q !== null && q !== '0'; } }
 export const actif = OUVERT || essai();
 const $ = (i) => document.getElementById(i), T = { apikey: CLE, 'Content-Type': 'application/json' };
-const GENRES = [['souvenir', 'Un souvenir ou une histoire'], ['photo', 'Une photo ou un document'], ['correction', 'Une erreur à corriger'], ['recherche', 'Je cherche cette personne ou sa famille'], ['retrait', 'Je demande un retrait']];
-const DEMANDE = { souvenir: 'Racontez, même en quelques mots', photo: 'Que montre cette photo ou ce document ?', correction: 'Qu\'est-ce qui est faux, et quelle est la bonne information ?', recherche: 'Que savez-vous de cette personne ?', retrait: 'Que faut-il retirer, et pourquoi ?' };
+const GENRES = [['souvenir', 'Un souvenir ou une histoire'], ['photo', 'Une photo ou un document'], ['date', 'Une date importante du village'], ['correction', 'Une erreur à corriger'], ['recherche', 'Je cherche cette personne ou sa famille'], ['retrait', 'Je demande un retrait']];
+const DEMANDE = { souvenir: 'Racontez, même en quelques mots', photo: 'Que montre cette photo ou ce document ?', date: 'Que s\'est-il passé, et pourquoi ?', correction: 'Qu\'est-ce qui est faux, et quelle est la bonne information ?', recherche: 'Que savez-vous de cette personne ?', retrait: 'Que faut-il retirer, et pourquoi ?' };
 let sujet = {}, fichiers = [];
-const demander = () => { $('dp-ml').textContent = DEMANDE[$('dp-g').value]; };
+const demander = () => { $('dp-dz').hidden = $('dp-g').value !== 'date'; $('dp-ml').textContent = DEMANDE[$('dp-g').value]; };
 
 const html = `<form id="dp-f" class="col" novalidate><div class="haut"><h2 id="dp-t">Je sais quelque chose</h2><button type="button" id="dp-x">Fermer</button></div>
 <p id="dp-qui"></p>
 <label for="dp-g">Vous apportez</label><select id="dp-g">${GENRES.map((g) => `<option value="${g[0]}">${g[1]}</option>`).join('')}</select>
 <div id="dp-cz"><label for="dp-c">Commune concernée <small>Si vous la connaissez</small></label><input id="dp-c" maxlength="120"></div>
+<div id="dp-dz" hidden><label for="dp-y">L'année <small>Même approximative : 1175, 1850…</small></label><input id="dp-y" inputmode="numeric" maxlength="5"><label for="dp-tt">L'événement en quelques mots <small>Le village monte sur la hauteur, l'école ouvre, la grande inondation…</small></label><input id="dp-tt" maxlength="80"></div>
 <label for="dp-m" id="dp-ml"></label><textarea id="dp-m" rows="7" maxlength="6000" required></textarea>
 <label for="dp-s">D'où vient cette information ? <small>Souvenir de famille, livret militaire, acte d'état civil…</small></label><input id="dp-s" maxlength="500">
 <label for="dp-p">Photos ou documents <small>Quatre au plus, en image ou en PDF</small></label><input id="dp-p" type="file" accept="image/*,application/pdf" multiple><ul id="dp-l"></ul>
@@ -31,7 +32,7 @@ function monter() {
 function lister() { $('dp-l').replaceChildren(...fichiers.map((f, i) => { const l = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.textContent = 'Retirer'; b.onclick = () => { fichiers.splice(i, 1); lister(); }; l.append(f.name + ' ', b); return l; })); }
 
 export function ouvrirDepot(s, genre = 'souvenir') {
-  monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').value = genre; demander(); $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
+  monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').querySelector('[value=date]').hidden = !!s.ref; $('dp-g').value = genre; demander(); $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
   $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('dp-f').classList.toggle('ferme', !actif); if (!actif) $('dp-qui').textContent += ' Les envois ne sont pas encore ouverts. Bientôt, vous pourrez ajouter ici un souvenir ou une photo, ou corriger une erreur. Chaque envoi sera relu avant d\'être publié.'; $('depot').showModal(); $('depot').scrollTop = 0;
 }
 // Redessiner l'image retire aussi la position GPS et les autres données cachées.
@@ -43,6 +44,8 @@ async function alleger(f) {
 }
 async function envoyer(e) {
   e.preventDefault(); const dit = (t) => { $('dp-i').textContent = t; }, m = $('dp-m').value.trim(), mail = $('dp-e').value.trim(); if ($('dp-w').value || !actif) return;
+  const an = $('dp-g').value === 'date' ? $('dp-y').value.trim() : null; if (an !== null && !(/^\d{1,4}$/.test(an) && +an > 0 && +an <= new Date().getFullYear())) { dit('Indiquez l\'année en chiffres, par exemple 1850.'); return $('dp-y').focus(); }
+  if (an !== null && !$('dp-tt').value.trim()) { dit('Donnez un titre court à cet événement.'); return $('dp-tt').focus(); }
   if (m.length < 5) { dit('Écrivez quelques mots avant d\'envoyer.'); return $('dp-m').focus(); }
   if (mail && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) { dit('Cette adresse e-mail semble incomplète.'); return $('dp-e').focus(); }
   if (!$('dp-ok').checked) { dit('Cochez la case d\'accord pour envoyer.'); return $('dp-ok').focus(); }
@@ -50,7 +53,7 @@ async function envoyer(e) {
   try {
     const P = []; for (const f of fichiers) { dit('Préparation des fichiers…'); P.push(await alleger(f)); }
     const saisie = sujet.code ? '' : $('dp-c').value.trim(), lieu = saisie && sujet.situer ? sujet.situer(saisie) : null, id = crypto.randomUUID(), v = (x) => x.trim() || null; dit('Envoi en cours…');
-    const r = await fetch(`${BASE}/rest/v1/depots`, { method: 'POST', headers: { ...T, Prefer: 'return=minimal' }, body: JSON.stringify({ id, genre: $('dp-g').value, commune_code: sujet.code || lieu?.[4] || null, commune: sujet.commune || lieu?.[0] || saisie || null, personne_ref: sujet.ref || null, personne: sujet.personne || null, message: m, source: v($('dp-s').value), auteur: v($('dp-a').value), email: mail || null, lien: v($('dp-r').value), accord: true }) });
+    const r = await fetch(`${BASE}/rest/v1/depots`, { method: 'POST', headers: { ...T, Prefer: 'return=minimal' }, body: JSON.stringify({ id, genre: $('dp-g').value, commune_code: sujet.code || lieu?.[4] || null, commune: sujet.commune || lieu?.[0] || saisie || null, personne_ref: sujet.ref || null, personne: sujet.personne || null, message: m, source: v($('dp-s').value), auteur: v($('dp-a').value), email: mail || null, lien: v($('dp-r').value), ...(an !== null && { annee: +an, titre: v($('dp-tt').value) }), accord: true }) });
     if (!r.ok) throw new Error((await r.text()).includes('trop_de_depots') ? 'Beaucoup d\'envois arrivent en ce moment. Réessayez dans une heure.' : 'L\'envoi n\'a pas marché. Votre texte est toujours là : réessayez dans un moment.');
     etape = 1; let rate = 0; for (const [i, [b, x, t]] of P.entries()) { dit(`Envoi du fichier ${i + 1} sur ${P.length}…`); const q = await fetch(`${BASE}/storage/v1/object/depots/${id}/${i + 1}.${x}`, { method: 'POST', headers: { apikey: CLE, 'Content-Type': t }, body: b }).catch(() => null); if (!q?.ok) rate++; }
     go.hidden = true; $('dp-m').value = ''; dit(`Merci. Votre envoi est bien arrivé et sera relu avant d'être publié.${rate ? ` ${rate} fichier${rate > 1 ? 's n\'ont' : ' n\'a'} pas pu être envoyé${rate > 1 ? 's' : ''}.` : ''}`);
@@ -59,7 +62,7 @@ async function envoyer(e) {
 
 // Ce qui a été relu et publié, commune par commune
 const vus = {};
-export const publies = (code) => vus[code] ??= fetch(`${BASE}/rest/v1/publications?commune_code=eq.${encodeURIComponent(code)}&select=personne_ref,personne,texte,signature,source,images&order=publie_le`, { headers: { apikey: CLE } }).then((r) => r.ok ? r.json() : []).catch(() => { vus[code] = undefined; return []; });
+export const publies = (code) => vus[code] ??= fetch(`${BASE}/rest/v1/publications?commune_code=eq.${encodeURIComponent(code)}&select=personne_ref,personne,texte,signature,source,images,annee,titre&order=publie_le`, { headers: { apikey: CLE } }).then((r) => r.ok ? r.json() : []).catch(() => { vus[code] = undefined; return []; });
 export function montrerPublies(L, ou) {
   ou.replaceChildren(...L.map((p) => { const a = document.createElement('article'), t = document.createElement('p'), s = document.createElement('small'); t.textContent = p.texte; s.textContent = [p.signature, p.source].filter(Boolean).join('. '); a.append(t); for (const i of p.images || []) if (/^[0-9a-f-]{36}\/[1-4]\.jpg$/.test(i)) { const m = document.createElement('img'); m.src = `${BASE}/storage/v1/object/public/publies/${i}`; m.alt = 'Document déposé par un proche ou un lecteur'; m.loading = 'lazy'; a.append(m); } a.append(s); return a; }));
 }

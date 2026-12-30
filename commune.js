@@ -39,8 +39,8 @@ export function ouvrirFiche(v, f) {
     c.append(el('h3', 'La population'), el('p', `Le plus d'habitants : ${nb(m[1])}, au recensement de ${m[0]}. Touchez la courbe pour lire une année.`), courbe(f.p));
     const tb = el('tbody'); for (const q of f.p) { const l = el('tr'); l.append(el('td', q[0]), el('td', nb(q[1]))); tb.append(l); } const th = el('tr'); for (const k of ['Année', 'Habitants']) { const h = el('th', k); h.scope = 'col'; th.append(h); } const te = el('thead'); te.append(th); t.append(te, tb); r.append(el('summary', 'Voir tous les recensements'), t); c.append(r);
   }
-  c.append(el('h3', 'Les lieux protégés'));
-  if (f.m.length) { const u = el('ul', null, 'lieux'); for (const m of f.m) { const l = el('li'), a = el('a', 'Fiche du ministère'); a.target = '_blank'; a.rel = 'noopener'; a.href = `https://www.pop.culture.gouv.fr/notice/merimee/${m[4]}`; l.append(el('strong', m[0]), el('span', m[1] || 'Date non précisée')); if (m[3]) l.append(el('p', m[3])); l.append(a); u.append(l); } c.append(u); }
+  if (f.m) c.append(el('h3', 'Les lieux protégés'));
+  if (!f.m) ; else if (f.m.length) { const u = el('ul', null, 'lieux'); for (const m of f.m) { const l = el('li'), a = el('a', 'Fiche du ministère'); a.target = '_blank'; a.rel = 'noopener'; a.href = `https://www.pop.culture.gouv.fr/notice/merimee/${m[4]}`; l.append(el('strong', m[0]), el('span', m[1] || 'Date non précisée')); if (m[3]) l.append(el('p', m[3])); l.append(a); u.append(l); } c.append(u); }
   else c.append(el('p', 'Aucun monument historique n\'est recensé ici. L\'église, le lavoir, les vieilles rues : c\'est aux habitants de les raconter.'));
   const a = el('a', 'Comparer les cartes et les photos aériennes anciennes'); a.target = '_blank'; a.rel = 'noopener'; a.href = `https://remonterletemps.ign.fr/comparer?lon=${v[1]}&lat=${v[2]}&z=14`; const q = el('p'); q.append(a);
   c.append(el('h3', 'Vu du ciel'), q, el('p', 'Sur le site de l\'IGN, de la carte de Cassini à aujourd\'hui.'), el('small', 'Sources : Insee, recensements de 1876 à 2025, dans les limites communales de 2026. Ministère de la Culture, base Mérimée, copie de février 2024.'));
