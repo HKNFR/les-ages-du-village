@@ -1,10 +1,10 @@
 // Les âges du village : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300441';
-import { preparerPhoto } from './photo.js?v=12300441';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300441';
-import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300441';
-import { REPERES, decorDe, sommet } from './reperes.js?v=12300441';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300441';
+import { creerGravure } from './gravure.js?v=12300541';
+import { preparerPhoto } from './photo.js?v=12300541';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300541';
+import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300541';
+import { REPERES, decorDe, sommet } from './reperes.js?v=12300541';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300541';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -43,7 +43,7 @@ let ici = null, fiche = null; const faits = () => {
   else $('faits').textContent = fiche && ORDRE.includes(epoque) ? phrase(fiche, epoque) : ''; $('fc-ouvrir').hidden = !fiche && !souvenirsV.length;
 }; $('fc-ouvrir').onclick = () => { if (!fiche && !souvenirsV.length) return; const v = ici; ouvrirFiche(v, fiche || { p: [] }); if (souvenirsV.length) { const h = document.createElement('h3'), d = document.createElement('div'); h.textContent = 'Les souvenirs des habitants'; d.className = 'souvenirs'; montrerPublies(souvenirsV, d); $('fc-corps').prepend(h, d); } if (connu(v[4])) chargerNoms(v[4]).then((P) => { if (ici !== v) return; const L = P.filter((x) => x[11] === v[4] || x[12] === v[4]), h = document.createElement('h3'), p = document.createElement('p'); h.textContent = 'Ses morts à la guerre'; p.textContent = compte(L, v[4], 'à la guerre'); $('fc-corps').lastElementChild.before(h, p); }).catch(() => {}); };
 let mode = 'france', intention = 0, epoque = 6, fige = matchMedia('(prefers-reduced-motion: reduce)').matches, soir = 14, filtre; const T = { value: 0 }, px = { x: 0, y: 0, u: 0, v: 0 };
-let qual = Math.min(devicePixelRatio, 2); const taille = () => { if (mode === 'village') { decor.bas = $('panneau').offsetHeight; decor.haut = 58; } decor.taille($('scene').clientWidth, $('scene').clientHeight, qual); }; addEventListener('resize', taille); taille();
+let qual = Math.min(devicePixelRatio, 2); const taille = () => { if (mode === 'village') { decor.bas = $('panneau').offsetHeight; decor.haut = innerWidth <= 700 ? 52 : 58; } decor.taille($('scene').clientWidth, $('scene').clientHeight, qual); }; addEventListener('resize', taille); taille();
 addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; px.y = e.clientY / innerHeight * 2 - 1; });
 
 let tombee = 0, repere = null, frise = [], proposees = [], souvenirsV = [];
