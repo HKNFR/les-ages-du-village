@@ -1,8 +1,8 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300136';
-import { preparerPhoto } from './photo.js?v=12300136';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, net as netN } from './noms.js?v=12300136';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300136';
+import { creerGravure } from './gravure.js?v=12300154';
+import { preparerPhoto } from './photo.js?v=12300154';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300154';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300154';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -48,7 +48,7 @@ function choisirEpoque(i, sec) { epoque = i; clearTimeout(tombee); decor.aller(i
   if (i === 11) tombee = setTimeout(() => decor.aller(12), 6000); // 1946 : la pierre, puis ceux qui se souviennent
   if (i === 4) tombee = setTimeout(() => { decor.aller(4); document.body.classList.add('nuit'); }, 8000); // 1944 : le jour, puis la nuit
   if (i === 2) { glas(); tombee = setTimeout(() => { decor.aller(2); $('recit').textContent = 'Les cheminées ne fument plus. Les hommes sont partis.'; }, 11000); } // 1914 : le départ, puis le village vidé
-  $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', ORDRE[k] === i)); $('lire').hidden = !LUS[i]; $('lire').textContent = i === 5 ? 'Les autres guerres' : 'Lire les noms'; $('ph-ouvrir2').hidden = i !== 5; document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3 || i === 11))); faits(); regler(); taille(); }
+  $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); [...$('dates').children].forEach((d, k) => d.setAttribute('aria-pressed', ORDRE[k] === i)); $('lire').hidden = !LUS[i]; $('lire').textContent = i === 5 ? 'Les autres guerres' : 'Lire les noms'; $('ph-ouvrir2').hidden = i !== 5; $('emmenes').hidden = i !== 4 || !connu(ici?.[4]); document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3 || i === 11))); faits(); regler(); taille(); }
 $('dates').innerHTML = ORDRE.map((n) => `<button type="button">${EPOQUES[n][0]}</button>`).join(''); [...$('dates').children].forEach((d, i) => d.onclick = () => choisirEpoque(ORDRE[i]));
 const jour = (n, sec) => { epoque = n ? 7 : 6; decor.aller(epoque, sec); document.body.classList.toggle('nuit', !!n); nommerB($('bascule'), n ? 'Revenir au jour' : 'Faire tomber la nuit'); soir = 1e9; regler(); };
 $('bascule').onclick = () => jour(epoque === 6);
@@ -65,7 +65,7 @@ function accueil(m) {
 $('retour').onclick = $('marque').onclick = () => accueil();
 document.querySelectorAll('[data-v]').forEach((o) => o.onclick = () => { const m = +o.dataset.v; if (mode !== 'village') return; if (m === 2) return accueil(2); choisirEpoque(m ? 3 : 0); });
 const AVIS = 'Pour l\'instant : 11 836 morts des guerres liés à l\'Aude.';
-const MODES = [['Nom d\'un village ou d\'une ville', 'Entrer'], ['Nom de la commune à honorer', 'Se recueillir'], ['Nom et prénom de la personne', 'Rechercher']];
+const MODES = [['Nom d\'un village ou d\'une ville', 'Entrer'], ['Nom de la commune à honorer', 'Se recueillir'], ['Nom, prénom ou nom d\'un camp', 'Rechercher']];
 function viser(i) { intention = i; document.querySelectorAll('[data-m]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.m === i)); $('nom').placeholder = MODES[i][0]; $('nom').setAttribute('aria-label', MODES[i][0]); $('aller').textContent = MODES[i][1]; $('nom').value = ''; $('choix').textContent = i === 2 ? AVIS : ''; }
 document.querySelectorAll('[data-m]').forEach((o) => o.onclick = () => { const m = +o.dataset.m; viser(m); if (mode === 'france') $('nom').focus({ preventScroll: true }); }); viser(0);
 const net = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[-' ]+/g, ' ').trim(), noms = villes.map((x) => net(x[0])), combien = {}; noms.forEach((n) => combien[n] = (combien[n] || 0) + 1);
@@ -108,14 +108,14 @@ const ATTENTE = [['À écrire avec les familles', '', 'Les noms de ce conflit se
 const nomC = (c) => villes.find((v) => v[4] === c)?.[0] || '', liste = (g = guerre) => vrais ? vrais[g] || VIDE : GUERRES[g][1];
 $('guerres').innerHTML = GUERRES.map((g) => `<button type="button">${g[0]}</button>`).join('');
 function nommer(sonner = true) {
-  const L = liste(), b = L[rang], n = b.cle ? ficheDe(b, lieuR[4], nomC) : b, f = $('fiche'); f.classList.remove('la'); clearTimeout(suite); if (sonner) glas();
+  const L = liste(), b = L[rang], n = b.cle ? ficheDe(b, $('pTout').getAttribute('aria-pressed') === 'true' && !$('portee').hidden ? '' : lieuR[4], nomC) : b, f = $('fiche'); f.classList.remove('la'); clearTimeout(suite); if (sonner) glas();
   setTimeout(() => { if (liste()[rang] !== b) return; $('qui').textContent = n[0]; $('quoi').textContent = n[1]; $('sort').textContent = n[2]; $('lien').textContent = n[3] || ''; $('tags').replaceChildren(...(n[5] || []).map((x) => Object.assign(document.createElement('span'), { textContent: x }))); $('voirF').hidden = !n[4]; if (n[4]) $('voirF').href = n[4]; $('rang').textContent = b.cle || !vrais ? `${rang + 1} sur ${L.length}` : ''; f.classList.add('la'); }, sonner && !fige ? 900 : 60);
   $('suivant').hidden = L.length < 2; $('tous').hidden = !vrais || L.length < 2; $('suivant').textContent = rang < L.length - 1 ? 'Nom suivant' : 'Reprendre au premier';
 }
 const choisirGuerre = (i, r = 0) => { guerre = i; rang = r; $('compte').textContent = vrais?.[i]?.[0]?.cle ? compte(vrais[i], lieuR[4], ['', 'en 14-18', 'en 39-45', 'en Indochine'][i]) : ''; voirListe(false); [...$('guerres').children].forEach((b, k) => { b.setAttribute('aria-pressed', k === i); if (k === i) b.scrollIntoView({ inline: 'center', block: 'nearest' }); }); nommer(); };
 function voirListe(on) {
   $('liste').hidden = !on; $('fiche').hidden = on; $('tous').textContent = on ? 'Revenir au nom' : 'Voir la liste'; if (!on) return; clearTimeout(suite);
-  const u = $('listeN'); u.replaceChildren(); liste().map((x, k) => [x, k]).sort((p, q) => (p[0][0] + ' ' + p[0][1]).localeCompare(q[0][0] + ' ' + q[0][1], 'fr')).forEach(([x, k]) => { const l = document.createElement('li'), b = document.createElement('button'), an = age(x); b.type = 'button'; b.append(Object.assign(document.createElement('strong'), { textContent: `${x[0]} ${x[1]}` }), Object.assign(document.createElement('span'), { textContent: [x[12] === lieuR[4] && `né${x[14] ? 'e' : ''} ici`, an != null && `${an} ans`, x[6].slice(0, 4)].filter(Boolean).join(', ') })); b.onclick = () => { rang = k; voirListe(false); nommer(); }; l.append(b); u.append(l); });
+  const u = $('listeN'); u.replaceChildren(); liste().map((x, k) => [x, k]).sort((p, q) => (p[0][0] + ' ' + p[0][1]).localeCompare(q[0][0] + ' ' + q[0][1], 'fr')).forEach(([x, k]) => { const l = document.createElement('li'), b = document.createElement('button'), an = age(x); b.type = 'button'; b.append(Object.assign(document.createElement('strong'), { textContent: `${x[0]} ${x[1]}` }), Object.assign(document.createElement('span'), { textContent: [!$('portee').hidden && $('pTout').getAttribute('aria-pressed') === 'true' ? nomC(x[12] || x[11]) : x[12] === lieuR[4] && `né${x[14] ? 'e' : ''} ici`, an != null && `${an} ans`, x[6].slice(0, 4)].filter(Boolean).join(', ') })); b.onclick = () => { rang = k; voirListe(false); nommer(); }; l.append(b); u.append(l); });
 }
 $('tous').onclick = () => voirListe($('liste').hidden);
 [...$('guerres').children].forEach((b, i) => b.onclick = () => choisirGuerre(i));
@@ -128,16 +128,28 @@ async function ouvrirNoms(v, L, qui) {
   if (qui) choisirGuerre(qui[2], vrais[qui[2]].indexOf(qui)); else choisirGuerre(M[0]);
 }
 $('lire').onclick = () => ouvrirNoms(ici, LUS[epoque] || [1]);
+// ---------- 1944 : déportés, fusillés, emmenés ; la commune, puis tout le département
+let portee = null;
+const RIEN = [['Aucun nom retrouvé ici', '', 'Cela ne veut pas dire que personne n\'a été emmené. Regardez aussi toute l\'Aude.', '', '']];
+function porter(tout) {
+  const E = portee, L = tout ? E : E.filter((x) => x[11] === lieuR[4] || x[12] === lieuR[4]); $('pIci').setAttribute('aria-pressed', !tout); $('pTout').setAttribute('aria-pressed', tout);
+  vrais = { 2: L.length ? L : RIEN }; choisirGuerre(2); $('compte').textContent = `Morts en déportation, fusillés, travailleurs morts en Allemagne : ${tout ? `${E.length} personnes liées à l'Aude` : L.length ? `${L.length} personne${L.length > 1 ? 's' : ''} liée${L.length > 1 ? 's' : ''} à la commune` : 'personne de la commune pour l\'instant'}. Cette liste est incomplète.`;
+}
+$('emmenes').onclick = async () => {
+  const v = ici, b = $('emmenes'); b.disabled = true; try { portee = emmenes(await chargerNoms(v[4])); } catch { $('recit').textContent = 'Les noms n\'ont pas pu être chargés. Vérifiez la connexion et réessayez.'; return; } finally { b.disabled = false; }
+  lieuR = v; $('titreR').textContent = 'Emmenés, déportés, fusillés'; $('fictif').hidden = true; $('source').hidden = false; $('guerres').hidden = true; $('portee').hidden = false; $('pIci').textContent = v[0]; $('recueil').showModal(); porter(false);
+};
+$('pIci').onclick = () => porter(false); $('pTout').onclick = () => porter(true);
 // ---------- « Un disparu » : chercher une personne par son nom
 let attente = 0;
 async function chercherNom(q) {
   const n = ++attente, ou = $('choix'); if (netN(q).length < 3) { ou.textContent = AVIS; return; } let P; ou.textContent = 'Recherche…'; try { P = await chargerNoms('11'); } catch { ou.textContent = 'La liste n\'a pas pu être chargée. Vérifiez la connexion.'; return; } if (n !== attente || intention !== 2) return;
   const L = chercher(P, q); ou.textContent = L.length ? '' : 'Personne de ce nom dans l\'Aude pour l\'instant.'; L.slice(0, 6).forEach((x) => { const c = x[11] || x[12], o = document.createElement('button'); o.type = 'button'; o.textContent = `${nomDe(x)}, ${[x[6] && `mort${x[14] ? 'e' : ''} en ${x[6].slice(0, 4)}`, nomC(c)].filter(Boolean).join(', ')}`; o.onclick = () => ouvrirNoms(villes.find((v) => v[4] === c), [x[2]], x); ou.append(o); });
-  if (L.length > 6) ou.append(Object.assign(document.createElement('span'), { textContent: `et ${L.length - 6} autre${L.length > 7 ? 's' : ''}. Ajoutez le prénom.` }));
+  if (L.length > 6) ou.append(Object.assign(document.createElement('span'), { textContent: `et ${L.length - 6} autre${L.length > 7 ? 's' : ''}. Précisez la recherche.` }));
 }
 $('fermer').onclick = () => $('recueil').close();
 $('cloche').onclick = () => { $('son').click(); $('cloche').textContent = son ? 'Couper la cloche' : 'Entendre la cloche'; if (son) glas(); };
-$('recueil').addEventListener('close', () => clearTimeout(suite));
+$('recueil').addEventListener('close', () => { clearTimeout(suite); $('guerres').hidden = false; $('portee').hidden = true; });
 
 // ---------- boucle
 let avant = performance.now(), lent = 0, vu = 0;
