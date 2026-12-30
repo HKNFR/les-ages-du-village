@@ -1,10 +1,10 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300301';
-import { preparerPhoto } from './photo.js?v=12300301';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300301';
-import { actif, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300301';
-import { REPERES, decorDe, sommet } from './reperes.js?v=12300301';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300301';
+import { creerGravure } from './gravure.js?v=12300337';
+import { preparerPhoto } from './photo.js?v=12300337';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300337';
+import { actif, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300337';
+import { REPERES, decorDe, sommet } from './reperes.js?v=12300337';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300337';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -82,7 +82,7 @@ function accueil(m) {
 $('retour').onclick = $('marque').onclick = () => accueil();
 document.querySelectorAll('[data-v]').forEach((o) => o.onclick = () => { const m = +o.dataset.v; if (mode !== 'village') return; if (m === 2) return accueil(2); choisirEpoque(m ? 3 : 0); });
 const AVIS = 'Pour l\'instant : 11 836 morts des guerres liés à l\'Aude.';
-const MODES = [['Nom d\'un village ou d\'une ville', 'Entrer'], ['Nom de la commune à honorer', 'Se recueillir'], ['Nom, prénom ou nom d\'un camp', 'Rechercher']];
+const MODES = [['Nom d\'un village ou d\'une ville', 'Entrer'], ['Nom de la commune à honorer', 'Se recueillir'], ['Nom d\'un soldat, d\'un déporté, ou d\'un camp', 'Rechercher']];
 function viser(i) { intention = i; document.querySelectorAll('[data-m]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.m === i)); $('nom').placeholder = MODES[i][0]; $('nom').setAttribute('aria-label', MODES[i][0]); $('aller').textContent = MODES[i][1]; $('nom').value = ''; $('choix').textContent = i === 2 ? AVIS : ''; }
 document.querySelectorAll('[data-m]').forEach((o) => o.onclick = () => { const m = +o.dataset.m; viser(m); if (mode === 'france') $('nom').focus({ preventScroll: true }); }); viser(0);
 const net = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[-' ]+/g, ' ').trim(), noms = villes.map((x) => net(x[0])), combien = {}; noms.forEach((n) => combien[n] = (combien[n] || 0) + 1);

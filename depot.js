@@ -5,15 +5,16 @@ const OUVERT = false; // passera à true quand le contact et les mentions légal
 function essai() { const q = new URLSearchParams(location.search).get('essai'); try { if (q === '0') localStorage.removeItem('essai'); else if (q !== null) localStorage.setItem('essai', '1'); return q !== '0' && (q !== null || localStorage.getItem('essai') === '1'); } catch { return q !== null && q !== '0'; } }
 export const actif = OUVERT || essai();
 const $ = (i) => document.getElementById(i), T = { apikey: CLE, 'Content-Type': 'application/json' };
-const GENRES = [['souvenir', 'Un souvenir ou une histoire'], ['photo', 'Une photo ou un document'], ['date', 'Une date importante du village'], ['correction', 'Une erreur à corriger'], ['recherche', 'Je cherche cette personne ou sa famille'], ['retrait', 'Je demande un retrait']];
+const GENRES = [['souvenir', 'Un souvenir ou une histoire'], ['photo', 'Une photo ou un document'], ['date', 'Une date importante du village'], ['correction', 'Une erreur à corriger'], ['recherche', 'Je cherche un disparu des guerres ou sa famille'], ['retrait', 'Je demande un retrait']];
 const DEMANDE = { souvenir: 'Racontez, même en quelques mots', photo: 'Que montre cette photo ou ce document ?', date: 'Que s\'est-il passé, et pourquoi ?', correction: 'Qu\'est-ce qui est faux, et quelle est la bonne information ?', recherche: 'Que savez-vous de cette personne ?', retrait: 'Que faut-il retirer, et pourquoi ?' };
 let sujet = {}, fichiers = [];
-const demander = () => { $('dp-dz').hidden = $('dp-g').value !== 'date'; $('dp-ml').textContent = DEMANDE[$('dp-g').value]; };
+const demander = () => { $('dp-dz').hidden = $('dp-g').value !== 'date'; $('dp-u').hidden = $('dp-g').value !== 'recherche'; $('dp-ml').textContent = DEMANDE[$('dp-g').value]; };
 
 const html = `<form id="dp-f" class="col" novalidate><div class="haut"><h2 id="dp-t">Je sais quelque chose</h2><button type="button" id="dp-x">Fermer</button></div>
 <p id="dp-qui"></p>
 <label for="dp-g">Vous apportez</label><select id="dp-g">${GENRES.map((g) => `<option value="${g[0]}">${g[1]}</option>`).join('')}</select>
 <div id="dp-cz"><label for="dp-c">Commune concernée <small>Si vous la connaissez</small></label><input id="dp-c" maxlength="120"></div>
+<p id="dp-u" hidden>Ce site parle du passé. Pour une personne disparue aujourd'hui, appelez tout de suite la police ou la gendarmerie, au 17 ou au 112.</p>
 <div id="dp-dz" hidden><label for="dp-y">L'année <small>Même approximative : 1175, 1850…</small></label><input id="dp-y" inputmode="numeric" maxlength="5"><label for="dp-tt">L'événement en quelques mots <small>Le village monte sur la hauteur, l'école ouvre, la grande inondation…</small></label><input id="dp-tt" maxlength="80"></div>
 <label for="dp-m" id="dp-ml"></label><textarea id="dp-m" rows="7" maxlength="6000" required></textarea>
 <label for="dp-s">D'où vient cette information ? <small>Souvenir de famille, livret militaire, acte d'état civil…</small></label><input id="dp-s" maxlength="500">
@@ -33,7 +34,7 @@ function lister() { $('dp-l').replaceChildren(...fichiers.map((f, i) => { const 
 
 export function ouvrirDepot(s, genre = 'souvenir') {
   monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').querySelector('[value=date]').hidden = !!s.ref; $('dp-g').value = genre; demander(); $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
-  $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('dp-f').classList.toggle('ferme', !actif); if (!actif) $('dp-qui').textContent += ' Les envois ne sont pas encore ouverts. Bientôt, vous pourrez ajouter ici un souvenir ou une photo, ou corriger une erreur. Chaque envoi sera relu avant d\'être publié.'; $('depot').showModal(); $('depot').scrollTop = 0;
+  $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez parmi les disparus des guerres : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('dp-f').classList.toggle('ferme', !actif); if (!actif) $('dp-qui').textContent += ' Les envois ne sont pas encore ouverts. Bientôt, vous pourrez ajouter ici un souvenir ou une photo, ou corriger une erreur. Chaque envoi sera relu avant d\'être publié.'; $('depot').showModal(); $('depot').scrollTop = 0;
 }
 // Redessiner l'image retire aussi la position GPS et les autres données cachées.
 async function alleger(f) {
