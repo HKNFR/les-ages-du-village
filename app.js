@@ -81,7 +81,7 @@ $('pause').onclick = $('pause0').onclick = () => { fige = !fige; majPause(); }; 
 document.querySelectorAll('[data-d]').forEach((b) => b.onclick = () => $(b.dataset.d).showModal()); document.querySelectorAll('[data-x]').forEach((b) => b.onclick = () => b.closest('dialog').close());
 
 // ---------- son, fabriqué sur place : vent, feu, glas
-let ac, vent, souffle, son = false;
+let ac, vent, son = false;
 function regler() { if (!ac) return; const on = son && (mode === 'village' || epoque > 5), t = ac.currentTime; vent.gain.setTargetAtTime(on ? [0.10, 0.12, 0.06, 0.03, 0.05, 0.11, 0.09, 0.10][epoque] ?? 0.04 : 0, t, 1); }
 function glas() { if (!ac || !son) return; const t = ac.currentTime + 0.05; [[98, 0.7, 10], [196, 1, 8], [235, 0.55, 6], [294, 0.3, 5], [392, 0.4, 3.6], [523, 0.16, 2.4], [659, 0.1, 1.6], [1046, 0.05, 0.7]].forEach(([f, g, d]) => { const o = ac.createOscillator(), k = ac.createGain(); o.frequency.value = f; k.gain.setValueAtTime(0, t); k.gain.linearRampToValueAtTime(g * 0.16, t + 0.012); k.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(k).connect(ac.destination); o.start(t); o.stop(t + d); }); }
 $('son0').onclick = $('son').onclick = () => {
@@ -89,8 +89,6 @@ $('son0').onclick = $('son').onclick = () => {
     if (!ac) {
       ac = new (window.AudioContext || window.webkitAudioContext)(); const B = ac.createBuffer(1, ac.sampleRate * 5, ac.sampleRate), d = B.getChannelData(0); let l = 0; for (let i = 0; i < d.length; i++) { l = l * 0.985 + (Math.random() * 2 - 1) * 0.09; d[i] = l; }
       const s = ac.createBufferSource(); s.buffer = B; s.loop = true; filtre = ac.createBiquadFilter(); filtre.type = 'bandpass'; filtre.Q.value = 0.5; filtre.frequency.value = 380; vent = ac.createGain(); vent.gain.value = 0; s.connect(filtre).connect(vent).connect(ac.destination); s.start();
-      const W = ac.createBuffer(1, ac.sampleRate, ac.sampleRate), w = W.getChannelData(0); for (let i = 0; i < w.length; i++) w[i] = Math.random() * 2 - 1;
-      souffle = setInterval(() => { if (!son || epoque % 7 || fige || Math.random() > 0.55) return; const c = ac.createBufferSource(), g = ac.createGain(), f = ac.createBiquadFilter(), t = ac.currentTime; c.buffer = W; f.type = 'bandpass'; f.frequency.value = 800 + Math.random() * 2800; g.gain.setValueAtTime(0.03 + Math.random() * 0.10, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.06); c.connect(f).connect(g).connect(ac.destination); c.start(t, Math.random() * 0.9, 0.08); }, 80);
     }
     ac.resume(); son = !son; for (const b of [$('son'), $('son0')]) { nommerB(b, son ? 'Couper le son' : 'Son'); b.setAttribute('aria-pressed', son); } regler();
   } catch (e) { $('son').hidden = true; }
