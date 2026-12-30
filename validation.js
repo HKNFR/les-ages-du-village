@@ -2,16 +2,27 @@ import { BASE, CLE } from './depot.js?v=2';
 const $ = (i) => document.getElementById(i), el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; }, dit = (t) => { $('info').textContent = t; };
 const ONGLETS = [['nouveau', 'Nouveaux'], ['a_verifier', 'À vérifier'], ['publie', 'Publiés'], ['refuse', 'Refusés']], GENRE = { souvenir: 'Souvenir', photo: 'Photo ou document', correction: 'Correction', recherche: 'Recherche', retrait: 'Demande de retrait', date: 'Date du village' };
 let jeton = '', onglet = 'nouveau', moi = null;
-const lire = (k) => { try { return sessionStorage.getItem(k); } catch { return null; } }, garder = (k, v) => { try { v ? sessionStorage.setItem(k, v) : sessionStorage.removeItem(k); } catch {} };
+// La connexion reste sur cet appareil, sauf si la case « Rester connecté » a été décochée : elle s'arrête alors avec l'onglet.
+const N = (k) => `sages-${k}`, rester = () => { try { return localStorage.getItem(N('rester')) !== 'non'; } catch { return false; } };
+const lire = (k) => { try { return localStorage.getItem(N(k)) || sessionStorage.getItem(N(k)); } catch { return null; } };
+const garder = (k, v) => { try { localStorage.removeItem(N(k)); sessionStorage.removeItem(N(k)); if (v) (rester() ? localStorage : sessionStorage).setItem(N(k), v); } catch {} };
 const h = new URLSearchParams(location.hash.slice(1)); if (h.get('access_token')) { garder('jeton', h.get('access_token')); garder('suite', h.get('refresh_token')); history.replaceState(null, '', location.pathname); } else if (h.get('error_description')) dit('Le lien n\'est plus valable. Demandez-en un nouveau.');
+let enCours = null;
+const renouveler = () => enCours ??= (async () => {
+  if (!lire('suite')) return false; const q = await fetch(`${BASE}/auth/v1/token?grant_type=refresh_token`, { method: 'POST', headers: { apikey: CLE, 'Content-Type': 'application/json' }, body: JSON.stringify({ refresh_token: lire('suite') }) });
+  if (!q.ok) return false; const j = await q.json(); jeton = j.access_token; garder('jeton', jeton); garder('suite', j.refresh_token); return true;
+})().finally(() => { enCours = null; });
 async function api(chemin, o = {}, deja) {
   const r = await fetch(BASE + chemin, { ...o, headers: { apikey: CLE, Authorization: `Bearer ${jeton}`, ...(o.headers || {}) } });
-  if ((r.status === 401 || (r.status === 400 && chemin.startsWith('/storage'))) && !deja && lire('suite')) { const q = await fetch(`${BASE}/auth/v1/token?grant_type=refresh_token`, { method: 'POST', headers: { apikey: CLE, 'Content-Type': 'application/json' }, body: JSON.stringify({ refresh_token: lire('suite') }) }); if (q.ok) { const j = await q.json(); jeton = j.access_token; garder('jeton', jeton); garder('suite', j.refresh_token); return api(chemin, o, true); } }
-  if (!r.ok) throw new Error(`Erreur ${r.status}`); return r;
+  if ((r.status === 401 || (r.status === 400 && chemin.startsWith('/storage'))) && !deja) {
+    if (lire('jeton') && lire('jeton') !== jeton) { jeton = lire('jeton'); return api(chemin, o); } // un autre onglet a déjà renouvelé la connexion
+    if (await renouveler()) return api(chemin, o, true);
+  }
+  if (!r.ok) throw Object.assign(new Error(`Erreur ${r.status}`), { code: r.status }); return r;
 }
 const J = { 'Content-Type': 'application/json' };
-$('cx').onsubmit = async (e) => { e.preventDefault(); dit('Envoi du lien…'); try { const r = await fetch(`${BASE}/auth/v1/otp?redirect_to=${encodeURIComponent(location.origin + location.pathname)}`, { method: 'POST', headers: { apikey: CLE, ...J }, body: JSON.stringify({ email: $('em').value.trim(), create_user: true }) }); dit(r.ok ? 'Lien envoyé. Ouvrez votre boîte mail et cliquez dessus, sur ce même appareil.' : r.status === 429 ? 'Trop de demandes. Attendez une minute.' : 'Le lien n\'a pas pu être envoyé.'); } catch { dit('Pas de connexion au serveur.'); } };
-$('dx').onclick = $('dx2').onclick = () => { garder('jeton'); garder('suite'); location.reload(); };
+$('cx').onsubmit = async (e) => { e.preventDefault(); try { localStorage.setItem(N('rester'), $('rs').checked ? 'oui' : 'non'); } catch {} dit('Envoi du lien…'); try { const r = await fetch(`${BASE}/auth/v1/otp?redirect_to=${encodeURIComponent(location.origin + location.pathname)}`, { method: 'POST', headers: { apikey: CLE, ...J }, body: JSON.stringify({ email: $('em').value.trim(), create_user: true }) }); dit(r.ok ? 'Lien envoyé. Ouvrez votre boîte mail et cliquez dessus, sur ce même appareil.' : r.status === 429 ? 'Trop de demandes. Attendez une minute.' : 'Le lien n\'a pas pu être envoyé.'); } catch { dit('Pas de connexion au serveur.'); } };
+$('dx').onclick = $('dx2').onclick = async () => { await fetch(`${BASE}/auth/v1/logout?scope=local`, { method: 'POST', headers: { apikey: CLE, Authorization: `Bearer ${jeton}` } }).catch(() => {}); garder('jeton'); garder('suite'); location.reload(); };
 const maj = (id, statut) => api(`/rest/v1/depots?id=eq.${id}`, { method: 'PATCH', headers: { ...J, Prefer: 'return=minimal' }, body: JSON.stringify({ statut }) });
 const fichiersDe = async (seau, id) => (await (await api(`/storage/v1/object/list/${seau}`, { method: 'POST', headers: J, body: JSON.stringify({ prefix: `${id}/`, limit: 10 }) })).json()).map((f) => `${id}/${f.name}`).filter((n) => /\/[1-4]\.(jpg|pdf)$/.test(n));
 const effacer = (seau, L) => L.length && api(`/storage/v1/object/${seau}`, { method: 'DELETE', headers: J, body: JSON.stringify({ prefixes: L }) });
@@ -48,4 +59,4 @@ async function charger() {
   $('on').replaceChildren(...ONGLETS.map(([k, n]) => { const b = el('button', `${n} (${T.filter((d) => d.statut === k).length})`); b.type = 'button'; b.setAttribute('aria-pressed', k === onglet); b.onclick = () => { onglet = k; charger(); }; return b; }));
   $('ls').replaceChildren(...(L.length ? L.map(carte) : [el('p', 'Rien ici pour l\'instant.')])); dit('');
 }
-if (lire('jeton')) { jeton = lire('jeton'); $('cx').hidden = true; $('app').hidden = false; dit('Chargement…'); demarrer().catch(() => { garder('jeton'); garder('suite'); $('cx').hidden = false; $('app').hidden = true; dit('Votre connexion a expiré. Demandez un nouveau lien.'); }); }
+if (lire('jeton')) { jeton = lire('jeton'); $('cx').hidden = true; $('app').hidden = false; dit('Chargement…'); demarrer().catch((x) => { if (x.code !== 401 && x.code !== 403) return dit('Pas de connexion au serveur. Rechargez la page dans un moment : vous restez connecté.'); garder('jeton'); garder('suite'); $('cx').hidden = false; $('app').hidden = true; dit('Votre connexion a expiré. Demandez un nouveau lien.'); }); }
