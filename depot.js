@@ -24,7 +24,7 @@ const html = `<form id="dp-f" class="col" novalidate><div class="haut"><h2 id="d
 <label for="dp-e">Votre e-mail <small>Facultatif. Pour vous répondre, jamais affiché.</small></label><input id="dp-e" type="email" maxlength="200" autocomplete="email">
 <div class="piege" aria-hidden="true"><label for="dp-w">Ne pas remplir</label><input id="dp-w" tabindex="-1" autocomplete="off"></div>
 <label class="coche"><input id="dp-ok" type="checkbox"> <span>J'ai le droit de partager ces éléments et j'accepte qu'ils soient publiés après relecture. Je ne donne pas d'information sur une personne vivante sans son accord.</span></label>
-<p id="dp-i" role="status" aria-live="polite"></p><button id="dp-go" type="submit">Envoyer pour relecture</button><p><small>Rien n'est publié automatiquement. Une personne relit chaque envoi.</small></p></form>`;
+<p id="dp-i" role="status" aria-live="polite"></p><button id="dp-go" type="submit">Envoyer aux Sages du village</button><p><small>Les Sages du village, c'est notre équipe de relecture. Elle vérifie chaque envoi, et rien n'est publié sans son accord.</small></p></form>`;
 
 function monter() {
   if ($('depot')) return; const d = document.createElement('dialog'); d.id = 'depot'; d.className = 'texte'; d.setAttribute('aria-labelledby', 'dp-t'); d.innerHTML = html; document.body.append(d);
@@ -34,7 +34,7 @@ function lister() { $('dp-l').replaceChildren(...fichiers.map((f, i) => { const 
 
 export function ouvrirDepot(s, genre = 'souvenir') {
   monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').querySelector('[value=date]').hidden = !!s.ref; $('dp-g').value = genre; demander(); $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
-  $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez parmi les disparus des guerres : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('dp-f').classList.toggle('ferme', !actif); if (!actif) $('dp-qui').textContent += ' Les envois ne sont pas encore ouverts. Bientôt, vous pourrez ajouter ici un souvenir ou une photo, ou corriger une erreur. Chaque envoi sera relu avant d\'être publié.'; $('depot').showModal(); $('depot').scrollTop = 0;
+  $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez parmi les disparus des guerres : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('dp-f').classList.toggle('ferme', !actif); if (!actif) $('dp-qui').textContent += ' Les envois ne sont pas encore ouverts. Bientôt, vous pourrez ajouter ici un souvenir ou une photo, ou corriger une erreur. Les Sages du village, notre équipe de relecture, vérifieront chaque envoi.'; $('depot').showModal(); $('depot').scrollTop = 0;
 }
 // Redessiner l'image retire aussi la position GPS et les autres données cachées.
 async function alleger(f) {
@@ -57,7 +57,7 @@ async function envoyer(e) {
     const r = await fetch(`${BASE}/rest/v1/depots`, { method: 'POST', headers: { ...T, Prefer: 'return=minimal' }, body: JSON.stringify({ id, genre: $('dp-g').value, commune_code: sujet.code || lieu?.[4] || null, commune: sujet.commune || lieu?.[0] || saisie || null, personne_ref: sujet.ref || null, personne: sujet.personne || null, message: m, source: v($('dp-s').value), auteur: v($('dp-a').value), email: mail || null, lien: v($('dp-r').value), ...(an !== null && { annee: +an, titre: v($('dp-tt').value) }), accord: true }) });
     if (!r.ok) throw new Error((await r.text()).includes('trop_de_depots') ? 'Beaucoup d\'envois arrivent en ce moment. Réessayez dans une heure.' : 'L\'envoi n\'a pas marché. Votre texte est toujours là : réessayez dans un moment.');
     etape = 1; let rate = 0; for (const [i, [b, x, t]] of P.entries()) { dit(`Envoi du fichier ${i + 1} sur ${P.length}…`); const q = await fetch(`${BASE}/storage/v1/object/depots/${id}/${i + 1}.${x}`, { method: 'POST', headers: { apikey: CLE, 'Content-Type': t }, body: b }).catch(() => null); if (!q?.ok) rate++; }
-    go.hidden = true; $('dp-m').value = ''; dit(`Merci. Votre envoi est bien arrivé et sera relu avant d'être publié.${rate ? ` ${rate} fichier${rate > 1 ? 's n\'ont' : ' n\'a'} pas pu être envoyé${rate > 1 ? 's' : ''}.` : ''}`);
+    go.hidden = true; $('dp-m').value = ''; dit(`Merci. Votre envoi est arrivé chez les Sages du village, qui le vérifieront avant de le publier.${rate ? ` ${rate} fichier${rate > 1 ? 's n\'ont' : ' n\'a'} pas pu être envoyé${rate > 1 ? 's' : ''}.` : ''}`);
   } catch (x) { if (!etape) go.disabled = false; dit(x instanceof TypeError ? 'Pas de connexion au serveur. Votre texte est toujours là : réessayez.' : x.message); }
 }
 
