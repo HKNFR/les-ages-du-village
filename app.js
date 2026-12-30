@@ -1,4 +1,4 @@
-// Mémoire de nos villages : accueil, carte, époques, son et recueillement.
+// Les âges du village : accueil, carte, époques, son et recueillement.
 import { creerGravure } from './gravure.js?v=12300337';
 import { preparerPhoto } from './photo.js?v=12300337';
 import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300337';
