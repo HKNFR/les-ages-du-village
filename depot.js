@@ -24,11 +24,11 @@ const html = `<form id="dp-f" class="col" novalidate><div class="haut"><h2 id="d
 <label for="dp-e">Votre e-mail <small>Facultatif. Pour vous répondre, jamais affiché.</small></label><input id="dp-e" type="email" maxlength="200" autocomplete="email">
 <div class="piege" aria-hidden="true"><label for="dp-w">Ne pas remplir</label><input id="dp-w" tabindex="-1" autocomplete="off"></div>
 <label class="coche"><input id="dp-ok" type="checkbox"> <span>J'ai le droit de partager ces éléments et j'accepte qu'ils soient publiés après relecture. Je ne donne pas d'information sur une personne vivante sans son accord.</span></label>
-<p id="dp-i" role="status" aria-live="polite"></p><button id="dp-go" type="submit">Envoyer aux Sages du village</button><p><small>Les Sages du village, c'est notre équipe de relecture. Elle vérifie chaque envoi, et rien n'est publié sans son accord.</small></p></form>`;
+<p id="dp-i" role="status" aria-live="polite"></p><button id="dp-go" type="submit">Envoyer aux Sages du village</button><p><small>Les Sages du village, c'est notre équipe de relecture. Elle vérifie chaque envoi, et rien n'est publié sans son accord. <button type="button" class="lien" id="dp-v">Ce que deviennent vos informations</button></small></p></form>`;
 
 function monter() {
   if ($('depot')) return; const d = document.createElement('dialog'); d.id = 'depot'; d.className = 'texte'; d.setAttribute('aria-labelledby', 'dp-t'); d.innerHTML = html; document.body.append(d);
-  $('dp-g').onchange = demander; $('dp-x').onclick = () => d.close(); $('dp-p').onchange = (e) => { for (const f of e.target.files) if (fichiers.length < 4) fichiers.push(f); e.target.value = ''; lister(); }; $('dp-f').onsubmit = envoyer;
+  $('dp-g').onchange = demander; $('dp-v').onclick = () => { $('vie').showModal(); $('vie').scrollTop = 0; }; $('dp-x').onclick = () => d.close(); $('dp-p').onchange = (e) => { for (const f of e.target.files) if (fichiers.length < 4) fichiers.push(f); e.target.value = ''; lister(); }; $('dp-f').onsubmit = envoyer;
 }
 function lister() { $('dp-l').replaceChildren(...fichiers.map((f, i) => { const l = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.textContent = 'Retirer'; b.onclick = () => { fichiers.splice(i, 1); lister(); }; l.append(f.name + ' ', b); return l; })); }
 

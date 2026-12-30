@@ -1,10 +1,10 @@
 // Les âges du village : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300415';
-import { preparerPhoto } from './photo.js?v=12300415';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300415';
-import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300415';
-import { REPERES, decorDe, sommet } from './reperes.js?v=12300415';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300415';
+import { creerGravure } from './gravure.js?v=12300441';
+import { preparerPhoto } from './photo.js?v=12300441';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300441';
+import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300441';
+import { REPERES, decorDe, sommet } from './reperes.js?v=12300441';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300441';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
