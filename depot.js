@@ -9,6 +9,7 @@ let sujet = {}, fichiers = [];
 const html = `<form id="dp-f" class="col" novalidate><div class="haut"><h2 id="dp-t">Je sais quelque chose</h2><button type="button" id="dp-x">Fermer</button></div>
 <p id="dp-qui"></p>
 <label for="dp-g">Vous apportez</label><select id="dp-g">${GENRES.map((g) => `<option value="${g[0]}">${g[1]}</option>`).join('')}</select>
+<div id="dp-cz"><label for="dp-c">Commune concernée <small>Si vous la connaissez</small></label><input id="dp-c" maxlength="120"></div>
 <label for="dp-m">Racontez, même en quelques mots</label><textarea id="dp-m" rows="7" maxlength="6000" required></textarea>
 <label for="dp-s">D'où vient cette information ? <small>Souvenir de famille, livret militaire, acte d'état civil…</small></label><input id="dp-s" maxlength="500">
 <label for="dp-p">Photos ou documents <small>Quatre au plus, en image ou en PDF</small></label><input id="dp-p" type="file" accept="image/*,application/pdf" multiple><ul id="dp-l"></ul>
@@ -27,7 +28,7 @@ function lister() { $('dp-l').replaceChildren(...fichiers.map((f, i) => { const 
 
 export function ouvrirDepot(s, genre = 'souvenir') {
   monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').value = genre; $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
-  $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : 'Dites-nous qui vous cherchez : nom, prénom, dates, lieux, dernières nouvelles.'; $('depot').showModal(); $('depot').scrollTop = 0;
+  $('dp-cz').hidden = !!s.code; $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : genre === 'recherche' ? 'Dites-nous qui vous cherchez : nom, prénom, dates, lieux, dernières nouvelles.' : 'Un souvenir, une photo, une correction : dites-nous de qui ou de quel village il s\'agit.'; $('depot').showModal(); $('depot').scrollTop = 0;
 }
 // Redessiner l'image retire aussi la position GPS et les autres données cachées.
 async function alleger(f) {
@@ -44,8 +45,8 @@ async function envoyer(e) {
   const go = $('dp-go'); go.disabled = true; let etape = 0;
   try {
     const P = []; for (const f of fichiers) { dit('Préparation des fichiers…'); P.push(await alleger(f)); }
-    const id = crypto.randomUUID(), v = (x) => x.trim() || null; dit('Envoi en cours…');
-    const r = await fetch(`${BASE}/rest/v1/depots`, { method: 'POST', headers: { ...T, Prefer: 'return=minimal' }, body: JSON.stringify({ id, genre: $('dp-g').value, commune_code: sujet.code || null, commune: sujet.commune || null, personne_ref: sujet.ref || null, personne: sujet.personne || null, message: m, source: v($('dp-s').value), auteur: v($('dp-a').value), email: mail || null, lien: v($('dp-r').value), accord: true }) });
+    const saisie = sujet.code ? '' : $('dp-c').value.trim(), lieu = saisie && sujet.situer ? sujet.situer(saisie) : null, id = crypto.randomUUID(), v = (x) => x.trim() || null; dit('Envoi en cours…');
+    const r = await fetch(`${BASE}/rest/v1/depots`, { method: 'POST', headers: { ...T, Prefer: 'return=minimal' }, body: JSON.stringify({ id, genre: $('dp-g').value, commune_code: sujet.code || lieu?.[4] || null, commune: sujet.commune || lieu?.[0] || saisie || null, personne_ref: sujet.ref || null, personne: sujet.personne || null, message: m, source: v($('dp-s').value), auteur: v($('dp-a').value), email: mail || null, lien: v($('dp-r').value), accord: true }) });
     if (!r.ok) throw new Error((await r.text()).includes('trop_de_depots') ? 'Beaucoup d\'envois arrivent en ce moment. Réessayez dans une heure.' : 'L\'envoi n\'a pas marché. Votre texte est toujours là : réessayez dans un moment.');
     etape = 1; let rate = 0; for (const [i, [b, x, t]] of P.entries()) { dit(`Envoi du fichier ${i + 1} sur ${P.length}…`); const q = await fetch(`${BASE}/storage/v1/object/depots/${id}/${i + 1}.${x}`, { method: 'POST', headers: { apikey: CLE, 'Content-Type': t }, body: b }).catch(() => null); if (!q?.ok) rate++; }
     go.hidden = true; $('dp-m').value = ''; dit(`Merci. Votre envoi est bien arrivé et sera relu avant d'être publié.${rate ? ` ${rate} fichier${rate > 1 ? 's n\'ont' : ' n\'a'} pas pu être envoyé${rate > 1 ? 's' : ''}.` : ''}`);

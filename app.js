@@ -1,9 +1,9 @@
 // Mémoire de nos villages : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300203';
-import { preparerPhoto } from './photo.js?v=12300203';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300203';
-import { actif, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300203';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300203';
+import { creerGravure } from './gravure.js?v=12300213';
+import { preparerPhoto } from './photo.js?v=12300213';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300213';
+import { actif, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300213';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300213';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -113,6 +113,9 @@ function nommer(sonner = true) {
   setTimeout(() => { if (liste()[rang] !== b) return; $('qui').textContent = n[0]; $('quoi').textContent = n[1]; $('sort').textContent = n[2]; $('lien').textContent = n[3] || ''; $('tags').replaceChildren(...(n[5] || []).map((x) => Object.assign(document.createElement('span'), { textContent: x }))); $('voirF').hidden = !n[4]; temoigner(b); if (n[4]) $('voirF').href = n[4]; $('rang').textContent = b.cle || !vrais ? `${rang + 1} sur ${L.length}` : ''; f.classList.add('la'); }, sonner && !fige ? 900 : 60);
   $('suivant').hidden = L.length < 2; $('tous').hidden = !vrais || L.length < 2; $('suivant').textContent = rang < L.length - 1 ? 'Nom suivant' : 'Reprendre au premier';
 }
+const situer = (t) => { const n = net(t), L = n ? villes.filter((v) => net(v[0]) === n) : []; return L.length === 1 ? L[0] : null; };
+for (const i of ['savoir1', 'savoir2']) $(i).hidden = !actif;
+$('savoir1').onclick = () => ouvrirDepot({ situer }); $('savoir2').onclick = () => ouvrirDepot({ code: ici[4], commune: ici[0] });
 // souvenirs publiés sur la personne, et bouton pour en déposer un
 function temoigner(b) {
   $('souvenirs').replaceChildren(); $('savoir').hidden = !actif || !vrais; if (!actif || !b.cle) return; const c = b[11] || b[12];
@@ -152,7 +155,7 @@ $('pIci').onclick = () => porter(false); $('pTout').onclick = () => porter(true)
 let attente = 0;
 async function chercherNom(q) {
   const n = ++attente, ou = $('choix'); if (netN(q).length < 3) { ou.textContent = AVIS; return; } let P; ou.textContent = 'Recherche…'; try { P = await chargerNoms('11'); } catch { ou.textContent = 'La liste n\'a pas pu être chargée. Vérifiez la connexion.'; return; } if (n !== attente || intention !== 2) return;
-  const L = chercher(P, q); ou.textContent = L.length ? '' : 'Personne de ce nom dans l\'Aude pour l\'instant.'; if (!L.length && actif) { const o = document.createElement('button'); o.type = 'button'; o.textContent = 'Décrire la personne que je cherche'; o.onclick = () => ouvrirDepot({}, 'recherche'); ou.append(o); } L.slice(0, 6).forEach((x) => { const c = x[11] || x[12], o = document.createElement('button'); o.type = 'button'; o.textContent = `${nomDe(x)}, ${[x[6] && `mort${x[14] ? 'e' : ''} en ${x[6].slice(0, 4)}`, nomC(c)].filter(Boolean).join(', ')}`; o.onclick = () => ouvrirNoms(villes.find((v) => v[4] === c), [x[2]], x); ou.append(o); });
+  const L = chercher(P, q); ou.textContent = L.length ? '' : 'Personne de ce nom dans l\'Aude pour l\'instant.'; if (!L.length && actif) { const o = document.createElement('button'); o.type = 'button'; o.textContent = 'Décrire la personne que je cherche'; o.onclick = () => ouvrirDepot({ situer }, 'recherche'); ou.append(o); } L.slice(0, 6).forEach((x) => { const c = x[11] || x[12], o = document.createElement('button'); o.type = 'button'; o.textContent = `${nomDe(x)}, ${[x[6] && `mort${x[14] ? 'e' : ''} en ${x[6].slice(0, 4)}`, nomC(c)].filter(Boolean).join(', ')}`; o.onclick = () => ouvrirNoms(villes.find((v) => v[4] === c), [x[2]], x); ou.append(o); });
   if (L.length > 6) ou.append(Object.assign(document.createElement('span'), { textContent: `et ${L.length - 6} autre${L.length > 7 ? 's' : ''}. Précisez la recherche.` }));
 }
 $('fermer').onclick = () => $('recueil').close();
