@@ -19,4 +19,4 @@ Pour l'essayer sur son ordinateur : `python -m http.server`, puis ouvrir http://
 - Contours : [Natural Earth](https://www.naturalearthdata.com/), domaine public
 - Polices : Cormorant Garamond et Source Sans 3, licence SIL Open Font
 
-Site : https://hknfr.github.io/les-ages-du-village/
+Site : https://lesagesduvillage.fr/
