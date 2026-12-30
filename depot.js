@@ -1,0 +1,60 @@
+// « Je sais quelque chose » : dépôts des familles, relus avant toute publication.
+export const BASE = 'https://wyciqtbeukoegtfjorqi.supabase.co', CLE = 'sb_publishable_5qinLHqK5u0fZuGjn7WCAg_O5KGttoW';
+const OUVERT = false; // passera à true quand le contact et les mentions légales seront complets
+export const actif = OUVERT || new URLSearchParams(location.search).has('essai');
+const $ = (i) => document.getElementById(i), T = { apikey: CLE, 'Content-Type': 'application/json' };
+const GENRES = [['souvenir', 'Un souvenir ou une histoire'], ['photo', 'Une photo ou un document'], ['correction', 'Une erreur à corriger'], ['recherche', 'Je cherche cette personne ou sa famille'], ['retrait', 'Je demande un retrait']];
+let sujet = {}, fichiers = [];
+
+const html = `<form id="dp-f" class="col" novalidate><div class="haut"><h2 id="dp-t">Je sais quelque chose</h2><button type="button" id="dp-x">Fermer</button></div>
+<p id="dp-qui"></p>
+<label for="dp-g">Vous apportez</label><select id="dp-g">${GENRES.map((g) => `<option value="${g[0]}">${g[1]}</option>`).join('')}</select>
+<label for="dp-m">Racontez, même en quelques mots</label><textarea id="dp-m" rows="7" maxlength="6000" required></textarea>
+<label for="dp-s">D'où vient cette information ? <small>Souvenir de famille, livret militaire, acte d'état civil…</small></label><input id="dp-s" maxlength="500">
+<label for="dp-p">Photos ou documents <small>Quatre au plus, en image ou en PDF</small></label><input id="dp-p" type="file" accept="image/*,application/pdf" multiple><ul id="dp-l"></ul>
+<label for="dp-a">Votre nom <small>Facultatif. Il sera affiché avec votre texte si vous le remplissez.</small></label><input id="dp-a" maxlength="120" autocomplete="name">
+<label for="dp-r">Votre lien avec cette personne <small>Facultatif : petite-fille, voisin, historien…</small></label><input id="dp-r" maxlength="200">
+<label for="dp-e">Votre e-mail <small>Facultatif. Pour vous répondre, jamais affiché.</small></label><input id="dp-e" type="email" maxlength="200" autocomplete="email">
+<div class="piege" aria-hidden="true"><label for="dp-w">Ne pas remplir</label><input id="dp-w" tabindex="-1" autocomplete="off"></div>
+<label class="coche"><input id="dp-ok" type="checkbox"> <span>J'ai le droit de partager ces éléments et j'accepte qu'ils soient publiés après relecture. Je ne donne pas d'information sur une personne vivante sans son accord.</span></label>
+<p id="dp-i" role="status" aria-live="polite"></p><button id="dp-go" type="submit">Envoyer pour relecture</button><p><small>Rien n'est publié automatiquement. Une personne relit chaque envoi.</small></p></form>`;
+
+function monter() {
+  if ($('depot')) return; const d = document.createElement('dialog'); d.id = 'depot'; d.className = 'texte'; d.setAttribute('aria-labelledby', 'dp-t'); d.innerHTML = html; document.body.append(d);
+  $('dp-x').onclick = () => d.close(); $('dp-p').onchange = (e) => { for (const f of e.target.files) if (fichiers.length < 4) fichiers.push(f); e.target.value = ''; lister(); }; $('dp-f').onsubmit = envoyer;
+}
+function lister() { $('dp-l').replaceChildren(...fichiers.map((f, i) => { const l = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.textContent = 'Retirer'; b.onclick = () => { fichiers.splice(i, 1); lister(); }; l.append(f.name + ' ', b); return l; })); }
+
+export function ouvrirDepot(s, genre = 'souvenir') {
+  monter(); sujet = s; fichiers = []; lister(); $('dp-f').reset(); $('dp-g').value = genre; $('dp-i').textContent = ''; $('dp-go').hidden = false; $('dp-go').disabled = false;
+  $('dp-qui').textContent = s.personne ? `Au sujet de ${s.personne}${s.commune ? `, ${s.commune}` : ''}.` : s.commune ? `Au sujet de ${s.commune}.` : 'Dites-nous qui vous cherchez : nom, prénom, dates, lieux, dernières nouvelles.'; $('depot').showModal(); $('depot').scrollTop = 0;
+}
+// Redessiner l'image retire aussi la position GPS et les autres données cachées.
+async function alleger(f) {
+  if (f.type === 'application/pdf') { if (f.size > 8e6) throw new Error('Ce PDF dépasse 8 Mo : ' + f.name); return [f, 'pdf', 'application/pdf']; }
+  let b; try { b = await createImageBitmap(f, { imageOrientation: 'from-image' }); } catch { throw new Error('Cette image ne peut pas être lue : ' + f.name + '. Essayez en JPG ou en PNG.'); }
+  const k = Math.min(1, 2400 / Math.max(b.width, b.height)), c = document.createElement('canvas'); c.width = Math.round(b.width * k); c.height = Math.round(b.height * k); const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(b, 0, 0, c.width, c.height);
+  return [await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.86)), 'jpg', 'image/jpeg'];
+}
+async function envoyer(e) {
+  e.preventDefault(); const dit = (t) => { $('dp-i').textContent = t; }, m = $('dp-m').value.trim(), mail = $('dp-e').value.trim(); if ($('dp-w').value) return;
+  if (m.length < 5) { dit('Écrivez quelques mots avant d\'envoyer.'); return $('dp-m').focus(); }
+  if (mail && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) { dit('Cette adresse e-mail semble incomplète.'); return $('dp-e').focus(); }
+  if (!$('dp-ok').checked) { dit('Cochez la case d\'accord pour envoyer.'); return $('dp-ok').focus(); }
+  const go = $('dp-go'); go.disabled = true; let etape = 0;
+  try {
+    const P = []; for (const f of fichiers) { dit('Préparation des fichiers…'); P.push(await alleger(f)); }
+    const id = crypto.randomUUID(), v = (x) => x.trim() || null; dit('Envoi en cours…');
+    const r = await fetch(`${BASE}/rest/v1/depots`, { method: 'POST', headers: { ...T, Prefer: 'return=minimal' }, body: JSON.stringify({ id, genre: $('dp-g').value, commune_code: sujet.code || null, commune: sujet.commune || null, personne_ref: sujet.ref || null, personne: sujet.personne || null, message: m, source: v($('dp-s').value), auteur: v($('dp-a').value), email: mail || null, lien: v($('dp-r').value), accord: true }) });
+    if (!r.ok) throw new Error((await r.text()).includes('trop_de_depots') ? 'Beaucoup d\'envois arrivent en ce moment. Réessayez dans une heure.' : 'L\'envoi n\'a pas marché. Votre texte est toujours là : réessayez dans un moment.');
+    etape = 1; let rate = 0; for (const [i, [b, x, t]] of P.entries()) { dit(`Envoi du fichier ${i + 1} sur ${P.length}…`); const q = await fetch(`${BASE}/storage/v1/object/depots/${id}/${i + 1}.${x}`, { method: 'POST', headers: { apikey: CLE, 'Content-Type': t }, body: b }).catch(() => null); if (!q?.ok) rate++; }
+    go.hidden = true; $('dp-m').value = ''; dit(`Merci. Votre envoi est bien arrivé et sera relu avant d'être publié.${rate ? ` ${rate} fichier${rate > 1 ? 's n\'ont' : ' n\'a'} pas pu être envoyé${rate > 1 ? 's' : ''}.` : ''}`);
+  } catch (x) { if (!etape) go.disabled = false; dit(x instanceof TypeError ? 'Pas de connexion au serveur. Votre texte est toujours là : réessayez.' : x.message); }
+}
+
+// Ce qui a été relu et publié, commune par commune
+const vus = {};
+export const publies = (code) => vus[code] ??= fetch(`${BASE}/rest/v1/publications?commune_code=eq.${encodeURIComponent(code)}&select=personne_ref,personne,texte,signature,source,images&order=publie_le`, { headers: { apikey: CLE } }).then((r) => r.ok ? r.json() : []).catch(() => { vus[code] = undefined; return []; });
+export function montrerPublies(L, ou) {
+  ou.replaceChildren(...L.map((p) => { const a = document.createElement('article'), t = document.createElement('p'), s = document.createElement('small'); t.textContent = p.texte; s.textContent = [p.signature, p.source].filter(Boolean).join('. '); a.append(t); for (const i of p.images || []) if (/^[0-9a-f-]{36}\/[1-4]\.jpg$/.test(i)) { const m = document.createElement('img'); m.src = `${BASE}/storage/v1/object/public/publies/${i}`; m.alt = 'Document déposé par un proche ou un lecteur'; m.loading = 'lazy'; a.append(m); } a.append(s); return a; }));
+}
