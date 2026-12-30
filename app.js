@@ -1,10 +1,10 @@
 // Les âges du village : accueil, carte, époques, son et recueillement.
-import { creerGravure } from './gravure.js?v=12300541';
-import { preparerPhoto } from './photo.js?v=12300541';
-import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300541';
-import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300541';
-import { REPERES, decorDe, sommet } from './reperes.js?v=12300541';
-import { charger, phrase, ouvrirFiche } from './commune.js?v=12300541';
+import { creerGravure } from './gravure.js?v=12300555';
+import { preparerPhoto } from './photo.js?v=12300555';
+import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300555';
+import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300555';
+import { REPERES, decorDe, sommet } from './reperes.js?v=12300555';
+import { charger, phrase, ouvrirFiche } from './commune.js?v=12300555';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
   ['1789', 'La veille de la Révolution', 'On rentre les blés. Sur le pont, un messager apporte des nouvelles de Paris.'],
@@ -50,9 +50,17 @@ let tombee = 0, repere = null, frise = [], proposees = [], souvenirsV = [];
 // La frise : les dates communes à tous, celles du village, et celles proposées par les habitants puis relues
 function tracer() {
   const R0 = REPERES[ici?.[4]], communes = ORDRE.filter((n) => !R0?.sans.includes(n)).map((n) => ({ y: +EPOQUES[n][0], e: n })), S = [...communes, ...(R0?.L || []), ...proposees], m = sommet(fiche, S.map((x) => x.y)); if (m) S.push(m);
-  frise = S.sort((p, q) => p.y - q.y); $('dates').replaceChildren(...frise.map((x) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x.y; if (x.e == null) { b.className = 'propre'; b.title = x.titre; } b.onclick = () => aller(x); return b; })); $('dates').classList.toggle('longue', frise.length > 8); marquer();
+  frise = S.sort((p, q) => p.y - q.y); $('dates').replaceChildren(...frise.map((x, k) => { const b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.textContent = x.y; b.style.left = `${100 * k / (frise.length - 1)}%`; if (x.e == null) { b.className = 'propre'; b.title = x.titre; } b.onclick = () => aller(x); return b; })); $('curseur').max = frise.length - 1; marquer();
 }
-const marquer = () => [...$('dates').children].forEach((d, k) => { const on = repere ? frise[k] === repere : frise[k].e === epoque; d.setAttribute('aria-pressed', on); if (on && mode === 'village') $('dates').scrollTo({ left: d.offsetLeft - $('dates').clientWidth / 2 + d.offsetWidth / 2, behavior: 'smooth' }); });
+// La barre du temps : une seule date affichée, on fait glisser le bouton pour en changer
+let tire = false, attenteT = 0; const curseur = $('curseur'), rangT = () => frise.findIndex((x) => repere ? x === repere : x.e === epoque);
+const montrerDate = (k) => { const x = frise[k]; $('annee').textContent = x.y; $('epoque').textContent = x.e == null ? x.titre : `${EPOQUES[x.e][1]} (évocation)`; curseur.setAttribute('aria-valuetext', `${x.y}, ${$('epoque').textContent}`); [...$('dates').children].forEach((d, i) => { d.classList.toggle('vu', i <= k); d.setAttribute('aria-pressed', i === k); }); };
+const remplir = () => curseur.parentElement.style.setProperty('--p', curseur.value / curseur.max);
+const marquer = () => { const k = rangT(); if (k < 0 || tire) return; curseur.value = k; remplir(); montrerDate(k); };
+const poser = () => { clearTimeout(attenteT); const k = Math.round(curseur.value); if (k !== rangT()) aller(frise[k]); else marquer(); };
+curseur.oninput = () => { tire = true; remplir(); montrerDate(Math.round(curseur.value)); clearTimeout(attenteT); attenteT = setTimeout(poser, 260); };
+curseur.onchange = curseur.onpointerup = curseur.onpointercancel = () => { tire = false; poser(); };
+curseur.onkeydown = (e) => { const m = curseur.max * 1, k = Math.round(curseur.value), n = { ArrowLeft: k - 1, ArrowDown: k - 1, PageDown: k - 1, ArrowRight: k + 1, ArrowUp: k + 1, PageUp: k + 1, Home: 0, End: m }[e.key]; if (n === undefined) return; e.preventDefault(); tire = false; curseur.value = Math.max(0, Math.min(m, n)); poser(); };
 const aller = (x, sec) => x.e != null ? choisirEpoque(x.e, sec) : choisirRepere(x, sec);
 function choisirRepere(r, sec) {
   repere = r; epoque = r.s; clearTimeout(tombee); decor.aller(r.s, sec); $('epoque').textContent = r.titre; $('recit').textContent = r.recit; document.body.classList.toggle('nuit', r.s === 0);
