@@ -411,6 +411,7 @@ export const REPERES = {
   '11293': { L: [
     { y: 1319, s: 0, titre: 'Un village fortifié', recit: 'Un texte cite la place forte de Pomas. Le château d\'aujourd\'hui est plus récent : il est refait au XVIe siècle, avec trois petites tours rondes aux angles.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102863' },
     { y: 1589, s: 0, titre: 'Une trêve pour les paysans', recit: 'En pleine guerre de Religion, des députés se réunissent à Pomas le 22 décembre. Ils préparent la « trêve de labourage », pour que l\'on puisse travailler la terre.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102863' },
+    { y: 2026, s: 5, titre: 'La tornade', recit: 'Le 24 août, une tornade très violente traverse Pomas. Elle abîme environ 400 maisons sur 500 et blesse une cinquantaine de personnes. C\'est la plus forte vue dans l\'Aude depuis 1969.', src: 'Keraunos, Observatoire français des tornades', url: 'https://www.keraunos.org/actualites/faits-marquants/2026/tornade-pomas-24-aout-2026-aude-occitanie-saint-hilaire-carcassonne' },
   ] },
   // Conilhac-Corbières
   '11098': { L: [
