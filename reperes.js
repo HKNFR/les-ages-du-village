@@ -928,6 +928,133 @@ export const REPERES = {
     { y: 1836, s: 10, titre: 'Des sœurs pour les malades', recit: 'Le curé Bastoul crée à Carlipa la communauté des sœurs de la Sainte-Famille. Elles seront décorées pour leur dévouement pendant une épidémie.', src: 'Commune de Carlipa', url: 'https://www.carlipa.fr/la-commune/' },
     { y: 1874, s: 6, titre: 'Une nouvelle église', recit: 'On construit l\'église actuelle de Carlipa.', src: 'Commune de Carlipa', url: 'https://www.carlipa.fr/la-commune/' },
   ] },
+  // Comigne
+  '11095': { L: [
+    { y: 1215, s: 0, titre: 'Un nouveau seigneur, l\'abbé', recit: 'Le château de Comigne avait été pris à son seigneur, jugé hérétique. Cette année-là, il est donné à l\'abbé de Lagrasse. Ses successeurs le gardent jusqu\'à la Révolution.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1363, s: 0, titre: 'Face aux Grandes Compagnies', recit: 'Des bandes de soldats sans travail, les Grandes Compagnies, pillent le pays. À Comigne, on répare le château pour pouvoir se défendre.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1652, s: 0, titre: 'Une date dans la pierre', recit: 'Cette date est gravée sur ce qui reste du château de Comigne.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Villelongue-d'Aude
+  '11427': { L: [
+    { y: 1071, s: 0, titre: 'L\'église Saint-Félix', recit: 'C\'est la date donnée à l\'église Saint-Félix de Villelongue, avec son clocher à créneaux.', src: 'Geneawiki, page sur Villelongue-d\'Aude', url: 'https://fr.geneawiki.com/index.php/11427_-_Villelongue-d%27Aude' },
+    { y: 1110, s: 0, titre: 'Un vicomte à Villelongue', recit: 'Bernard Aton, vicomte de Carcassonne, tient la seigneurie de Villelongue. Elle dépend de l\'abbaye de Lagrasse.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1933, s: 6, titre: 'Le village change de nom', recit: 'La commune s\'appelait Villelongues. Elle prend le nom de Villelongue-d\'Aude.', src: 'Geneawiki, page sur Villelongue-d\'Aude', url: 'https://fr.geneawiki.com/index.php/11427_-_Villelongue-d%27Aude' },
+  ] },
+  // Les Cassés
+  '11074': { L: [
+    { y: 1199, s: 0, titre: 'Une princesse assiège le château', recit: 'Vers janvier, Jeanne d\'Angleterre, femme du comte de Toulouse, assiège le château des Cassés. Trahie par une partie de ses hommes, elle doit abandonner.', src: 'Lauragais Patrimoine, Les Cassés au temps des croisades', url: 'https://www.lauragais-patrimoine.fr/VILLES_ET_VILLAGES/LES-CASSES/TEMPS-CROISADES/TEMPS-CROISADES.html' },
+    { y: 1211, s: 0, titre: 'Le bûcher des Cassés', recit: 'Simon de Montfort, chef de la croisade contre les cathares, prend le château des Cassés. Environ soixante cathares sont brûlés. Leur nombre exact change selon les sources.', src: 'Lauragais Patrimoine, Les Cassés au temps des croisades', url: 'https://www.lauragais-patrimoine.fr/VILLES_ET_VILLAGES/LES-CASSES/TEMPS-CROISADES/TEMPS-CROISADES.html' },
+    { y: 1865, s: 6, titre: 'Le moulin de Caunes', recit: 'Le moulin à vent de Caunes, aux Cassés, reçoit un nouveau mécanisme, avec des roues en bois dur. Il figurait déjà sur une carte de 1781.', src: 'Ministère de la Culture, notice PA00102621', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102621' },
+  ] },
+  // Brugairolles
+  '11053': { L: [
+    { y: 1232, s: 0, titre: 'Un château disparu', recit: 'Un texte cite le château de Brugairolles. Il n\'existe plus aujourd\'hui.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1588, s: 0, titre: 'Le village brûlé', recit: 'En janvier, pendant les guerres de Religion, le maréchal de Joyeuse prend Brugairolles. Le village est brûlé et ses murs sont abattus.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Ginoles
+  '11165': { L: [
+    { y: 1808, s: 10, titre: 'L\'eau reste à tout le monde', recit: 'Un acte signé chez le notaire le 4 janvier garantit l\'eau de la source aux habitants de Ginoles : ils peuvent y boire, s\'y baigner, laver le linge et faire boire les chevaux.', src: 'Région Occitanie, inventaire du patrimoine', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA11000257' },
+    { y: 1881, s: 6, titre: 'Un grand hôtel pour les bains', recit: 'On construit à Ginoles l\'hôtel Sainte-Eulalie, avec 34 chambres, pour les personnes qui viennent prendre les eaux.', src: 'Région Occitanie, inventaire du patrimoine', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA11000257' },
+    { y: 1940, s: 6, titre: 'Un écrivain à Ginoles', recit: 'L\'écrivain André Gide séjourne à Ginoles en juillet, au début de la guerre, sur le conseil de son médecin.', src: 'Région Occitanie, inventaire du patrimoine', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA11000257' },
+    { y: 1958, s: 6, titre: 'Les bains ferment', recit: 'Le centre thermal de Ginoles ferme. Avant la guerre, il recevait environ mille personnes par saison.', src: 'Région Occitanie, inventaire du patrimoine', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA11000257' },
+  ] },
+  // Lasserre-de-Prouille
+  '11193': { L: [
+    { y: 1190, s: 0, titre: 'Une femme de Tonneins', recit: 'Vers cette date, Guillelme de Tonneins dirige une maison de femmes cathares à Fanjeaux. Tonneins était le village voisin, à l\'endroit de l\'actuel cimetière de Lasserre.', src: 'Les Amis des chemins de Saint-Jacques en terre d\'Aude', url: 'https://www.lesamisdescheminsdesaintjacquesenterredaude.com/lasserre-de-prouille' },
+    { y: 1933, s: 6, titre: 'Le village change de nom', recit: 'La commune prend le nom de Lasserre-de-Prouille. Il rappelle qu\'elle appartenait autrefois au monastère de Prouille.', src: 'Les Amis des chemins de Saint-Jacques en terre d\'Aude', url: 'https://www.lesamisdescheminsdesaintjacquesenterredaude.com/lasserre-de-prouille' },
+  ] },
+  // Antugnac
+  '11010': { L: [
+    { y: 1573, s: 0, titre: 'Croux en flammes', recit: 'Pendant les guerres de Religion, les protestants échouent devant Antugnac. Ils pillent et brûlent alors l\'église et le château du hameau de Croux.', src: 'Mairie d\'Antugnac', url: 'https://mairie-antugnac.fr/la-commune/patrimoine/' },
+    { y: 1580, s: 0, titre: 'Le seigneur brûle sa grange', recit: 'Le 19 février, les habitants d\'Antugnac se réfugient dans l\'église. Leur seigneur fait mettre le feu à sa propre grange, avec environ 800 moutons. Les attaquants reculent.', src: 'Mairie d\'Antugnac', url: 'https://mairie-antugnac.fr/la-commune/patrimoine/' },
+    { y: 1891, s: 6, titre: 'L\'abbé Saunière à Antugnac', recit: 'Bérenger Saunière, le curé de Rennes-le-Château, s\'occupe aussi de la paroisse d\'Antugnac. Il raconte le pèlerinage de Croux, où l\'on prie contre la grêle.', src: 'Mairie d\'Antugnac', url: 'https://mairie-antugnac.fr/la-commune/patrimoine/' },
+    { y: 1998, s: 5, titre: 'La chapelle revit', recit: 'La chapelle de Croux tombait en ruine. Une association, créée en 1994, l\'a fait restaurer. Elle est inaugurée cette année-là.', src: 'Mairie d\'Antugnac', url: 'https://mairie-antugnac.fr/la-commune/patrimoine/' },
+  ] },
+  // Tournissan
+  '11392': { L: [
+    { y: 1118, s: 0, titre: 'Le nom apparaît', recit: 'Une lettre du pape Gélase II cite Tournissan parmi les biens de l\'abbaye de Lagrasse.', src: 'Mairie de Tournissan', url: 'https://tournissan.com/decouvrir/histoire/' },
+    { y: 1360, s: 0, titre: 'Des soldats au château', recit: 'Pendant la guerre de Cent Ans, les habitants de Tournissan paient un capitaine et ses hommes pour défendre le château.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
+    { y: 1928, s: 6, titre: 'Les vignerons s\'unissent', recit: 'Les vignerons de Tournissan fondent leur cave coopérative. En 1955, elle compte cent adhérents.', src: 'Mairie de Tournissan', url: 'https://tournissan.com/decouvrir/histoire/' },
+    { y: 2007, s: 5, titre: 'La cave se tait', recit: 'La cave coopérative de Tournissan ferme. Le bâtiment est vendu et transformé en appartements.', src: 'Mairie de Tournissan', url: 'https://tournissan.com/decouvrir/histoire/' },
+  ] },
+  // Villarzel-Cabardès
+  '11416': { L: [
+    { y: 1260, s: 0, titre: 'Deux châteaux pour un seigneur', recit: 'Le sénéchal de Carcassonne, qui agit au nom du roi, donne les châteaux de Villarzel et de Villarlong à Jourdain de Cabaret. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1967, s: 6, titre: 'Des tombes très anciennes', recit: 'Louis Guiraud et Daniel-Pierre Cattaneo commencent à fouiller le Mourel dels Morts, à Villarzel. Ce cimetière date de la fin du Ve siècle au VIIe siècle.', src: 'Association Menerbés', url: 'https://association-menerbes.fr/visite-musee-claude-journet-et-mourel-dels-morts-villarzel/' },
+  ] },
+  // Verdun-en-Lauragais
+  '11407': { L: [
+    { y: 1152, s: 0, titre: 'Une place forte naît', recit: 'Le 7 août, les seigneurs de Saissac annoncent au vicomte Trencavel qu\'ils construisent une place forte à Verdun. C\'est la première trace écrite du village.', src: 'Mairie de Verdun-en-Lauragais', url: 'https://www.mairieverdunenlauragais.com/histoire/' },
+    { y: 1305, s: 0, titre: 'Tout le village emmené', recit: 'Les juges de l\'Église cherchent les derniers cathares. Les habitants de Verdun sont conduits à Carcassonne pour être interrogés.', src: 'Mairie de Verdun-en-Lauragais', url: 'https://www.mairieverdunenlauragais.com/histoire/' },
+    { y: 1394, s: 0, titre: 'Douze foyers', recit: 'Après la guerre, les maladies et les famines, un compte du 4 janvier ne trouve plus que douze foyers capables de payer l\'impôt à Verdun.', src: 'Mairie de Verdun-en-Lauragais', url: 'https://www.mairieverdunenlauragais.com/histoire/' },
+  ] },
+  // Villeneuve-les-Corbières
+  '11431': { L: [
+    { y: 1272, s: 0, titre: 'Un village fortifié', recit: 'Un texte cite le « castrum » de Villeneuve, c\'est-à-dire le village fortifié. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1892, s: 6, titre: 'Une commune toute neuve', recit: 'Le 15 décembre, Villeneuve-les-Corbières devient une commune. Le village faisait partie de Cascastel.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+  ] },
+  // Treilles
+  '11398': { L: [
+    { y: 1579, s: 0, titre: 'Un repaire de brigands', recit: 'Le château de Treilles servait de refuge à des brigands. On le démolit pour ramener la paix.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
+    { y: 2001, s: 5, titre: 'Le vent donne du courant', recit: 'Les éoliennes de Treilles-Souleilla se mettent à tourner au-dessus du village.', src: 'Connaissance des énergies, avec l\'AFP', url: 'https://www.connaissancedesenergies.org/afp/repowering-sur-ses-terres-historiques-leolien-repart-pour-un-tour-230602' },
+    { y: 2023, s: 5, titre: 'De nouvelles éoliennes', recit: 'Après plus de vingt ans, les éoliennes de Treilles sont remplacées par seize machines neuves. Elles doivent donner du courant à environ 35 000 personnes.', src: 'Connaissance des énergies, avec l\'AFP', url: 'https://www.connaissancedesenergies.org/afp/repowering-sur-ses-terres-historiques-leolien-repart-pour-un-tour-230602' },
+  ] },
+  // La Digne-d'Amont
+  '11119': { L: [
+    { y: 943, s: 0, titre: 'L\'église Sainte-Colombe', recit: 'Un texte cite l\'église Sainte-Colombe, à La Digne-d\'Amont.', src: 'Ministère de la Culture, notice PA00102670', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102670' },
+    { y: 1088, s: 0, titre: 'L\'archevêque bénit l\'église', recit: 'Dalmace, l\'archevêque de Narbonne, bénit l\'église Sainte-Colombe. Plus tard, son chœur est surélevé en forme de tour, sans doute pour défendre le château voisin.', src: 'Ministère de la Culture, notice PA00102670', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102670' },
+  ] },
+  // La Force
+  '11153': { L: [
+    { y: 1275, s: 0, titre: 'Le nom apparaît', recit: 'Un registre du monastère de Prouille cite La Force, sous le nom latin de « Fortia ».', src: 'Site La Force dans l\'Aude, liste des noms anciens', url: 'https://www.laforce.be/2_france/geo_aude.html' },
+    { y: 1777, s: 10, titre: 'Le village de l\'abbesse', recit: 'L\'abbesse de Prouille compte La Force parmi ses biens. Le village porte alors un nom plus long : La Force Raymond Ferrand.', src: 'Site La Force dans l\'Aude, liste des noms anciens', url: 'https://www.laforce.be/2_france/geo_aude.html' },
+  ] },
+  // Roquefeuil
+  '11320': { L: [
+    { y: 1240, s: 0, titre: 'Un château sur la hauteur', recit: 'Roquefeuil a déjà son château. Le vieux village et sa première église se trouvaient près de lui.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1540, s: 0, titre: 'Une nouvelle église', recit: 'C\'est la date donnée à l\'église Saint-Jean-Baptiste, au centre de Roquefeuil.', src: 'Pyrénées audoises Tourisme', url: 'https://www.pyreneesaudoises.com/nos-villages/roquefeuil/' },
+    { y: 1752, s: 10, titre: 'Le seigneur du village', recit: 'François d\'Hautpoul de Blanchefort est seigneur de Roquefeuil.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+  ] },
+  // Saint-Jean-de-Barrou
+  '11345': { L: [
+    { y: 1218, s: 0, titre: 'Un château sur la hauteur', recit: 'Un texte cite le château de Saint-Jean-de-Barrou, au-dessus du village. Il a été entièrement détruit. Le lieu appartenait aux vicomtes de Narbonne.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1914, s: 6, titre: 'Les vignerons s\'unissent', recit: 'Le 5 janvier, les vignerons de Saint-Jean-de-Barrou créent leur cave coopérative, quelques mois avant la guerre.', src: 'Caves coopératives de France', url: 'https://www.cavescooperatives.fr/article-30248977.html' },
+  ] },
+  // Belvianes-et-Cavirac
+  '11035': { L: [
+    { y: 994, s: 0, titre: 'Des moines à Cavirac', recit: 'Un texte cite l\'église Saint-Jacques de Cavirac et la petite maison de moines construite à côté. Elles dépendent du monastère de Joucou.', src: 'Ministère de la Culture, notice PA00102565', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102565' },
+    { y: 1318, s: 0, titre: 'Cavirac change de maison', recit: 'Les revenus de l\'église de Cavirac vont désormais aux prêtres de Saint-Paul-de-Fenouillet.', src: 'Ministère de la Culture, notice PA00102565', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102565' },
+  ] },
+  // Puilaurens
+  '11302': { L: [
+    { y: 1243, s: 0, titre: 'Un refuge pour les cathares', recit: 'Des cathares vivent au château de Puilaurens, sous la protection du chevalier Chabert de Barbaira.', src: 'Citadelles du vertige, Département de l\'Aude', url: 'https://citadellesduvertige.aude.fr/chateau-de-puilaurens/' },
+    { y: 1255, s: 0, titre: 'La forteresse du roi', recit: 'En août, le roi Saint Louis ordonne de rebâtir le château de Puilaurens. Trois ans plus tard, il garde la frontière avec l\'Aragon, avec 25 soldats.', src: 'Citadelles du vertige, Département de l\'Aude', url: 'https://citadellesduvertige.aude.fr/chateau-de-puilaurens/' },
+    { y: 1637, s: 0, titre: 'Pris par les Espagnols', recit: 'Les soldats de Puilaurens sont partis aider Leucate. Les troupes espagnoles en profitent pour prendre le château.', src: 'Citadelles du vertige, Département de l\'Aude', url: 'https://citadellesduvertige.aude.fr/chateau-de-puilaurens/' },
+    { y: 1659, s: 0, titre: 'La frontière s\'éloigne', recit: 'La paix entre la France et l\'Espagne déplace la frontière vers le sud. Le château de Puilaurens ne sert presque plus et ne garde que dix hommes.', src: 'Citadelles du vertige, Département de l\'Aude', url: 'https://citadellesduvertige.aude.fr/chateau-de-puilaurens/' },
+  ] },
+  // Blomac
+  '11042': { L: [
+    { y: 1215, s: 0, titre: 'Un château à Blomac', recit: 'Un texte cite le château de Blomac. L\'ancien a disparu, remplacé par un château plus récent.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1251, s: 0, titre: 'L\'église Saint-Étienne', recit: 'Un texte cite l\'église de Blomac. Ses parties les plus vieilles datent du XIe ou du début du XIIe siècle.', src: 'Ministère de la Culture, notice PA00102569', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102569' },
+  ] },
+  // Bagnoles
+  '11025': { L: [
+    { y: 1416, s: 0, titre: 'Le château de l\'abbé', recit: 'Un texte cite le château de Bagnoles. Il appartient à l\'abbé de Caunes. Son donjon est toujours là.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1631, s: 0, titre: 'Une promesse contre la maladie', recit: 'Une maladie contagieuse menace Bagnoles. Les habitants font un vœu à Notre-Dame de Parazols. Ils vont ensuite en procession chaque 2 juin.', src: 'Commune de Bagnoles', url: 'https://mairiedebagnoles.pagesperso-orange.fr/lieux_batiments.html' },
+    { y: 1842, s: 10, titre: 'Un nouveau pont', recit: 'La rivière avait emporté l\'ancien pont. Bagnoles en construit un nouveau, à trois arches, un peu plus haut sur la Clamoux. Il est fini en 1850.', src: 'Commune de Bagnoles', url: 'https://mairiedebagnoles.pagesperso-orange.fr/lieux_batiments.html' },
+    { y: 1999, s: 5, titre: 'La Clamoux emporte le pont', recit: 'En novembre, une crue exceptionnelle de la Clamoux emporte le pont et la passerelle de Bagnoles.', src: 'Commune de Bagnoles', url: 'https://mairiedebagnoles.pagesperso-orange.fr/lieux_batiments.html' },
+  ] },
+  // Ribaute
+  '11311': { L: [
+    { y: 1285, s: 0, titre: 'Le château de l\'abbaye', recit: 'Un texte cite le château de Ribaute. Le village appartient à l\'abbaye de Lagrasse, qui le garde jusqu\'à la Révolution.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1682, s: 0, titre: 'Le château en ruine', recit: 'D\'après l\'historien Mahul, le château de Ribaute est détruit cette année-là.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 2017, s: 5, titre: 'L\'église retrouve ses couleurs', recit: 'La restauration de l\'église de Ribaute, bâtie au XIIe siècle, est terminée. Un tableau ancien de saint Sébastien est réparé lui aussi.', src: 'Communauté de communes, page sur Ribaute', url: 'https://www.ccrlcm.fr/territoire/communes/annuaire-communes/ribaute' },
+  ] },
+  // Les Brunels
+  '11054': { L: [
+    { y: 1771, s: 10, titre: 'Un hameau sur la carte', recit: 'Une carte de la rigole, le petit canal qui apporte l\'eau au canal du Midi, montre Les Brunels. C\'est alors un hameau de Labécède-Lauragais.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1910, s: 6, titre: 'Les Brunels, une commune', recit: 'Le 12 février, Les Brunels se sépare de Labécède-Lauragais et devient une commune.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
