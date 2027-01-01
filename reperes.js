@@ -616,7 +616,6 @@ export const REPERES = {
   // Pouzols-Minervois
   '11296': { L: [
     { y: 1157, s: 0, titre: 'Le village de Saint-Sernin', recit: 'Un texte cite le village sous le nom de Saint-Sernin, en latin. Son église porte toujours ce nom. Le village passe ensuite aux moines de Fontfroide.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102865' },
-    { y: 1660, s: 0, titre: 'Louis XIV de passage ?', recit: 'Selon l\'histoire du château, le jeune roi Louis XIV y est reçu le 2 janvier, avec sa mère et Mazarin. Une deuxième source reste à trouver.', src: 'Château de Pouzols', url: 'https://chateaupouzols.com/notre-histoire/' },
     { y: 1786, s: 10, titre: 'Un château tout neuf', recit: 'Monsieur de Gaillac, officier du roi et seigneur de Pouzols, fait bâtir le château actuel. Il se trouve à la place de l\'ancien.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
   ] },
   // Cépie
