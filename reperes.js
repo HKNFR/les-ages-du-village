@@ -810,6 +810,124 @@ export const REPERES = {
     { y: 1438, s: 0, titre: 'Les routiers attaquent', recit: 'Le chef de guerre Rodrigue de Villandrando force l\'entrée du village avec ses soldats. L\'église Sainte-Marie est détruite.', src: 'Commune de Villesèquelande', url: 'https://www.villesequelande.com/notre-histoire/' },
     { y: 1744, s: 10, titre: 'Maire, une charge qui s\'achète', recit: 'Jean Escargueil achète la charge de maire de Villesèquelande. C\'est le roi qui l\'installe dans cette fonction.', src: 'Commune de Villesèquelande', url: 'https://www.villesequelande.com/notre-histoire/' },
   ] },
+  // Saint-Couat-d'Aude
+  '11337': { L: [
+    { y: 814, s: 0, titre: 'Une petite église de moines', recit: 'Un texte cite pour la première fois l\'église Saint-Cucufat, à Saint-Couat. Elle dépend de l\'abbaye de Lagrasse.', src: 'Ministère de la Culture, notice PA00102881', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102881' },
+    { y: 1215, s: 0, titre: 'Un château au village', recit: 'Un texte cite le château de Saint-Couat. Il a beaucoup changé depuis, et il en reste un mur avec une porte du XVIIe siècle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1882, s: 6, titre: 'L\'église voit plus clair', recit: 'À Saint-Couat, on refait l\'extérieur du chœur de l\'église et on agrandit les fenêtres.', src: 'Ministère de la Culture, notice PA00102881', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102881' },
+  ] },
+  // Villespy
+  '11439': { L: [
+    { y: 1159, s: 0, titre: 'Le moulin de la Rouquette', recit: 'Les Hospitaliers, des moines soldats, construisent le moulin de la Rouquette à Villespy.', src: 'Mairie de Villespy', url: 'https://www.villespy.fr/histoire/histoire-d%C3%A9taill%C3%A9e/' },
+    { y: 1565, s: 0, titre: 'Le roi passe au château', recit: 'Le 27 janvier, le jeune roi Charles IX et sa suite sont reçus au château de Villespy, pendant leur grand voyage en France.', src: 'Mairie de Villespy', url: 'https://www.villespy.fr/histoire/histoire-d%C3%A9taill%C3%A9e/' },
+    { y: 1573, s: 0, titre: 'Le château est pris', recit: 'Pendant les guerres de Religion, les protestants s\'emparent du château de Villespy, le 6 juin. Le village est repris en 1575.', src: 'Mairie de Villespy', url: 'https://www.villespy.fr/histoire/histoire-d%C3%A9taill%C3%A9e/' },
+    { y: 1775, s: 10, titre: 'Des toilettes pour tous', recit: 'Le 6 décembre, Villespy décide de créer ses premières toilettes publiques.', src: 'Mairie de Villespy', url: 'https://www.villespy.fr/histoire/histoire-d%C3%A9taill%C3%A9e/' },
+    { y: 1881, s: 6, titre: 'L\'eau dans les rues', recit: 'Le 20 mars, la commune de Villespy vote la création de fontaines publiques, alimentées par la source de Fitou. En juillet, elle crée aussi une école de filles.', src: 'Mairie de Villespy', url: 'https://www.villespy.fr/histoire/histoire-d%C3%A9taill%C3%A9e/' },
+  ] },
+  // Argens-Minervois
+  '11013': { L: [
+    { y: 1880, s: 6, titre: 'Une nouvelle église', recit: 'Argens-Minervois construit son église paroissiale.', src: 'Les Cahiers de Minerve', url: 'http://cahiers.de.minerve.pagesperso-orange.fr/HTML/cdf_lezignancarcassonne.html' },
+    { y: 1908, s: 6, titre: 'Un pont sur l\'Aude', recit: 'Le nouveau pont sur l\'Aude sort Argens-Minervois de son isolement. Un tramway passait déjà près du village depuis 1902.', src: 'Les Cahiers de Minerve', url: 'http://cahiers.de.minerve.pagesperso-orange.fr/HTML/cdf_lezignancarcassonne.html' },
+  ] },
+  // Labécède-Lauragais
+  '11181': { L: [
+    { y: 1227, s: 0, titre: 'Un siège terrible', recit: 'L\'armée du roi, menée par Humbert de Beaujeu, assiège Labécède, où vivent des cathares. Le village tombe. Des défenseurs sont massacrés et des cathares sont brûlés. Les femmes et les jeunes enfants sont épargnés.', src: 'Catharisme.eu, page sur Labécède', url: 'https://www.catharisme.eu/decouverte/tourisme-culturel/labecede-lauragais/' },
+    { y: 1305, s: 0, titre: 'Les habitants emmenés', recit: 'Geoffroy d\'Ablis, juge de l\'Église contre les cathares, fait arrêter des habitants de Labécède. On les emmène à Carcassonne pour les interroger.', src: 'Catharisme.eu, page sur Labécède', url: 'https://www.catharisme.eu/decouverte/tourisme-culturel/labecede-lauragais/' },
+    { y: 1932, s: 6, titre: 'Apprendre à planer', recit: 'On commence à former des pilotes de planeur dans la Montagne Noire, entre Labécède et Vaudreuille. Le centre devient une école nationale le 31 août 1944 et ferme en 1980.', src: 'Ministère de la Culture, notice PA11000040', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000040' },
+  ] },
+  // Salsigne
+  '11372': { L: [
+    { y: 1360, s: 0, titre: 'Une tour pour surveiller', recit: 'Un texte cite le château de Salsigne. Une petite tour de guet, prise aujourd\'hui dans une maison, en serait le reste. Le roi est alors le seigneur du pays.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1892, s: 6, titre: 'De l\'or dans la montagne', recit: 'On découvre de l\'or à Salsigne. La montagne va devenir une mine pour plus d\'un siècle.', src: 'Cour des comptes, rapport sur les mines d\'or de Salsigne', url: 'https://www.ccomptes.fr/sites/default/files/EzPublish/MinesOrSalsigne.pdf' },
+    { y: 1924, s: 6, titre: 'Une grande société minière', recit: 'Des capitaux français et belges créent la Société des mines et produits chimiques de Salsigne.', src: 'Cour des comptes, rapport sur les mines d\'or de Salsigne', url: 'https://www.ccomptes.fr/sites/default/files/EzPublish/MinesOrSalsigne.pdf' },
+    { y: 2004, s: 5, titre: 'La mine s\'arrête', recit: 'L\'arrêt définitif de la mine d\'or de Salsigne, la dernière de France, est prévu cette année-là. Elle laisse des sols et une rivière, l\'Orbiel, durablement pollués à l\'arsenic.', src: 'Cour des comptes, rapport sur les mines d\'or de Salsigne', url: 'https://www.ccomptes.fr/sites/default/files/EzPublish/MinesOrSalsigne.pdf' },
+  ] },
+  // Cenne-Monestiés
+  '11089': { L: [
+    { y: 1556, s: 0, titre: 'La reine vend le village', recit: 'Catherine de Médicis vend la seigneurie de Cenne à Jehan Roques. Elle garde le droit de la racheter.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3518' },
+    { y: 1640, s: 0, titre: 'Le village vit du drap', recit: 'Cenne a été détruite deux fois pendant les guerres de Religion. À partir de cette date, elle renaît grâce à l\'industrie textile.', src: 'Commune de Cenne-Monestiés', url: 'https://www.cenne-monesties.com/patrimoine-industriel' },
+    { y: 1758, s: 10, titre: 'Manufacture royale', recit: 'Une fabrique de drap de Cenne devient manufacture royale. Elle a le droit de vendre à l\'étranger.', src: 'Commune de Cenne-Monestiés', url: 'https://www.cenne-monesties.com/patrimoine-industriel' },
+    { y: 1885, s: 6, titre: 'Un barrage pour les usines', recit: 'Chaque été, l\'eau manque et les ouvriers de Cenne-Monestiés sont au chômage. Un barrage est construit pour limiter le problème.', src: 'Commune de Cenne-Monestiés', url: 'https://www.cenne-monesties.com/patrimoine-industriel' },
+  ] },
+  // Villesèque-des-Corbières
+  '11436': { L: [
+    { y: 817, s: 0, titre: 'La chapelle de Gléon', recit: 'C\'est la date du plus ancien texte connu sur la chapelle de Gléon, près de Villesèque. Le bâtiment actuel est plus récent.', src: 'Ministère de la Culture, notice PA00102927', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102927' },
+    { y: 1271, s: 0, titre: 'Un château au village', recit: 'Un texte cite le château de Villesèque. Il n\'en reste que quelques pans de mur.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1888, s: 6, titre: 'Une église sous la vigne', recit: 'Vers cette date, on découvre près de la chapelle de Gléon les fondations d\'une église plus ancienne. Elles ont disparu depuis, quand on a planté une vigne.', src: 'Ministère de la Culture, notice PA00102927', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102927' },
+  ] },
+  // Belcaire
+  '11028': { L: [
+    { y: 1574, s: 0, titre: 'Le château brûle', recit: 'Pendant les guerres de Religion, le château de Belcaire est incendié. On le rebâtit sous le roi Henri IV.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1695, s: 0, titre: 'Une date sur la porte', recit: 'Cette date est gravée sur la porte du petit manoir de Belcaire. Il a sans doute été bâti par des bourgeois devenus riches.', src: 'Ministère de la Culture, notice PA00102554', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102554' },
+  ] },
+  // Brousses-et-Villaret
+  '11052': { L: [
+    { y: 1270, s: 0, titre: 'Un château près du village', recit: 'Un texte cite le château de Brousses. En 1789, on voyait encore ses ruines au nord-ouest du village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1698, s: 0, titre: 'Le premier papetier', recit: 'La famille Polère installe le premier papetier de Brousses, au bord de la rivière.', src: 'Fédération des moulins de France', url: 'https://fdmf.fr/moulins-de-france/liste-moulin/france/occitanie/aude/moulin-de-brousses/' },
+    { y: 1877, s: 6, titre: 'La famille Chaïla au moulin', recit: 'La famille Chaïla s\'installe au moulin à papier de Brousses. Elle y est encore aujourd\'hui.', src: 'Fédération des moulins de France', url: 'https://fdmf.fr/moulins-de-france/liste-moulin/france/occitanie/aude/moulin-de-brousses/' },
+    { y: 1981, s: 6, titre: 'La machine s\'arrête', recit: 'La machine à papier du moulin de Brousses s\'arrête. En avril 1994, une association rouvre le moulin et le fait visiter.', src: 'Fédération des moulins de France', url: 'https://fdmf.fr/moulins-de-france/liste-moulin/france/occitanie/aude/moulin-de-brousses/' },
+  ] },
+  // Montmaur
+  '11252': { L: [
+    { y: 1211, s: 0, titre: 'Pris par les croisés', recit: 'L\'armée de Simon de Montfort, le chef de la croisade contre les cathares, s\'empare de Montmaur. Elle doit le reprendre l\'année suivante.', src: 'Commune de Montmaur', url: 'https://commune-montmaur.fr/village/tourisme/le-chateau/' },
+    { y: 1495, s: 0, titre: 'Un château aux quatre tours', recit: 'On commence à construire le château de Montmaur que l\'on voit aujourd\'hui.', src: 'Commune de Montmaur', url: 'https://commune-montmaur.fr/village/tourisme/le-chateau/' },
+    { y: 1628, s: 0, titre: 'Sauvé pour 18 000 livres', recit: 'Le 16 mars, le château de Montmaur est pris d\'assaut. Richelieu veut le faire détruire. Raymond Cau et Germain Touzet paient 18 000 livres pour le sauver.', src: 'Commune de Montmaur', url: 'https://commune-montmaur.fr/village/tourisme/le-chateau/' },
+  ] },
+  // Camplong-d'Aude
+  '11064': { L: [
+    { y: 1118, s: 0, titre: 'Le château de l\'abbé', recit: 'Un texte cite le château de Camplong. Son seigneur est l\'abbé de Lagrasse.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3518' },
+    { y: 1729, s: 10, titre: 'Un mariage et un village', recit: 'La seigneurie de Camplong passe de la famille Doustet de Cucugnan à la famille Degrave, grâce à un mariage.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3518' },
+    { y: 1932, s: 6, titre: 'Les vignerons s\'unissent', recit: 'Les vignerons de Camplong fondent leur cave coopérative.', src: 'Caves coopératives de France', url: 'https://www.cavescooperatives.fr/article-20439990.html' },
+  ] },
+  // Souilhe
+  '11383': { L: [
+    { y: 1580, s: 0, titre: 'Pris puis repris', recit: 'Pendant les guerres de Religion, les protestants prennent Souilhe. Les catholiques le reprennent l\'année suivante.', src: 'Site sur Souilhe en cartes postales', url: 'https://sgdelestaing.pagesperso-orange.fr/Francais/CPSouilhe.htm' },
+    { y: 1687, s: 0, titre: 'Un château pour le village', recit: 'On construit le château de Souilhe. Il appartient aujourd\'hui à la commune.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1818, s: 10, titre: 'Le dernier seigneur', recit: 'Bertrand de Molleville, ancien ministre de la Marine du roi Louis XVI et dernier seigneur de Souilhe, meurt cette année-là.', src: 'Site sur Souilhe en cartes postales', url: 'https://sgdelestaing.pagesperso-orange.fr/Francais/CPSouilhe.htm' },
+  ] },
+  // Floure
+  '11146': { L: [
+    { y: 1508, s: 0, titre: 'Un château et une prison', recit: 'Le 20 mars, Jean de Courcelles, seigneur de Floure, reçoit l\'autorisation de bâtir un château. Il doit aussi servir de prison.', src: 'Commune de Floure', url: 'https://floure.fr/le-chateau-de-floure/' },
+    { y: 1993, s: 5, titre: 'Le château devient hôtel', recit: 'Après avoir été la maison de l\'écrivain Gaston Bonheur, le château de Floure devient un hôtel.', src: 'Commune de Floure', url: 'https://floure.fr/le-chateau-de-floure/' },
+  ] },
+  // Alet-les-Bains
+  '11008': { L: [
+    { y: 813, s: 0, titre: 'Une abbaye au bord de l\'Aude', recit: 'D\'après un acte de cette date, le comte de Barcelone et son épouse fondent l\'abbaye Notre-Dame d\'Alet.', src: 'Ministère de la Culture, notice PA00102514', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102514' },
+    { y: 1318, s: 0, titre: 'Alet a son évêque', recit: 'Le pape Jean XXII crée un évêché à Alet. L\'église de l\'abbaye devient une cathédrale.', src: 'Guide de visite de l\'abbaye d\'Alet', url: 'https://cdt11.media.tourinsoft.eu/upload/guide-de-visite-alet-fr.pdf' },
+    { y: 1577, s: 0, titre: 'L\'abbaye brûle', recit: 'Pendant les guerres de Religion, l\'abbaye d\'Alet est incendiée. Ses ruines sont toujours au cœur du village.', src: 'Région Occitanie, inventaire du patrimoine', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA11000274' },
+    { y: 1637, s: 0, titre: 'L\'évêque bâtisseur', recit: 'Nicolas Pavillon devient évêque d\'Alet. Il fait construire un hôpital et le pont sur l\'Aude.', src: 'Guide de visite de l\'abbaye d\'Alet', url: 'https://cdt11.media.tourinsoft.eu/upload/guide-de-visite-alet-fr.pdf' },
+    { y: 1774, s: 10, titre: 'Les premiers bains', recit: 'On construit un premier bâtiment sur une source d\'eau chaude d\'Alet. Les bains grandissent au XIXe siècle, puis l\'eau d\'Alet est vendue en bouteilles.', src: 'Région Occitanie, inventaire du patrimoine', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA11000274' },
+  ] },
+  // Souilhanels
+  '11382': { L: [
+    { y: 1271, s: 0, titre: 'Un village du roi', recit: 'Souilhanels est rattaché au royaume de France.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1609, s: 0, titre: 'Retour au roi', recit: 'Souilhanels avait rejoint le comté de Lauragais, créé en 1477. Le village revient sous l\'autorité directe du roi.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+  ] },
+  // Montbrun-des-Corbières
+  '11241': { L: [
+    { y: 1351, s: 0, titre: 'Un château et un prieuré', recit: 'Des textes citent le château de Montbrun et une petite maison de moines, le prieuré Saint-Étienne.', src: 'Site de la chapelle Notre-Dame-de-Colombier', url: 'http://www.notredamedecolombier.com/Bienvenue-F/La-chapelle/Histoire/' },
+    { y: 1355, s: 0, titre: 'Face au Prince Noir', recit: 'L\'armée anglaise du Prince Noir traverse le Languedoc. D\'après le site de la chapelle, le vicomte de Narbonne la repousse à Montbrun.', src: 'Site de la chapelle Notre-Dame-de-Colombier', url: 'http://www.notredamedecolombier.com/Bienvenue-F/La-chapelle/Histoire/' },
+    { y: 1952, s: 6, titre: 'La chapelle est sauvée', recit: 'On restaure la chapelle Notre-Dame-de-Colombier, à Montbrun. Le clocher est réparé et l\'église reçoit un nouveau toit.', src: 'Site de la chapelle Notre-Dame-de-Colombier', url: 'http://www.notredamedecolombier.com/Bienvenue-F/La-chapelle/Histoire/' },
+  ] },
+  // Ricaud
+  '11313': { L: [
+    { y: 1190, s: 0, titre: 'Le nom apparaît', recit: 'C\'est la plus ancienne trace écrite connue du nom de Ricaud.', src: 'Mairie de Ricaud', url: 'https://www.mairiericaud11.fr/a-decouvrir/histoire-de-ricaud/' },
+    { y: 1789, s: 10, titre: 'Le seul à dire non', recit: 'Le 20 juin, au début de la Révolution, le député Joseph Martin-Dauch est le seul à refuser le serment du Jeu de paume. Il possède deux fermes à Ricaud, où il devient conseiller municipal en 1800.', src: 'Mairie de Ricaud', url: 'https://www.mairiericaud11.fr/a-decouvrir/histoire-de-ricaud/' },
+    { y: 1846, s: 10, titre: 'L\'église en feu', recit: 'Le 1er octobre, l\'église de Ricaud brûle. Les habitants paient une partie de la nouvelle, construite de 1848 à 1864.', src: 'Mairie de Ricaud', url: 'https://www.mairiericaud11.fr/a-decouvrir/histoire-de-ricaud/' },
+    { y: 1923, s: 6, titre: 'Une mairie et une école', recit: 'Le 21 octobre, Ricaud inaugure sa mairie et son école. Le projet, prévu avant la guerre de 14-18, avait pris du retard.', src: 'Mairie de Ricaud', url: 'https://www.mairiericaud11.fr/a-decouvrir/histoire-de-ricaud/' },
+  ] },
+  // Alaigne
+  '11004': { L: [
+    { y: 1252, s: 0, titre: 'Un village fortifié', recit: 'Un texte cite le « castrum » d\'Alaigne, c\'est-à-dire le village fortifié. Il appartient à l\'archevêque de Narbonne.', src: 'Ministère de la Culture, notice PA00102510', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102510' },
+    { y: 1878, s: 6, titre: 'Une nouvelle église', recit: 'L\'ancienne église d\'Alaigne a été démolie en 1869. La nouvelle est consacrée cette année-là.', src: 'Geneawiki, page sur Alaigne', url: 'https://fr.geneawiki.com/wiki/11004_-_Alaigne' },
+  ] },
+  // Carlipa
+  '11070': { L: [
+    { y: 1220, s: 0, titre: 'Le village est vendu', recit: 'En juin, le chevalier Pierre Singularius vend Carlipa à l\'abbaye de Villelongue pour 380 livres. Les moines gardent le village jusqu\'à la Révolution.', src: 'Commune de Carlipa', url: 'https://www.carlipa.fr/la-commune/' },
+    { y: 1355, s: 0, titre: 'Carlipa brûle', recit: 'Le 2 novembre, l\'armée anglaise du Prince Noir pille et incendie Carlipa.', src: 'Commune de Carlipa', url: 'https://www.carlipa.fr/la-commune/' },
+    { y: 1836, s: 10, titre: 'Des sœurs pour les malades', recit: 'Le curé Bastoul crée à Carlipa la communauté des sœurs de la Sainte-Famille. Elles seront décorées pour leur dévouement pendant une épidémie.', src: 'Commune de Carlipa', url: 'https://www.carlipa.fr/la-commune/' },
+    { y: 1874, s: 6, titre: 'Une nouvelle église', recit: 'On construit l\'église actuelle de Carlipa.', src: 'Commune de Carlipa', url: 'https://www.carlipa.fr/la-commune/' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
