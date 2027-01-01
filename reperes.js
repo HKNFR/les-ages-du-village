@@ -177,7 +177,7 @@ export const REPERES = {
   ] },
   // Quillan
   '11304': { L: [
-    { y: 1280, s: 0, titre: 'Un château au bord de l\'Aude', recit: 'Un texte cite le château de Quillan. La ville appartient aux archevêques de Narbonne. Ses ruines dominent encore la rivière.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102873' },
+    { y: 1280, s: 0, titre: 'Un château au bord de l\'Aude', recit: 'Un texte cite le château de Quillan. La ville appartient aux archevêques de Narbonne. Ses ruines sont toujours là.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102873' },
     { y: 1929, s: 6, titre: 'Chapeaux et rugby', recit: 'L\'usine de chapeaux Bourrel fait vivre la ville : 900 personnes y travaillent en 1930. Son patron préside aussi le club de rugby. Il recrute, et Quillan devient champion de France.', src: 'Ministère de la Culture, notice de l\'usine, et Grand Sud insolite', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001222' },
     { y: 1955, s: 6, titre: 'Après le chapeau, le Formica', recit: 'Le chapeau ne se vend plus, et l\'usine s\'arrête vers 1955. Formica reprend les lieux pour fabriquer des panneaux. Une autre source place son arrivée en 1952.', src: 'Ministère de la Culture, notice de l\'usine, et Grand Sud insolite', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001222' },
     { y: 2004, s: 5, titre: 'L\'usine Formica ferme', recit: 'La fermeture est annoncée le 5 décembre 2003. Elle touche 149 salariés. Les dernières machines partent le 30 juin 2004.', src: 'Grand Sud insolite', url: 'https://www.grandsudinsolite.fr/2314--.html' },
@@ -211,7 +211,7 @@ export const REPERES = {
   ] },
   // Montréal
   '11254': { L: [
-    { y: 1207, s: 0, titre: 'Cathares et catholiques débattent', recit: 'Avant la croisade, on essaie encore de convaincre. Pendant plusieurs jours, le futur saint Dominique discute ici avec les cathares devant les habitants. Le débat se tient en 1206 ou 1207.', src: 'Encyclopædia Universalis', url: 'https://www.universalis.fr/encyclopedie/albigeois-reperes-chronologiques/' },
+    { y: 1207, s: 0, titre: 'Cathares et catholiques débattent', recit: 'Avant la croisade, on essaie encore de convaincre. Pendant plusieurs jours, le futur saint Dominique discute ici avec les cathares. Le débat se tient en 1206 ou 1207.', src: 'Encyclopædia Universalis', url: 'https://www.universalis.fr/encyclopedie/albigeois-reperes-chronologiques/' },
     { y: 1318, s: 0, titre: 'Une église de chanoines', recit: 'L\'église Saint-Vincent devient collégiale : des chanoines y prient ensemble chaque jour. Le grand bâtiment que l\'on voit date du XIVe siècle.', src: 'Wikipédia, et ministère de la Culture pour le bâtiment', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102784' },
     { y: 1355, s: 0, titre: 'Montréal brûle', recit: 'En novembre, pendant la guerre de Cent Ans, l\'armée du Prince Noir ravage le pays. Montréal est incendiée.', src: 'Wikipédia', url: 'https://fr.wikipedia.org/wiki/Montr%C3%A9al_(Aude)' },
   ] },
