@@ -223,6 +223,97 @@ export const REPERES = {
     { y: 1787, s: 10, titre: 'Jefferson s\'arrête à l\'auberge', recit: 'Le 15 mai, Thomas Jefferson voyage sur le canal et fait halte au Somail. Il deviendra président des États-Unis en 1801.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11360_-_Saint-Nazaire-d%27Aude' },
     { y: 1857, s: 6, titre: 'Le train vide le port', recit: 'Le chemin de fer de Toulouse à Sète est ouvert. L\'année suivante, la barque des voyageurs s\'arrête. Le port du Somail perd son activité.', src: 'Canal du Midi, Le Somail', url: 'https://canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/le-somail' },
   ] },
+  // La Palme
+  '11188': { L: [
+    { y: 805, s: 0, titre: 'Charlemagne donne le village', recit: 'Le 28 juin, Charlemagne donne La Palme à l\'abbaye de Lagrasse. Le village existait déjà : il est bien placé, près de la voie Domitienne.', src: 'Circuit de découverte de La Palme', url: 'https://cdt11.media.tourinsoft.eu/upload/Circuit-de-decouverte-de-La-Palme-3.pdf' },
+    { y: 1503, s: 0, titre: 'Le duc d\'Albe prend le village', recit: 'En octobre, pendant la guerre contre l\'Espagne, l\'armée du duc d\'Albe prend Leucate, puis La Palme. Elle brûle la plupart des villages sur son chemin. Les Français l\'arrêtent à Narbonne.', src: 'Circuit de découverte de La Palme', url: 'https://cdt11.media.tourinsoft.eu/upload/Circuit-de-decouverte-de-La-Palme-3.pdf' },
+    { y: 1995, s: 5, titre: 'Lapalme devient La Palme', recit: 'Sur les papiers officiels, le nom du village s\'écrivait en un seul mot. À partir de 1995, il s\'écrit en deux.', src: 'Geneawiki, histoire administrative', url: 'https://fr.geneawiki.com/wiki/11188_-_La_Palme' },
+  ] },
+  // Espéraza
+  '11129': { L: [
+    { y: 1603, s: 0, titre: 'Le pont est réparé', recit: 'On refait une pile et la grande arche du pont, large de 19 mètres. Une seule grande arche laisse sans doute mieux passer l\'eau pendant les crues.', src: 'Ministère de la Culture, notice du pont', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102680' },
+    { y: 1929, s: 6, titre: 'La capitale du chapeau', recit: 'Entre les deux guerres, 14 usines font des chapeaux de feutre. Environ 3 000 personnes y travaillent. Puis le chapeau passe de mode, et les usines ferment l\'une après l\'autre.', src: 'Wikipédia en anglais, et un article sur le musée de la Chapellerie', url: 'https://en.wikipedia.org/wiki/Esp%C3%A9raza' },
+  ] },
+  // Rieux-Minervois
+  '11315': { L: [
+    { y: 1591, s: 0, titre: 'Deux tours de plus au château', recit: 'Le château existe depuis le XIIe siècle. On l\'agrandit vers le nord, et deux tours sont bâties en 1591, pendant les guerres de Religion.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000010' },
+    { y: 1840, s: 10, titre: 'L\'église ronde est protégée', recit: 'La France dresse sa première liste de monuments historiques, et l\'église de Rieux y figure. Elle est rare : tout est bâti autour de son centre, sous une coupole.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102874' },
+  ] },
+  // Canet
+  '11067': { L: [
+    { y: 1157, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Canet. C\'est l\'une des plus anciennes traces du village trouvées à ce jour.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1237, s: 0, titre: 'Le moulin de l\'archevêque', recit: 'Un texte cite le moulin de Canet, au bord de la rivière. Il appartient à l\'archevêque de Narbonne. Il est fortifié, et on voit encore ses murs.', src: 'Ministère de la Culture, notice du moulin', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102579' },
+  ] },
+  // Villegailhenc
+  '11425': { L: [
+    { y: 1269, s: 0, titre: 'L\'église est citée', recit: 'Un texte parle de l\'église Notre-Dame. Au siècle suivant, elle est l\'église de la paroisse. Trop petite, elle sera plus tard remplacée et vendue.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102918' },
+    { y: 1589, s: 0, titre: 'Assiégés dans l\'église', recit: 'Pendant les guerres de Religion, des partisans du duc de Joyeuse s\'enferment dans l\'église. Les troupes de Mirepoix les assiègent, puis abandonnent. Des pierres noircies rappelleraient un feu allumé pour les enfumer.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102918' },
+    { y: 2018, s: 5, titre: 'Le Trapel emporte le pont', recit: 'Le 15 octobre, le Trapel envahit le village. Quatre personnes meurent, 38 maisons et le pont sont détruits. L\'eau monte à deux mètres dans l\'église, contre 50 centimètres en 1897.', src: 'Banque des Territoires', url: 'https://www.banquedesterritoires.fr/201005-apres-la-crue-devastatrice-de-2018-le-village-de-villegailhenc-travaille-son-projet-de' },
+  ] },
+  // Cazilhac
+  '11088': { L: [
+    { y: 1101, s: 0, titre: 'Le village est donné à l\'abbaye', recit: 'Cazilhac est donné à l\'abbaye de Lagrasse. Elle en reste le seigneur pendant presque sept siècles.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1790, s: 10, titre: 'La fin des seigneurs', recit: 'Avec la Révolution, l\'abbaye de Lagrasse perd le village. Le château, lui, avait déjà été partagé en maisons vers 1750.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Bizanet
+  '11040': { L: [
+    { y: 978, s: 0, titre: 'Un château sur la colline', recit: 'Un texte cite le château de Saint-Martin-de-Toques. Il appartient aux vicomtes de Narbonne. Ses ruines sont toujours là, près de l\'abbaye de Fontfroide.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102567' },
+    { y: 1791, s: 10, titre: 'La ferme des moines est vendue', recit: 'Les moines de Fontfroide avaient une ferme fortifiée à Gaussan depuis le XIIIe siècle. La Révolution supprime l\'abbaye, et ses biens sont vendus.', src: 'Ministère de la Culture, notice de la ferme de Gaussan', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102566' },
+    { y: 1994, s: 5, titre: 'Des moines reviennent à Gaussan', recit: 'Deux siècles après la vente de la ferme, des bénédictins venus de Fontgombault, dans l\'Indre, s\'installent à Gaussan. Leur monastère devient une abbaye en 2004.', src: 'GCatholic, et Wikipédia en anglais', url: 'https://gcatholic.org/churches/france/52378' },
+  ] },
+  // Ginestas
+  '11164': { L: [
+    { y: 955, s: 0, titre: 'Le nom du lieu est écrit', recit: 'C\'est le plus ancien texte connu qui parle du village. En 1217, un autre le dit fortifié.', src: 'Site de la commune, un peu d\'histoire', url: 'https://www.ginestas.fr/decouvrir-ginestas/historique/un-peu-dhistoire' },
+    { y: 1337, s: 0, titre: 'Ginestas choisit le roi', recit: 'Le village n\'a pas de seigneur à lui. Il rejoint de lui-même le domaine du roi de France.', src: 'Site de la commune, un peu d\'histoire', url: 'https://www.ginestas.fr/decouvrir-ginestas/historique/un-peu-dhistoire' },
+    { y: 1682, s: 0, titre: 'Un port au Somail', recit: 'Le canal du Midi évite Narbonne. On construit donc un port au Somail, pour servir la ville. Après la Révolution, le hameau est partagé entre trois communes, dont Ginestas.', src: 'Canal du Midi, Le Somail', url: 'https://canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/le-somail' },
+  ] },
+  // Capendu
+  '11068': { L: [
+    { y: 1063, s: 0, titre: 'Un premier château', recit: 'Un premier château aurait été bâti sur la hauteur. Les ruines que l\'on voit sont plus récentes : elles datent du XIVe siècle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 2020, s: 5, titre: 'Des tombes de 4 000 ans', recit: 'Avant la construction d\'un centre commercial, des archéologues fouillent à la Roque del Die. Ils trouvent trois grandes tombes rondes, vieilles d\'environ 4 000 ans.', src: 'Inrap, communiqué du 11 septembre 2020', url: 'https://www.inrap.fr/sites/inrap.fr/files/atoms/files/2020.09.11_cp_fouille_capendu_v4.pdf' },
+  ] },
+  // Montredon-des-Corbières
+  '11255': { L: [
+    { y: 1970, s: 6, titre: 'Montredon change de nom', recit: 'Le village s\'appelait seulement Montredon. En 1970, il ajoute « des Corbières », le nom du massif voisin.', src: 'Geneawiki et Wikipédia', url: 'https://fr.geneawiki.com/wiki/11255_-_Montredon-des-Corbi%C3%A8res' },
+    { y: 1976, s: 6, titre: 'Le drame du vin', recit: 'Le vin se vend mal, et deux vignerons viennent d\'être arrêtés. Le 4 mars, des milliers de vignerons bloquent la route et le train. Des coups de feu éclatent. Un vigneron et un commandant de CRS sont tués.', src: 'French History Society et Archives Larousse', url: 'https://frenchhistorysociety.co.uk/879/' },
+  ] },
+  // Bize-Minervois
+  '11041': { L: [
+    { y: 1827, s: 10, titre: 'Des traces d\'hommes très anciens', recit: 'Dans les grottes de Bize, Paul Tournal trouve des ossements humains de la préhistoire. Il est l\'un des premiers en France à étudier ces temps très anciens. Il est aussi le fondateur du musée de Narbonne.', src: 'Ministère de la Culture, et Wikipédia en anglais pour l\'année', url: 'https://archeologie.culture.gouv.fr/sources-archeologie/en/paul-tournal-1805-1872' },
+    { y: 1936, s: 6, titre: 'Bize devient Bize-Minervois', recit: 'Le village s\'appelait seulement Bize. Cette année-là, il ajoute le nom de son pays, le Minervois.', src: 'Geneawiki, histoire administrative', url: 'https://fr.geneawiki.com/wiki/11041_-_Bize-Minervois' },
+  ] },
+  // Fabrezan
+  '11132': { L: [
+    { y: 1222, s: 0, titre: 'Un village fortifié', recit: 'Un texte cite la place forte de Fabrezan. Au Xe siècle, ce n\'était qu\'un domaine de l\'abbaye de Lagrasse. Une grosse tour du château est toujours debout, entre les maisons.', src: 'Ministère de la Culture, notice de la tour', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102683' },
+    { y: 1842, s: 10, titre: 'Charles Cros naît ici', recit: 'Charles Cros, poète et inventeur, naît à Fabrezan le 1er octobre. En 1877, il décrit une machine pour garder les sons, juste avant le phonographe d\'Edison. Un musée lui est consacré au village.', src: 'Wikipédia en anglais, et Aude Tourisme pour le musée', url: 'https://en.wikipedia.org/wiki/Charles_Cros' },
+  ] },
+  // Alairac
+  '11005': { L: [
+    { y: 1115, s: 0, titre: 'L\'église est citée', recit: 'Un texte parle de l\'église Saint-Germain. Celle d\'aujourd\'hui date du XIVe siècle, mais elle garde un arc de l\'ancienne.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102513' },
+    { y: 1366, s: 0, titre: 'Le château brûle', recit: 'Des bandes de soldats sans travail, les routiers, pillent le pays pendant la guerre de Cent Ans. Le château est incendié. Les sources ne sont pas d\'accord : par les routiers, ou pour qu\'ils ne le prennent pas.', src: 'Société d\'études scientifiques de l\'Aude, et Wikipédia', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Belpech
+  '11033': { L: [
+    { y: 1162, s: 0, titre: 'L\'année est gravée sur l\'église', recit: 'Une inscription au-dessus de la porte donne l\'année 1162 pour la construction de l\'église Saint-Saturnin.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102562' },
+    { y: 1321, s: 0, titre: 'L\'église est trop petite', recit: 'Le village a grandi. On bâtit une église plus grande à la place d\'une partie de l\'ancienne. Elle ne sera jamais finie.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102562' },
+    { y: 1338, s: 0, titre: 'Un cardinal a sa maison ici', recit: 'Guillaume de Curti, évêque de Nîmes, devient cardinal. Ses armes sont sculptées sur la porte d\'une des plus vieilles maisons du village.', src: 'Ministère de la Culture, notice de la maison', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102564' },
+  ] },
+  // Ferrals-les-Corbières
+  '11140': { L: [
+    { y: 1295, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château du seigneur de Ferrals. Le nom du village, lui, est connu depuis 951.', src: 'Société d\'études scientifiques de l\'Aude, et Wikipédia pour le nom', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1926, s: 6, titre: 'Ferrals ajoute « les Corbières »', recit: 'Le village s\'appelait seulement Ferrals. À partir de 1926, son nom dit aussi où il se trouve.', src: 'Geneawiki, histoire administrative', url: 'https://fr.geneawiki.com/wiki/11140_-_Ferrals-les-Corbi%C3%A8res' },
+  ] },
+  // Pexiora
+  '11281': { L: [
+    { y: 1102, s: 0, titre: 'Les Hospitaliers s\'installent', recit: 'Un texte cite pour la première fois la maison des Hospitaliers à Pexiora. C\'est un ordre religieux, appelé aussi Saint-Jean de Jérusalem.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11000015' },
+    { y: 1194, s: 0, titre: 'Des règles pour les habitants', recit: 'Le commandeur Pierre de Soubiran et deux seigneurs fixent les droits de ceux qui vivent autour du château qu\'ils ont bâti.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1348, s: 0, titre: 'L\'église est rebâtie', recit: 'Cette année-là, la peste noire ravage le pays. On reconstruit pourtant l\'église en gardant le chœur et le clocher déjà là.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11000015' },
+  ] },
+  // Ornaisons
+  '11267': { L: [
+    { y: 1752, s: 10, titre: 'Un grand pont sur l\'Orbieu', recit: 'Les crues avaient emporté les ponts d\'avant. Trop cher pour les villages, celui-ci est payé par les États de Languedoc. Il a fallu six ans pour le bâtir.', src: 'Ministère de la Culture, notice du pont', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102843' },
+    { y: 1999, s: 5, titre: 'L\'Orbieu entre dans le village', recit: 'Le 12 novembre, la rivière déborde. Avenue des Platanes, l\'eau arrive en haut d\'une porte. Un repère de crue en garde la trace.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/625006/site' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
