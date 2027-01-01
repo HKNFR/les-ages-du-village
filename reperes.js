@@ -1055,6 +1055,108 @@ export const REPERES = {
     { y: 1771, s: 10, titre: 'Un hameau sur la carte', recit: 'Une carte de la rigole, le petit canal qui apporte l\'eau au canal du Midi, montre Les Brunels. C\'est alors un hameau de Labécède-Lauragais.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
     { y: 1910, s: 6, titre: 'Les Brunels, une commune', recit: 'Le 12 février, Les Brunels se sépare de Labécède-Lauragais et devient une commune.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
   ] },
+  // Bugarach
+  '11055': { L: [
+    { y: 889, s: 0, titre: 'Bugarach apparaît', recit: 'Un texte cite pour la première fois le domaine de Bugarach. C\'est la plus ancienne trace écrite du village.', src: 'Ministère de la Culture, notice PA00102576', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102576' },
+    { y: 1586, s: 0, titre: 'Le château démantelé', recit: 'Pendant les guerres de Religion, les protestants quittent Bugarach. Pour les empêcher de revenir, les catholiques démolissent les défenses du village et du château.', src: 'Ministère de la Culture, notice PA00102576', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102576' },
+    { y: 2012, s: 5, titre: 'La fin du monde n\'a pas lieu', recit: 'Une rumeur dit que Bugarach sera épargné par la fin du monde, annoncée pour le 21 décembre. L\'accès à la montagne est bloqué. Le monde, lui, continue.', src: 'Radio publique américaine NPR, 20 décembre 2012 (en anglais)', url: 'https://www.npr.org/2012/12/20/167664846/in-a-french-village-protection-from-the-apocalypse' },
+  ] },
+  // Nébias
+  '11263': { L: [
+    { y: 1347, s: 0, titre: 'Le village s\'écrit Nebianis', recit: 'C\'est la plus ancienne forme connue du nom de Nébias. Au même siècle, on construit l\'église et le mur qui protège le village.', src: 'Mairie de Nébias', url: 'https://mairie-nebias.com/decouvrir/' },
+    { y: 1922, s: 6, titre: 'Le monument aux morts', recit: 'Le 22 octobre, après la grand-messe, Nébias inaugure son monument aux morts de la Grande Guerre.', src: 'Mairie de Nébias', url: 'https://mairie-nebias.com/decouvrir/' },
+  ] },
+  // Cailhau
+  '11058': { L: [
+    { y: 1234, s: 0, titre: 'Un château disparu', recit: 'Un texte cite le château de Cailhau. Il n\'en reste aucune trace aujourd\'hui.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1944, s: 6, titre: 'Le peintre de Cailhau', recit: 'Le peintre Achille Laugé meurt à Cailhau le 2 juin. Il a passé une grande partie de sa vie à peindre la campagne autour du village.', src: 'Galerie Rau, biographie d\'Achille Laugé (en anglais)', url: 'https://rauantiques.com/blogs/artists-bio/lauge-achille-bio' },
+  ] },
+  // Loupia
+  '11207': { L: [
+    { y: 1116, s: 0, titre: 'Le château de Loupia', recit: 'Un texte cite le château de Loupia. Le village est bâti en rond, avec deux murs l\'un dans l\'autre pour le protéger.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1162, s: 0, titre: 'Une église à Loupia', recit: 'C\'est la plus ancienne mention de l\'église de Loupia. Le village appartient à l\'abbé d\'Alet, puis à l\'évêque d\'Alet.', src: 'Ministère de la Culture, notice PA00102754', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102754' },
+  ] },
+  // Roquetaillade-et-Conilhac
+  '11323': { L: [
+    { y: 1210, s: 0, titre: 'Le château change de maître', recit: 'Vers cette date, Simon de Montfort, chef de la croisade contre les cathares, donne le château de Roquetaillade à Lambert de Thury, un de ses hommes.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1672, s: 0, titre: 'L\'enfant du château', recit: 'Bernard de Montfaucon a grandi au château de Roquetaillade. Cette année-là, on l\'envoie étudier à Limoux. Il deviendra moine et grand savant.', src: 'Comité des travaux historiques et scientifiques', url: 'https://cths.fr/an/savant.php?id=130345' },
+    { y: 1719, s: 10, titre: 'Dix volumes sur l\'Antiquité', recit: 'Bernard de Montfaucon, qui a grandi à Roquetaillade, publie « L\'Antiquité expliquée ». Il est vu comme un pionnier de l\'archéologie.', src: 'Comité des travaux historiques et scientifiques', url: 'https://cths.fr/an/savant.php?id=130345' },
+  ] },
+  // Luc-sur-Aude
+  '11209': { L: [
+    { y: 889, s: 0, titre: 'Luc dans une charte du roi', recit: 'Le roi Eudes cite Luc parmi les biens de l\'abbaye de Saint-Polycarpe. Le village n\'a jamais eu de château.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 2018, s: 5, titre: 'Le soleil des habitants', recit: 'Le 12 juin, Luc-sur-Aude inaugure un parc solaire payé en grande partie par plus de 250 personnes. Un quart d\'entre elles habitent le village.', src: 'Région Occitanie', url: 'https://www.laregion.fr/1-2-3-Soleil-premier-parc-solaire-citoyen-de-France-a-Luc-sur' },
+  ] },
+  // Espezel
+  '11130': { L: [
+    { y: 1594, s: 0, titre: 'Cinquante-cinq maisons', recit: 'Une enquête compte 55 maisons à Espezel, sur le plateau de Sault.', src: 'Revue Études héraultaises', url: 'https://www.etudesheraultaises.fr/publi/espezel-en-pays-de-sault-au-temps-des-rois-xviie-xviiie-siecles-croissance-et-opacite-recherche-dune-formulation-de-la-bonne-menagerie/' },
+    { y: 1718, s: 10, titre: 'Le roi vend Espezel', recit: 'Espezel appartenait au roi. La seigneurie est vendue à la famille d\'Uston de Bonrepos.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 2024, s: 5, titre: 'La grande foire de l\'élevage', recit: 'En octobre, Espezel accueille sa 47e foire de l\'élevage. Elle a lieu quand les troupeaux redescendent de la montagne, avant l\'hiver.', src: 'Chambre d\'agriculture de l\'Aude', url: 'https://aude.chambres-agriculture.fr/fileadmin/user_upload/278_chambre_dagriculture_-_aude/Images/Actus/communication/CP_-_ESPEZEL_2024.pdf' },
+  ] },
+  // Monze
+  '11257': { L: [
+    { y: 1257, s: 0, titre: 'Des terres à Carbonac', recit: 'Le sénéchal, qui représente le roi, cède à l\'évêque de Carcassonne des revenus à Carbonac, près de Monze.', src: 'Ministère de la Culture, notice PA00102785', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102785' },
+    { y: 1500, s: 0, titre: 'La vieille tour de Carbonac', recit: 'Un texte parle de la tour de Carbonac, à Monze, et la dit déjà ancienne. Elle servait peut-être à surveiller les environs.', src: 'Ministère de la Culture, notice PA00102785', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102785' },
+    { y: 1789, s: 10, titre: 'Le dernier seigneur', recit: 'Joseph Farjonal est le dernier seigneur de Monze. Le château, au milieu du village, garde des murs épais d\'environ deux mètres.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+  ] },
+  // Ladern-sur-Lauquet
+  '11183': { L: [
+    { y: 1162, s: 0, titre: 'L\'abbaye de Rieunette', recit: 'Un don est fait à l\'abbaye de Rieunette, près de Ladern. C\'est sa plus ancienne mention. Des religieuses y vivent.', src: 'Ministère de la Culture, notice PA00102710', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102710' },
+    { y: 1426, s: 0, titre: 'Une date sur la cheminée', recit: 'Le château de Ladern est remis en état. L\'année est inscrite sur la grande cheminée de la cuisine.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1576, s: 0, titre: 'Le château pris à l\'échelle', recit: 'Le 14 janvier, pendant les guerres de Religion, le capitaine protestant Villa fait escalader les murs du château de Ladern et s\'en empare.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1998, s: 5, titre: 'Les religieuses reviennent', recit: 'Des religieuses s\'installent de nouveau à l\'abbaye de Rieunette, longtemps abandonnée.', src: 'Conseil de l\'Europe, itinéraires culturels (en anglais)', url: 'https://www.coe.int/en/web/cultural-routes/-/reuniette-abbey' },
+  ] },
+  // Rennes-les-Bains
+  '11310': { L: [
+    { y: 1826, s: 10, titre: 'Un médecin pour les bains', recit: 'Le premier médecin royal des bains est nommé à Rennes-les-Bains. On vient y soigner ses douleurs dans l\'eau chaude des sources.', src: 'BRGM, rapport sur la station thermale', url: 'http://infoterre.brgm.fr/rapports/RP-58623-FR.pdf' },
+    { y: 1886, s: 6, titre: 'Le livre du curé', recit: 'L\'abbé Henri Boudet, curé de Rennes-les-Bains, publie un livre étonnant sur les pierres du pays et la langue des Celtes.', src: 'Midi-France, page sur Rennes-les-Bains', url: 'https://www.midi-france.info/030605_renneslb.htm' },
+    { y: 1891, s: 6, titre: 'La Sals déborde', recit: 'Le 25 octobre, la rivière Sals détruit le cimetière de Rennes-les-Bains et abîme l\'église. Une marque à l\'entrée montre la hauteur de l\'eau.', src: 'Association RLCdoc, tempêtes et crues à Rennes-les-Bains', url: 'https://www.rennes-le-chateau-doc.fr/Villes%20Villages/ville%20rennes%20les%20bains/images1/Tempetes_cimetiere_rlb.pdf' },
+    { y: 1992, s: 5, titre: 'La terrible crue', recit: 'Le 26 septembre, après un orage, la Sals monte de plusieurs mètres à Rennes-les-Bains. Elle fait des victimes, détruit des maisons et emporte des ponts.', src: 'Association RLCdoc, tempêtes et crues à Rennes-les-Bains', url: 'https://www.rennes-le-chateau-doc.fr/Villes%20Villages/ville%20rennes%20les%20bains/images1/Tempetes_cimetiere_rlb.pdf' },
+  ] },
+  // Arques
+  '11015': { L: [
+    { y: 1316, s: 0, titre: 'Le château est fini', recit: 'Gilles II de Voisins termine le château d\'Arques. Son donjon, haut d\'environ 24 mètres, est toujours debout.', src: 'Cathar Castles, page sur Arques (en anglais)', url: 'https://www.catharcastles.info/arques.php' },
+    { y: 1877, s: 6, titre: 'Naissance de Déodat Roché', recit: 'Déodat Roché naît à Arques. Il passera sa vie à étudier les cathares. Sa maison natale leur est aujourd\'hui consacrée.', src: 'Aude Tourisme, maison Déodat Roché', url: 'https://www.audetourisme.com/en/fiche/arques/maison-deodat-roche_TFOPCULAR0110000056/' },
+    { y: 1887, s: 6, titre: 'Le château protégé', recit: 'Le 16 août, le château d\'Arques est classé monument historique.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Serviès-en-Val
+  '11378': { L: [
+    { y: 951, s: 0, titre: 'Serviès apparaît', recit: 'Un texte cite le domaine de Serviès. C\'est la plus ancienne mention connue du village.', src: 'Ministère de la Culture, notice PA00102903', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102903' },
+    { y: 1260, s: 0, titre: 'Serviès passe au roi', recit: 'Olivier de Termes, seigneur du pays, cède Serviès au roi de France. Un an plus tard, le roi le fait donner aux chanoines de Carcassonne.', src: 'Ministère de la Culture, notice PA00102903', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102903' },
+    { y: 1525, s: 0, titre: 'Vendu pour sauver le roi', recit: 'François Ier est prisonnier. Pour aider à payer sa rançon, les chanoines de Carcassonne se séparent de Serviès.', src: 'Châteaux forts et manoirs, page sur Serviès-en-Val', url: 'http://www.chateau-fort-manoir-chateau.eu/chateaux-aude-chateau-a-servies-val-chateau-de-servies-val.html' },
+  ] },
+  // Soupex
+  '11385': { L: [
+    { y: 1668, s: 0, titre: 'Riquet passe en bateau', recit: 'Le 17 novembre, l\'eau arrive dans la rigole, le petit canal qui nourrira le canal du Midi. Pierre-Paul Riquet, son créateur, traverse les terres de Soupex en bateau.', src: 'Site du château de Soupex', url: 'https://chateausoupex.wixsite.com/chateausoupex/xviie' },
+    { y: 1675, s: 0, titre: 'Une date sur la porte', recit: 'Cette année est gravée sur une porte du château de Soupex, transformé plusieurs fois depuis.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+  ] },
+  // Molandier
+  '11236': { L: [
+    { y: 1142, s: 0, titre: 'Un château disparu', recit: 'Un texte cite le château de Molandier. Il n\'en reste aucune trace aujourd\'hui.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1784, s: 10, titre: 'Une nouvelle église', recit: 'On construit l\'église de Molandier. Les travaux durent jusqu\'en 1785.', src: 'Page locale sur Molandier', url: 'http://isaisons.free.fr/Molandier.htm' },
+    { y: 1867, s: 6, titre: 'Le clocher grandit', recit: 'On ajoute trois pointes au clocher de Molandier, avec cinq nouvelles ouvertures pour les cloches. Il y en a maintenant onze.', src: 'Page locale sur Molandier', url: 'http://isaisons.free.fr/Molandier.htm' },
+  ] },
+  // Bouilhonnac
+  '11043': { L: [
+    { y: 901, s: 0, titre: 'Un cadeau du roi', recit: 'Le roi Charles le Simple donne Bouilhonnac aux moines de Lagrasse.', src: 'Ministère de la Culture, notice PA00102570', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102570' },
+    { y: 1943, s: 6, titre: 'Les Allemands au château', recit: 'L\'armée allemande occupe le château de Bouilhonnac jusqu\'en 1944. Elle y installe un poste de radio et d\'observation.', src: 'Ministère de la Culture, notice PA00102570', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102570' },
+  ] },
+  // Rivel
+  '11316': { L: [
+    { y: 1211, s: 0, titre: 'L\'ancien village détruit', recit: 'Pendant la croisade contre les cathares, le village de Pendels est détruit avec son château. On le reconstruit plus bas, au bord du Riveillon : c\'est Rivel.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1818, s: 10, titre: 'Le village des sonnailles', recit: 'Un livre sur l\'Aude présente Rivel comme le seul endroit du département où l\'on fabrique des sonnailles, les cloches des troupeaux.', src: 'Sonnailles.net, page sur Rivel', url: 'https://www.sonnailles.net/rivel-aude/' },
+    { y: 1953, s: 6, titre: 'Les marteaux se taisent', recit: 'Les derniers fabricants de sonnailles de Rivel arrêtent le travail. La famille Rives faisait ce métier depuis plusieurs générations.', src: 'Sonnailles.net, page sur Rivel', url: 'https://www.sonnailles.net/rivel-aude/' },
+  ] },
+  // Ajac
+  '11003': { L: [
+    { y: 1719, s: 10, titre: 'Un futur maréchal', recit: 'Le 20 août, François-Gaston de Lévis naît au château d\'Ajac. Il deviendra maréchal de France.', src: 'Répertoire du patrimoine culturel du Québec', url: 'https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?methode=consulter&id=8410&type=pge' },
+    { y: 1760, s: 10, titre: 'D\'Ajac jusqu\'à Québec', recit: 'En avril, François-Gaston de Lévis, né à Ajac, bat les Anglais près de Québec, au Canada. Mais il ne parvient pas à reprendre la ville.', src: 'Dictionnaire biographique du Canada (en anglais)', url: 'http://www.biographi.ca/en/bio.php?BioId=36156' },
+  ] },
+  // Airoux
+  '11002': { L: [
+    { y: 1310, s: 0, titre: 'Le roi confie Airoux', recit: 'Airoux appartient au roi. Il en confie la seigneurie à la famille des Fontaines.', src: 'Ministère de la Culture, notice PA00102508', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102508' },
+    { y: 1762, s: 10, titre: 'Le moulin des Pontnau', recit: 'Le meunier Pontnau fait construire un moulin à vent à Airoux. Il tournera jusqu\'en 1914.', src: 'Couleur Lauragais, sur la route des moulins à vent', url: 'https://couleur-lauragais.fr/pages/journaux/2012/cl141/balade.html' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
