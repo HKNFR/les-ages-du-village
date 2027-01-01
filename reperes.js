@@ -1,5 +1,6 @@
 // Les dates propres à chaque village. y : année ; s : décor d'évocation ; src : d'où vient l'information.
 // Un village qui a ses dates ne garde des dates communes que le mémorial (1920, 1946), aujourd'hui, et celles de plus. plus : ce qui s'est passé ici à une date commune à tous (clé : numéro de l'époque).
+const CITE = 'Évocation : dessin fait par ordinateur d\'après une photo de DimiTalen, 2015. '; // scène propre à Carcassonne, photo CC0 de Wikimedia Commons
 export const REPERES = {
   '11259': { L: [
     { y: 934, s: 0, titre: 'Le village est en bas, au Baux', recit: 'Le premier village connu serait en bas, sous une immense voûte de roche, au-dessus de la Rougeanne. Le comte de Carcassonne donne ces terres et leur église à l\'abbaye de Montolieu.', src: 'Site de la commune, d\'après l\'archéologue Marie-Élise Gardel', url: 'https://www.moussoulens.fr/le-baux/' },
@@ -90,14 +91,14 @@ export const REPERES = {
     { y: 1907, s: 6, titre: 'Le vin ne se vend plus', recit: 'Le 5 mai, 80 000 personnes au moins manifestent ici. Le maire, Ernest Ferroul, soutient les vignerons. Il est arrêté le 19 juin. La troupe tire sur la foule, et des habitants sont tués.', src: 'Wikipédia en anglais, qui cite Bon, 2010', url: 'https://en.wikipedia.org/wiki/Revolt_of_the_Languedoc_winegrowers' },
   ] },
   // Carcassonne
-  '11069': { L: [
+  '11069': { scene5: 15, image5: CITE, L: [
     { y: 1209, s: 0, titre: 'La Cité tombe', recit: 'Le vicomte Trencavel est accusé de protéger les cathares. La croisade assiège la Cité, qui se rend le 15 août. Simon de Montfort devient vicomte.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
     { y: 1247, s: 0, titre: 'Une ville neuve de l\'autre côté de l\'Aude', recit: 'En 1240, une révolte échoue et les faubourgs de la Cité sont rasés. Saint Louis permet ensuite aux habitants de bâtir une ville neuve sur l\'autre rive. C\'est la bastide, le centre d\'aujourd\'hui.', src: 'Office de tourisme de Carcassonne et Centre des monuments nationaux', url: 'https://www.tourisme-carcassonne.fr/en/discover/the-bastide-saint-louis/' },
     { y: 1355, s: 0, titre: 'La ville basse brûle', recit: 'Pendant la guerre de Cent Ans, le Prince Noir arrive en novembre. Les habitants se réfugient dans la Cité. Ils offrent de l\'argent pour sauver la ville basse. Le prince refuse et la fait brûler.', src: 'Wikipédia en anglais, qui cite les historiens Sumption et Burne', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
     { y: 1659, s: 0, titre: 'La Cité ne garde plus la frontière', recit: 'Le traité des Pyrénées donne le Roussillon à la France. La frontière s\'éloigne, et la Cité ne sert plus. Ses remparts deviennent une réserve de pierres.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
     { y: 1696, s: 0, titre: 'Des draps royaux à la Trivalle', recit: 'Guillaume Castanier a acheté le lieu deux ans plus tôt. En octobre, sa fabrique de draps devient manufacture royale. Ses draps partent vers le Levant. La production s\'arrête en 1789, à cause des dettes.', src: 'La manufacture royale de Carcassonne, collection Duo, ministère de la Culture', url: 'https://carcassonne.fr/sites/default/files/fichierattache/duo_manufacture_royale_web.pdf' },
     { y: 1853, s: 10, titre: 'La Cité est sauvée', recit: 'Les remparts ont failli être démolis. Jean-Pierre Cros-Mayrevieille, d\'ici, et Prosper Mérimée les ont défendus. Viollet-le-Duc commence la restauration.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
-    { y: 1997, s: 15, image: 'Évocation : dessin fait par ordinateur d\'après une photo de DimiTalen, 2015. ', titre: 'La Cité au patrimoine mondial', recit: 'En décembre, l\'Unesco inscrit la ville fortifiée au patrimoine mondial, pour ses remparts et pour la restauration menée par Viollet-le-Duc.', src: 'Unesco, Centre du patrimoine mondial', url: 'https://whc.unesco.org/en/list/345' },
+    { y: 1997, s: 15, image: CITE, titre: 'La Cité au patrimoine mondial', recit: 'En décembre, l\'Unesco inscrit la ville fortifiée au patrimoine mondial, pour ses remparts et pour la restauration menée par Viollet-le-Duc.', src: 'Unesco, Centre du patrimoine mondial', url: 'https://whc.unesco.org/en/list/345' },
   ] },
   // Castelnaudary
   '11076': { L: [
