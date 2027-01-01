@@ -689,11 +689,6 @@ export const REPERES = {
     { y: 979, s: 0, titre: 'Une première chapelle', recit: 'Un texte cite une chapelle à Escales. L\'église actuelle la remplace vers la fin du XIe siècle. Son autel est taillé dans un sarcophage de l\'époque romaine.', src: 'Mairie d\'Escales', url: 'https://www.mairie-escales.fr/patrimoine/2/leglise' },
     { y: 1231, s: 0, titre: 'Le village est vendu', recit: 'Les chanoines de Saint-Just, à Narbonne, vendent la seigneurie d\'Escales.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence' },
   ] },
-  // Rouffiac-d'Aude
-  '11325': { L: [
-    { y: 1248, s: 0, titre: 'Un château sur le roc', recit: 'Un texte cite le château de Rouffiac, bâti sur le rocher. Au Moyen Âge, le village dépend de l\'évêque de Carcassonne. Le château est démoli à la fin du XVIIe siècle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
-    { y: 1853, s: 10, titre: 'Une église toute neuve', recit: 'L\'église Sainte-Marie de Rouffiac-d\'Aude est reconstruite.', src: 'Nestenn Carcassonne, article qui reprend la présentation de Carcassonne Agglo', url: 'https://immobilier-carcassonne.nestenn.com/blog-immobilier/article/les-communes-de-l-agglomeration-de-carcassonne-rouffiac-d-aude-id-11241' },
-  ] },
   // Roubia
   '11324': { L: [
     { y: 858, s: 0, titre: 'Un cadeau du roi', recit: 'Le roi de France donne Roubia à un homme nommé Isembert. En 1038, le village passe à l\'abbaye de Lagrasse.', src: 'Commune de Roubia', url: 'https://www.roubia.fr/l%E2%80%99histoire' },
