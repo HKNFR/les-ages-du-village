@@ -431,6 +431,104 @@ export const REPERES = {
     { y: 1370, s: 0, titre: 'Un duc fonde le village', recit: 'Louis d\'Anjou, frère du roi Charles V, gouverne le Languedoc. Il crée ici une bastide, une ville neuve, qui porte encore son nom. Une autre source donne 1373.', src: 'Geneawiki, et Wikipédia pour 1373', url: 'https://fr.geneawiki.com/wiki/11178_-_Labastide-d%27Anjou' },
     { y: 1889, s: 6, titre: 'Une nouvelle église', recit: 'Onze ans plus tôt, un terrain a été donné à condition d\'y bâtir l\'église du village. En 1889, Saint-Jean-Baptiste devient l\'église de la paroisse.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11178_-_Labastide-d%27Anjou' },
   ] },
+  // Villalier
+  '11410': { L: [
+    { y: 1870, s: 6, titre: 'Armand Barbès repose ici', recit: 'Ce républicain a passé 17 ans en prison pour ses idées, puis a dû quitter la France. Il meurt en 1870. Sa tombe est au domaine de Fourtou, sur la commune de Villalier.', src: 'Ministère de la Culture, notice du monument de Barbès', url: 'https://pop.culture.gouv.fr/notice/palissy/IM11000014' },
+    { y: 1930, s: 6, titre: 'L\'Orbiel en crue', recit: 'Le 3 mars, l\'Orbiel sort de son lit. Une marque sur le mur d\'un hangar en garde la hauteur. Celle de la crue de novembre 1962 se trouve un peu plus haut.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/625314/site' },
+    { y: 2018, s: 5, titre: 'Plus haut qu\'en 1999', recit: 'Le 15 octobre, l\'Orbiel déborde encore. Au stade, place Joë-Bousquet, l\'eau monte plus d\'un mètre au-dessus du niveau de la grande crue de 1999.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/797615/site' },
+  ] },
+  // Pieusse
+  '11289': { L: [
+    { y: 1119, s: 0, titre: 'Un village fortifié', recit: 'Un texte cite la place forte de Pieusse. Une bulle du pape, la même année, parle de l\'église Saint-André, dans la campagne voisine.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102858' },
+    { y: 1229, s: 0, titre: 'Pieusse va à l\'archevêque', recit: 'La croisade contre les cathares s\'achève. Sur l\'ordre de Saint Louis, Pieusse est donné à l\'archevêque de Narbonne. Les archevêques le gardent jusqu\'à la Révolution.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102858' },
+    { y: 1551, s: 0, titre: 'Un porche pour l\'église', recit: 'L\'église Saint-Genest date du XIVe siècle. Son porche porte l\'année 1551. Il a été muré au début du XIXe siècle, et on entre désormais par une autre porte.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000025' },
+  ] },
+  // Ventenac-Cabardès
+  '11404': { L: [
+    { y: 932, s: 0, titre: 'Ventenac dans l\'acte d\'un roi', recit: 'Un acte du roi Raoul, en faveur des moines de Montolieu, parle de Ventenac. C\'est l\'une des plus anciennes traces du village trouvées à ce jour.', src: 'Ministère de la Culture, notice du château de l\'Abbé', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102914' },
+    { y: 1184, s: 0, titre: 'Deux seigneurs pour un village', recit: 'L\'abbé de Montolieu, Isarn, et Guillaume d\'Aragon possèdent Ventenac ensemble, sans l\'avoir partagé.', src: 'Ministère de la Culture, notice du château de l\'Abbé', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102914' },
+    { y: 1245, s: 0, titre: 'L\'abbé achète le reste', recit: 'Pendant la croisade contre les cathares, le roi a saisi les biens de Pierre d\'Aragon. Son sénéchal les vend à l\'abbé de Montolieu. Le château garde le nom de château de l\'Abbé.', src: 'Ministère de la Culture, notice du château de l\'Abbé', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102914' },
+  ] },
+  // Cruscades
+  '11111': { L: [
+    { y: 1157, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Cruscades. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1752, s: 10, titre: 'Un grand pont sur l\'Orbieu', recit: 'Entre Cruscades et Ornaisons, les crues avaient emporté les ponts d\'avant. Les États de Languedoc en font bâtir un plus haut. Il a fallu six ans de travaux.', src: 'Ministère de la Culture, notice du pont', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102843' },
+  ] },
+  // Mas-Saintes-Puelles
+  '11225': { L: [
+    { y: 1245, s: 0, titre: 'Le village interrogé', recit: 'Les inquisiteurs, menés par le moine Bernard de Caux, cherchent les cathares. À partir de mai, ils font parler un très grand nombre d\'habitants du Mas. Leurs réponses ont été conservées.', src: 'Transcription du manuscrit 609 de Toulouse, Cathar.info', url: 'https://www.cathar.info/pdfs/ms609_a.pdf' },
+    { y: 1947, s: 6, titre: 'Émile Not reprend la poterie', recit: 'Au bord du canal du Midi, on fait des poteries depuis le début du XIXe siècle. Émile Not prend la tête de l\'atelier, avec François Gleizes. La famille Not continue aujourd\'hui.', src: 'Tourisme Occitanie', url: 'https://www.tourisme-occitanie.com/fr/fiche/activite/poterie-not-mas-saintes-puelles_TFOASCLAR011FS0000I/' },
+  ] },
+  // Malves-en-Minervois
+  '11215': { L: [
+    { y: 1493, s: 0, titre: 'Un roi aurait dormi au château', recit: 'Selon la tradition, le roi Charles VIII aurait passé une nuit au château de Malves. Aucune preuve n\'a été trouvée à ce jour.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102757' },
+    { y: 1970, s: 6, titre: 'Malves ajoute « en-Minervois »', recit: 'Le village s\'appelait seulement Malves. Cette année-là, il prend aussi le nom de son pays, le Minervois.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11215_-_Malves-en-Minervois' },
+  ] },
+  // Barbaira
+  '11027': { L: [
+    { y: 1081, s: 0, titre: 'Un château sur l\'Alaric', recit: 'Un texte cite le château de Miramont, sur la montagne d\'Alaric, au-dessus du village. Il servait de poste avancé à Carcassonne. Ses ruines sont toujours là.', src: 'Société d\'études scientifiques de l\'Aude, et ministère de la Culture', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1269, s: 0, titre: 'L\'église est citée', recit: 'L\'église de Barbaira est déjà celle de la paroisse. Le début de sa nef semble dater de cette époque. D\'autres parties ont été ajoutées ensuite.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102553' },
+  ] },
+  // Lasbordes
+  '11192': { L: [
+    { y: 1496, s: 0, titre: 'L\'église est citée', recit: 'Un texte parle de l\'église Saint-Christophe, qui passe à l\'évêque de Saint-Papoul. Elle est sûrement plus ancienne : son vieux clocher serait le donjon de l\'ancien château.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102726' },
+    { y: 1993, s: 5, titre: 'Les peintures sont classées', recit: 'Dans le chœur de l\'église, des peintures du XVe siècle montrent des saints et la vie du Christ. L\'État les classe monument historique le 25 mars.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102726' },
+  ] },
+  // Saint-Papoul
+  '11361': { L: [
+    { y: 1317, s: 0, titre: 'Le village devient siège d\'évêque', recit: 'On découpe une partie du diocèse de Toulouse pour en créer un nouveau. L\'église de l\'abbaye de Saint-Papoul devient une cathédrale.', src: 'Ministère de la Culture, notice du palais épiscopal', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102889' },
+    { y: 1565, s: 0, titre: 'Un château neuf à Ferrals', recit: 'À l\'écart du village, le château de Ferrals est en construction. Il serait voulu par François de Rogier, qui possède la terre.', src: 'Ministère de la Culture, notice du château de Ferrals', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102890' },
+    { y: 1790, s: 10, titre: 'Plus d\'évêque à Saint-Papoul', recit: 'La Révolution supprime l\'évêché, après presque cinq siècles. La cathédrale redevient une église de paroisse, et le palais de l\'évêque est vendu.', src: 'Ministère de la Culture, notice du palais épiscopal', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102889' },
+  ] },
+  // Leuc
+  '11201': { L: [
+    { y: 1110, s: 0, titre: 'Le nom de Leuc est écrit', recit: 'Un texte parle du domaine de Leuc. En 1215, un autre cite sa place forte.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102740' },
+    { y: 1589, s: 0, titre: 'La Ligue prend le château', recit: 'Pendant les guerres de Religion, le château de Leuc est pris par les Ligueurs, des catholiques en révolte contre le roi.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102740' },
+    { y: 1791, s: 10, titre: 'Le château brûle', recit: 'Un incendie ravage le château pendant la Révolution. Il avait cinq tours. Il en reste trois, et la moitié des murs.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102740' },
+  ] },
+  // Salles-sur-l'Hers
+  '11371': { L: [
+    { y: 1271, s: 0, titre: 'Une ville neuve', recit: 'Alphonse de Poitiers, frère de Saint Louis, fonde ici une bastide, c\'est-à-dire une ville neuve.', src: 'Ministère de la Culture, notice du donjon', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000026' },
+    { y: 1317, s: 0, titre: 'Salles change d\'évêque', recit: 'Le pape crée de nouveaux diocèses dans la région. L\'église de Salles dépend désormais de l\'évêque de Mirepoix.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102900' },
+    { y: 1685, s: 0, titre: 'Une date gravée dans l\'église', recit: 'Une pierre du mur porte l\'année 1685. Elle rappelle sans doute de grands travaux de réparation.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102900' },
+  ] },
+  // Douzens
+  '11122': { L: [
+    { y: 1133, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Douzens. Le village devient le centre d\'une grande maison de Templiers. Leurs terres passent ensuite aux Hospitaliers.', src: 'Société d\'études scientifiques de l\'Aude, et Wikipédia pour les Templiers', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1790, s: 10, titre: 'La fin des Hospitaliers', recit: 'Les Hospitaliers étaient encore les seigneurs de Douzens. La Révolution leur prend le village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Tuchan
+  '11401': { L: [
+    { y: 1261, s: 0, titre: 'Le roi achète Aguilar', recit: 'Olivier de Termes, ancien ennemi de la croisade, s\'est soumis au roi en 1241. Il vend son château d\'Aguilar à la couronne. Le château garde alors la frontière du royaume.', src: 'Guide de visite du château d\'Aguilar', url: 'https://cdt11.media.tourinsoft.eu/upload/aguilar-FR20.pdf' },
+    { y: 1543, s: 0, titre: 'Un raid à Aguilar', recit: 'La frontière de l\'Espagne est toute proche. Une troupe venue d\'Aragon détruit la chapelle du château. Aguilar, déjà dépassé par les canons, sera peu à peu abandonné.', src: 'Guide de visite du château d\'Aguilar', url: 'https://cdt11.media.tourinsoft.eu/upload/aguilar-FR20.pdf' },
+    { y: 1802, s: 10, titre: 'Un ermite à Notre-Dame de Faste', recit: 'Des habitants ont acheté cette église de pèlerinage, vendue à la Révolution. Ils y installent un ermite, un homme qui vit seul pour prier.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000032' },
+  ] },
+  // Badens
+  '11023': { L: [
+    { y: 1149, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Badens. C\'est l\'une des plus anciennes traces du village trouvées à ce jour.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1671, s: 0, titre: 'Une date sur une porte', recit: 'Une porte du château porte l\'année 1671. La famille Dupac est alors seigneur de Badens depuis plus d\'un siècle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1793, s: 10, titre: 'Un château jamais fini', recit: 'Le seigneur a quitté la France pendant la Révolution. Son château, qu\'il venait de faire rebâtir, n\'est pas terminé. L\'État le prend et le vend.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Mirepeisset
+  '11233': { L: [
+    { y: 1690, s: 0, titre: 'Le canal passe au-dessus de la Cesse', recit: 'Les crues de la Cesse gênaient le canal du Midi. En deux ans, on bâtit un pont pour faire passer les bateaux par-dessus la rivière. C\'est l\'un des travaux voulus par Vauban.', src: 'Réseau des sites de Vauban', url: 'https://sites-vauban.org/en/node/7780' },
+    { y: 1953, s: 6, titre: 'La Cesse dans les ruelles', recit: 'Le 5 décembre, la Cesse déborde dans le bas du village. Un repère, près de la ruelle de la Fontaine, garde la hauteur de l\'eau.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624206/site' },
+  ] },
+  // Boutenac
+  '11048': { L: [
+    { y: 1089, s: 0, titre: 'Gasparets est cité', recit: 'Un texte parle du domaine de Gasparets, aujourd\'hui un hameau de Boutenac. Son église, Saint-Martin, est citée trente ans plus tard.', src: 'Ministère de la Culture, notice de l\'église de Gasparets', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102572' },
+    { y: 1271, s: 0, titre: 'Deux châteaux pour un village', recit: 'Un texte cite deux châteaux à Boutenac : celui d\'en haut et celui d\'en bas. Une tour du XIIe siècle est toujours debout.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Ventenac-en-Minervois
+  '11405': { L: [
+    { y: 1681, s: 0, titre: 'Un pont pour les bateaux', recit: 'Pierre-Paul Riquet a fait passer le canal du Midi au-dessus d\'une petite rivière, le Répudre. Il meurt avant la fin. Les premières barques traversent le 23 mai.', src: 'Site du canal du Midi', url: 'https://www.canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/repudre-aqueduct' },
+    { y: 1966, s: 6, titre: 'Le village change de nom', recit: 'Il s\'appelait Ventenac-d\'Aude. Il devient Ventenac-en-Minervois. La même année, ses vignes sont rattachées au vin du Minervois.', src: 'Geneawiki, et Wikipédia pour les vignes', url: 'https://fr.geneawiki.com/wiki/11405_-_Ventenac-en-Minervois' },
+  ] },
+  // Paraza
+  '11273': { L: [
+    { y: 1271, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Paraza. Il a disparu plus tard, démoli quand on a creusé le canal du Midi. Celui d\'aujourd\'hui date de la fin du XVIe siècle.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1677, s: 0, titre: 'Riquet lance le pont du Répudre', recit: 'Pierre-Paul Riquet loge au château de Paraza pendant le chantier du canal. Le 8 septembre, il confie à Emmanuel de l\'Estang un pont pour faire passer les bateaux au-dessus du Répudre.', src: 'Site du canal du Midi, et office de tourisme', url: 'https://www.canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/repudre-aqueduct' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
