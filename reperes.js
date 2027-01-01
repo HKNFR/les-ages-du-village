@@ -500,13 +500,13 @@ export const REPERES = {
   // Tuchan
   '11401': { L: [
     { y: 1261, s: 0, titre: 'Le roi achète Aguilar', recit: 'Olivier de Termes, ancien ennemi de la croisade, s\'est soumis au roi en 1241. Il vend son château d\'Aguilar à la couronne. Le château garde alors la frontière du royaume.', src: 'Guide de visite du château d\'Aguilar', url: 'https://cdt11.media.tourinsoft.eu/upload/aguilar-FR20.pdf' },
-    { y: 1543, s: 0, titre: 'Un raid à Aguilar', recit: 'La frontière de l\'Espagne est toute proche. Une troupe venue d\'Aragon détruit la chapelle du château. Aguilar, déjà dépassé par les canons, sera peu à peu abandonné.', src: 'Guide de visite du château d\'Aguilar', url: 'https://cdt11.media.tourinsoft.eu/upload/aguilar-FR20.pdf' },
+    { y: 1543, s: 0, titre: 'Un raid à Aguilar', recit: 'La frontière de l\'Espagne est toute proche. Une troupe venue d\'Aragon détruit la chapelle du château. Au siècle suivant, Aguilar est abandonné.', src: 'Guide de visite du château d\'Aguilar', url: 'https://cdt11.media.tourinsoft.eu/upload/aguilar-FR20.pdf' },
     { y: 1802, s: 10, titre: 'Un ermite à Notre-Dame de Faste', recit: 'Des habitants ont acheté cette église de pèlerinage, vendue à la Révolution. Ils y installent un ermite, un homme qui vit seul pour prier.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000032' },
   ] },
   // Badens
   '11023': { L: [
     { y: 1149, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Badens. C\'est l\'une des plus anciennes traces du village trouvées à ce jour.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
-    { y: 1671, s: 0, titre: 'Une date sur une porte', recit: 'Une porte du château porte l\'année 1671. La famille Dupac est alors seigneur de Badens depuis plus d\'un siècle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1671, s: 0, titre: 'Une date sur une porte', recit: 'Une porte du château porte l\'année 1671. Deux tours carrées sont aussi toujours là. La famille Dupac garde Badens jusqu\'à la Révolution.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
     { y: 1793, s: 10, titre: 'Un château jamais fini', recit: 'Le seigneur a quitté la France pendant la Révolution. Son château, qu\'il venait de faire rebâtir, n\'est pas terminé. L\'État le prend et le vend.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
   ] },
   // Mirepeisset
@@ -522,7 +522,7 @@ export const REPERES = {
   // Ventenac-en-Minervois
   '11405': { L: [
     { y: 1681, s: 0, titre: 'Un pont pour les bateaux', recit: 'Pierre-Paul Riquet a fait passer le canal du Midi au-dessus d\'une petite rivière, le Répudre. Il meurt avant la fin. Les premières barques traversent le 23 mai.', src: 'Site du canal du Midi', url: 'https://www.canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/repudre-aqueduct' },
-    { y: 1966, s: 6, titre: 'Le village change de nom', recit: 'Il s\'appelait Ventenac-d\'Aude. Il devient Ventenac-en-Minervois. La même année, ses vignes sont rattachées au vin du Minervois.', src: 'Geneawiki, et Wikipédia pour les vignes', url: 'https://fr.geneawiki.com/wiki/11405_-_Ventenac-en-Minervois' },
+    { y: 1966, s: 6, titre: 'Le village change de nom', recit: 'Il s\'appelait Ventenac-d\'Aude. Il devient Ventenac-en-Minervois, du nom du pays qui l'entoure.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11405_-_Ventenac-en-Minervois' },
   ] },
   // Paraza
   '11273': { L: [
