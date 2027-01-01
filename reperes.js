@@ -15,7 +15,7 @@ export const REPERES = {
     { y: 1146, s: 0, titre: 'Le village prend son nom', recit: 'Né près d\'une abbaye fondée vers 800 sur la terre de Valséguier, le village prend le nom de « Monte-Oulieu », devenu Montolieu. Les textes consultés ne disent pas pourquoi.', src: 'Montolieu Village du livre, histoire du village', url: 'https://www.montolieu-livre.fr/en/?p=3585' },
     { y: 1734, s: 10, titre: 'La fabrique de draps devient royale', recit: 'Le 12 janvier, Louis XV fait de la fabrique une manufacture royale. L\'eau très pure de la Dure convient au travail de la laine. Les draps se vendent jusqu\'au Levant. En 1812, 257 ouvriers y travaillent.', src: 'Ministère de la Culture et Montolieu Village du livre', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000030' },
     { y: 1790, s: 10, titre: 'Les moines s\'en vont', recit: 'Le 25 mai, pendant la Révolution, les moines doivent quitter l\'abbaye autour de laquelle le village a grandi. Leur église sera démolie.', src: 'Montolieu Village du livre, histoire du village', url: 'https://www.montolieu-livre.fr/en/?p=3585' },
-    { y: 1939, s: 6, titre: 'Des réfugiés d\'Espagne à la manufacture', recit: 'Ils fuient la victoire de Franco. De février à septembre, environ 400 réfugiés sont logés dans l\'ancienne manufacture royale, devenue un camp.', src: 'Montolieu Village du livre, la manufacture royale', url: 'https://www.montolieu-livre.fr/en/?p=3590' },
+    { y: 1939, s: 6, titre: 'Des réfugiés d\'Espagne à la manufacture', recit: 'Des Espagnols fuient leur pays, où l\'armée de Franco gagne la guerre civile. De février à septembre, environ 400 d\'entre eux sont logés dans l\'ancienne manufacture royale, devenue un camp.', src: 'Montolieu Village du livre, la manufacture royale', url: 'https://www.montolieu-livre.fr/en/?p=3590' },
     { y: 1990, s: 5, titre: 'Le village du livre', recit: 'Michel Braibant, relieur à Carcassonne, veut garder vivants les métiers du livre. Il lance ici un village du livre. Un musée ouvre en 1991, et des libraires s\'installent.', src: 'Montolieu Village du livre, histoire de l\'association', url: 'https://montolieu-livre.fr/en/?p=4225' },
   ] },
   // Pezens
@@ -64,7 +64,7 @@ export const REPERES = {
   ] },
   // Caunes-Minervois
   '11081': { L: [
-    { y: 791, s: 0, titre: 'Le village est donné à l\'abbaye', recit: 'Le comte Milon donne Caunes à l\'abbaye et en fixe les limites. Elle en restera le seigneur pendant des siècles. Selon les sources, elle a été fondée vers 780 ou vers 791.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 791, s: 0, titre: 'Le village est donné à l\'abbaye', recit: 'Le comte Milon donne Caunes à l\'abbaye et en fixe les limites. Elle en restera le seigneur pendant des siècles. Selon les sources, l\'abbaye a été fondée vers 780 ou vers 791.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
     { y: 1687, s: 10, titre: 'Le marbre rouge part pour Versailles', recit: 'Louis XIV fait bâtir le Grand Trianon. Une carrière de Caunes donne le marbre rouge de ses colonnes. Un sculpteur génois avait relancé les carrières au début du siècle, et le canal du Midi facilite le voyage des blocs.', src: 'AudHerau et Grand Carcassonne Tourisme', url: 'https://www.audherau.fr/le-marbre-qui-voyagea-jusqua-versailles/' },
     { y: 1791, s: 10, titre: 'L\'abbaye est vendue', recit: 'La Révolution a supprimé les ordres religieux. Les bâtiments des moines sont vendus le 7 avril. L\'église, elle, reste à la commune.', src: 'Jean-Marie Borghino, d\'après le ministère de la Culture', url: 'https://jeanmarieborghino.fr/les-temoins-du-passe-labbaye-de-caunes-minervois/' },
   ] },
@@ -80,7 +80,7 @@ export const REPERES = {
     { y: 1210, s: 0, titre: 'Trois jours de siège', recit: 'Pendant la croisade contre les cathares, Simon de Montfort prend Bram en trois jours. Il fait crever les yeux d\'une centaine de prisonniers et les envoie à Cabaret, l\'actuel Lastours, pour effrayer ceux qui résistent encore.', src: 'Site de la ville de Bram', url: 'https://www.villedebram.fr/decouvrir-bram/decouvrir-notre-histoire/' },
     { y: 1632, s: 0, titre: 'Le roi passe à Bram', recit: 'Louis XIII passe au village le 20 octobre. Une pierre gravée dans le mur d\'une maison garde la date. Elle est protégée comme monument historique.', src: 'Ministère de la Culture, notice de l\'inscription', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102574' },
     { y: 1640, s: 0, titre: 'Les remparts tombent', recit: 'Le seigneur, Jean de Lordat, fait abattre les remparts pour bâtir son château en dehors de l\'enceinte. Le dessin rond du vieux village, lui, se voit toujours.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
-    { y: 1939, s: 6, titre: 'Un camp pour les réfugiés d\'Espagne', recit: 'Ils fuient la victoire de Franco. Le 16 février, les 2 500 premiers arrivent au camp, en lisière de Bram, sur la commune de Montréal. Le 22 mars, ils sont 17 000, derrière des barbelés.', src: 'Mémorial de la Retirada, ville de Bram', url: 'https://www.intramuros.org/bram/decouvrir/14739' },
+    { y: 1939, s: 6, titre: 'Un camp pour les réfugiés d\'Espagne', recit: 'Des Espagnols fuient leur pays, où l\'armée de Franco gagne la guerre civile. Le 16 février, les 2 500 premiers réfugiés arrivent au camp, en lisière de Bram, sur la commune de Montréal. Le 22 mars, ils sont 17 000, derrière des barbelés.', src: 'Mémorial de la Retirada, ville de Bram', url: 'https://www.intramuros.org/bram/decouvrir/14739' },
   ] },
   // Narbonne
   '11262': { L: [
@@ -93,7 +93,7 @@ export const REPERES = {
   '11069': { L: [
     { y: 1209, s: 0, titre: 'La Cité tombe', recit: 'Le vicomte Trencavel est accusé de protéger les cathares. La croisade assiège la Cité, qui se rend le 15 août. Simon de Montfort devient vicomte.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
     { y: 1247, s: 0, titre: 'Une ville neuve de l\'autre côté de l\'Aude', recit: 'En 1240, une révolte échoue et les faubourgs de la Cité sont rasés. Saint Louis permet ensuite aux habitants de bâtir une ville neuve sur l\'autre rive. C\'est la bastide, le centre d\'aujourd\'hui.', src: 'Office de tourisme de Carcassonne et Centre des monuments nationaux', url: 'https://www.tourisme-carcassonne.fr/en/discover/the-bastide-saint-louis/' },
-    { y: 1355, s: 0, titre: 'La ville basse brûle', recit: 'Pendant la guerre de Cent Ans, le Prince Noir arrive en novembre. Les habitants se réfugient dans la Cité. Ils offrent de l\'argent pour sauver la ville basse. Il refuse et la fait brûler.', src: 'Wikipédia en anglais, qui cite les historiens Sumption et Burne', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
+    { y: 1355, s: 0, titre: 'La ville basse brûle', recit: 'Pendant la guerre de Cent Ans, le Prince Noir arrive en novembre. Les habitants se réfugient dans la Cité. Ils offrent de l\'argent pour sauver la ville basse. Le prince refuse et la fait brûler.', src: 'Wikipédia en anglais, qui cite les historiens Sumption et Burne', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
     { y: 1659, s: 0, titre: 'La Cité ne garde plus la frontière', recit: 'Le traité des Pyrénées donne le Roussillon à la France. La frontière s\'éloigne, et la Cité ne sert plus. Ses remparts deviennent une réserve de pierres.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
     { y: 1696, s: 0, titre: 'Des draps royaux à la Trivalle', recit: 'Guillaume Castanier a acheté le lieu deux ans plus tôt. En octobre, sa fabrique de draps devient manufacture royale. Ses draps partent vers le Levant. La production s\'arrête en 1789, à cause des dettes.', src: 'La manufacture royale de Carcassonne, collection Duo, ministère de la Culture', url: 'https://carcassonne.fr/sites/default/files/fichierattache/duo_manufacture_royale_web.pdf' },
     { y: 1853, s: 10, titre: 'La Cité est sauvée', recit: 'Les remparts ont failli être démolis. Jean-Pierre Cros-Mayrevieille, d\'ici, et Prosper Mérimée les ont défendus. Viollet-le-Duc commence la restauration.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
@@ -110,7 +110,7 @@ export const REPERES = {
   // Limoux
   '11206': { L: [
     { y: 1317, s: 0, titre: 'Cathédrale pendant un an', recit: 'Le pape Jean XXII fait de l\'église Saint-Martin une cathédrale. Les religieuses de Prouille, à qui elle appartient, protestent. La décision est annulée en 1318.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102748' },
-    { y: 1355, s: 0, titre: 'Le Prince Noir détruit Limoux', recit: 'C\'est une ville riche. Après Carcassonne et Narbonne, l\'armée anglaise descend jusqu\'ici et la détruit, pendant la guerre de Cent Ans.', src: 'Wikipédia en anglais, qui cite les historiens Sumption et Madden', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
+    { y: 1355, s: 0, titre: 'Le Prince Noir détruit Limoux', recit: 'Limoux est une ville riche. Après Carcassonne et Narbonne, l\'armée anglaise descend jusqu\'ici et la détruit, pendant la guerre de Cent Ans.', src: 'Wikipédia en anglais, qui cite les historiens Sumption et Madden', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
     { y: 1891, s: 6, titre: 'L\'Aude déborde', recit: 'Le 25 octobre, la rivière envahit la ville. Un repère posé rue Blanquerie montre l\'eau environ 90 centimètres plus haut que lors de la crue de 1872.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624860/site' },
     { y: 2013, s: 5, titre: 'Le carnaval reconnu', recit: 'Le carnaval de Limoux entre au patrimoine immatériel national. Il dure environ trois mois, les fins de semaine, de janvier à mars.', src: 'Aude Tourisme, page de Limoux', url: 'https://audetourisme.com/en/aude-in-brief/upper-aude-valley/limoux' },
   ] },
@@ -136,7 +136,7 @@ export const REPERES = {
   ] },
   // Sigean
   '11379': { L: [
-    { y: 737, s: 0, titre: 'La bataille de la Berre', recit: 'Charles Martel assiège Narbonne. Une armée venue d\'Espagne arrive au secours de la ville. Il la bat près de la Berre, mais ne prend pas Narbonne. Le lieu exact est discuté.', src: 'Routes touristiques de France, la bataille de la Berre', url: 'https://www.routes-touristiques.com/actualite-touristique/histoire/la-bataille-de-la-berre-11.html' },
+    { y: 737, s: 0, titre: 'La bataille de la Berre', recit: 'Charles Martel assiège Narbonne. Une armée venue d\'Espagne arrive au secours de la ville. Charles Martel la bat près de la Berre, mais ne prend pas Narbonne. Le lieu exact est discuté.', src: 'Routes touristiques de France, la bataille de la Berre', url: 'https://www.routes-touristiques.com/actualite-touristique/histoire/la-bataille-de-la-berre-11.html' },
     { y: 1974, s: 6, titre: 'Des lions au bord des étangs', recit: 'Le 8 avril, la Réserve africaine ouvre au public. Le projet, accepté en 1972, devait aussi protéger ce coin de nature alors que la côte se bâtissait.', src: 'Réserve africaine de Sigean, son histoire', url: 'https://www.reserveafricainesigean.fr/en/history' },
   ] },
   // Trèbes
@@ -154,13 +154,13 @@ export const REPERES = {
   ] },
   // Leucate
   '11202': { L: [
-    { y: 1590, s: 0, titre: 'Françoise de Cezelly tient la place', recit: 'Son mari, gouverneur de Leucate, est prisonnier des Espagnols. Ils promettent de le libérer si elle livre la place. Elle refuse. Sa statue est sur la place de la République.', src: 'Office de tourisme de Leucate', url: 'https://en.tourisme-leucate.com/discover/leucate-in-the-mediterranean/leucate-a-whole-history/' },
+    { y: 1590, s: 0, titre: 'Françoise de Cezelly tient la place', recit: 'Le mari de Françoise de Cezelly, gouverneur de Leucate, est prisonnier des Espagnols. Ils promettent de le libérer si elle livre la place. Elle refuse. Sa statue est sur la place de la République.', src: 'Office de tourisme de Leucate', url: 'https://en.tourisme-leucate.com/discover/leucate-in-the-mediterranean/leucate-a-whole-history/' },
     { y: 1637, s: 0, titre: 'Les Espagnols sont repoussés', recit: 'Pendant la guerre entre la France et l\'Espagne, l\'armée espagnole assiège Leucate fin août. L\'armée française arrive et la bat à la fin de septembre.', src: 'Wikipédia en anglais, qui cite les Archives de l\'Aude', url: 'https://en.wikipedia.org/wiki/Siege_of_Leucate' },
     { y: 1659, s: 0, titre: 'Le château ne sert plus', recit: 'Le traité des Pyrénées donne le Roussillon à la France. La frontière s\'éloigne de Leucate. Louis XIV fait ensuite raser le château.', src: 'Office de tourisme de Leucate', url: 'https://en.tourisme-leucate.com/discover/leucate-in-the-mediterranean/leucate-a-whole-history/' },
   ] },
   // Fleury
   '11145': { L: [
-    { y: 1814, s: 10, titre: 'Fleury garde son nom', recit: 'La Révolution lui avait rendu son ancien nom, Pérignan. À partir de 1814, le village s\'appelle Fleury pour de bon.', src: 'Geneawiki, histoire administrative', url: 'https://fr.geneawiki.com/wiki/11145_-_Fleury' },
+    { y: 1814, s: 10, titre: 'Fleury garde son nom', recit: 'La Révolution avait rendu au village son ancien nom, Pérignan. À partir de 1814, le village s\'appelle Fleury pour de bon.', src: 'Geneawiki, histoire administrative', url: 'https://fr.geneawiki.com/wiki/11145_-_Fleury' },
   ] },
   // Cuxac-d'Aude
   '11116': { L: [
@@ -175,7 +175,7 @@ export const REPERES = {
   ] },
   // Quillan
   '11304': { L: [
-    { y: 1280, s: 0, titre: 'Un château au bord de l\'Aude', recit: 'Un texte cite le château de Quillan. La ville appartient aux archevêques de Narbonne. Ses ruines sont toujours là.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102873' },
+    { y: 1280, s: 0, titre: 'Un château au bord de l\'Aude', recit: 'Un texte cite le château de Quillan. La ville appartient aux archevêques de Narbonne. Les ruines du château sont toujours là.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102873' },
     { y: 1929, s: 6, titre: 'Chapeaux et rugby', recit: 'L\'usine de chapeaux Bourrel fait vivre la ville : 900 personnes y travaillent en 1930. Son patron préside aussi le club de rugby. Il recrute, et Quillan devient champion de France.', src: 'Ministère de la Culture, notice de l\'usine, et Grand Sud insolite', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001222' },
     { y: 1955, s: 6, titre: 'Après le chapeau, le Formica', recit: 'Le chapeau ne se vend plus, et l\'usine s\'arrête vers 1955. Formica reprend les lieux pour fabriquer des panneaux. Une autre source place son arrivée en 1952.', src: 'Ministère de la Culture, notice de l\'usine, et Grand Sud insolite', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001222' },
     { y: 2004, s: 5, titre: 'L\'usine Formica ferme', recit: 'La fermeture est annoncée le 5 décembre 2003. Elle touche 149 salariés. Les dernières machines partent le 30 juin 2004.', src: 'Grand Sud insolite', url: 'https://www.grandsudinsolite.fr/2314--.html' },
