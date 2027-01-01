@@ -314,6 +314,122 @@ export const REPERES = {
     { y: 1752, s: 10, titre: 'Un grand pont sur l\'Orbieu', recit: 'Les crues avaient emporté les ponts d\'avant. Trop cher pour les villages, celui-ci est payé par les États de Languedoc. Il a fallu six ans pour le bâtir.', src: 'Ministère de la Culture, notice du pont', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102843' },
     { y: 1999, s: 5, titre: 'L\'Orbieu entre dans le village', recit: 'Le 12 novembre, la rivière déborde. Avenue des Platanes, l\'eau arrive en haut d\'une porte. Un repère de crue en garde la trace.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/625006/site' },
   ] },
+  // Portel-des-Corbières
+  '11295': { L: [
+    { y: 990, s: 0, titre: 'Un village aujourd\'hui disparu', recit: 'Un texte cite les Ouviels, un village voisin. Il a disparu depuis, mais les ruines de son église, Notre-Dame des Oubiels, montrent encore où il se trouvait.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102864' },
+    { y: 1644, s: 0, titre: 'Une église dans le village', recit: 'L\'église Notre-Dame des Oubiels est loin des maisons. Vers 1644, pour plus de commodité, on en bâtit une nouvelle à Portel même. Elle garde le même nom.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102864' },
+    { y: 1974, s: 6, titre: 'Portel ajoute « des Corbières »', recit: 'Le village s\'appelait seulement Portel. Cette année-là, il prend le nom du massif qui l\'entoure.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11295_-_Portel-des-Corbi%C3%A8res' },
+  ] },
+  // Villasavary
+  '11418': { L: [
+    { y: 1588, s: 0, titre: 'La chapelle de Besplas est détruite', recit: 'Pendant les guerres de Religion, la chapelle Saint-Martin, au hameau de Besplas, est en partie détruite. Elle est restaurée au siècle suivant.', src: 'Ministère de la Culture, notice de la chapelle', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000019' },
+    { y: 1802, s: 10, titre: 'Besplas rejoint Villasavary', recit: 'La Révolution avait interdit la messe à Besplas en 1793. Quand le culte reprend, le hameau n\'a plus sa propre paroisse : il dépend de Villasavary.', src: 'Ministère de la Culture, notice de la chapelle', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000019' },
+  ] },
+  // Arzens
+  '11018': { L: [
+    { y: 1404, s: 0, titre: 'Un nouveau seigneur', recit: 'Arzens passe de la maison d\'Armagnac à la maison de Lévis, par un mariage. Les Lévis garderont le village presque trois cents ans.', src: 'Ministère de la Culture, et Société d\'études scientifiques de l\'Aude', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102541' },
+    { y: 1591, s: 0, titre: 'Le château brûle', recit: 'Le château d\'Arzens est incendié, à la fin des guerres de Religion. Il est réparé ensuite. La Révolution le prendra à son dernier seigneur.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Pépieux
+  '11280': { L: [
+    { y: 1211, s: 0, titre: 'Montfort prend Pépieux', recit: 'Pendant la croisade contre les cathares, Simon de Montfort s\'empare du village. Pépieux appartient ensuite au chapitre de Narbonne, c\'est-à-dire aux chanoines de la cathédrale.', src: 'Ministère de la Culture, notice de la chapelle du Plô', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102853' },
+    { y: 1355, s: 0, titre: 'Les Anglais brûlent le village', recit: 'Pendant la guerre de Cent Ans, l\'armée anglaise du Prince Noir ravage le pays. Pépieux est brûlé.', src: 'Ministère de la Culture, notice de la chapelle du Plô', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102853' },
+    { y: 1586, s: 0, titre: 'Pris et repris', recit: 'Pendant les guerres de Religion, le duc de Montmorency s\'empare de Pépieux. Le maréchal de Joyeuse, qui combat dans l\'autre camp, reprend le village.', src: 'Ministère de la Culture, notice de la chapelle du Plô', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102853' },
+  ] },
+  // Puichéric
+  '11301': { L: [
+    { y: 1063, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Puichéric. C\'est l\'une des plus anciennes traces du village trouvées à ce jour.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1209, s: 0, titre: 'Montfort donne le village', recit: 'Pendant la croisade contre les cathares, Simon de Montfort prend Puichéric. Il le donne à l\'un de ses compagnons, Lambert de Thury.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102868' },
+    { y: 1686, s: 0, titre: 'Les peintures sont cachées', recit: 'Les murs de l\'église portaient de grandes peintures du Moyen Âge, dont une descente de croix. D\'autres peintures les avaient déjà recouvertes. En 1686, on passe tout au blanc.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102869' },
+  ] },
+  // Fitou
+  '11144': { L: [
+    { y: 990, s: 0, titre: 'Fitou dans un testament', recit: 'La vicomtesse Adélaïde de Narbonne fait écrire ses dernières volontés. Elle laisse le domaine de Fitou à Ermengaud de Narbonne.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102688' },
+    { y: 1495, s: 0, titre: 'Des soldats au château', recit: 'La France et l\'Espagne sont en guerre, et la frontière est toute proche. Guillaume de Narbonne, seigneur de Fitou, installe des soldats dans le château.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102688' },
+    { y: 1637, s: 0, titre: 'Les Espagnols prennent le château', recit: 'L\'armée espagnole prend Fitou en allant assiéger Leucate. À la Révolution, le château est vendu. Il n\'en reste que des ruines.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1948, s: 6, titre: 'Le vin de Fitou est reconnu', recit: 'L\'État protège le nom « Fitou ». C\'est la plus ancienne appellation de vin rouge du Languedoc-Roussillon. Neuf communes ont le droit de l\'utiliser.', src: 'Institut national de l\'origine et de la qualité (INAO)', url: 'https://www.inao.gouv.fr/node/2219/printable/pdf' },
+  ] },
+  // Peyriac-de-Mer
+  '11285': { L: [
+    { y: 1080, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Peyriac, qui appartient à l\'archevêque de Narbonne. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1967, s: 6, titre: 'La fin du sel', recit: 'On récoltait le sel au bord de l\'étang depuis l\'Antiquité. En 1967, ce travail ne rapporte plus assez, et la récolte s\'arrête. On se promène aujourd\'hui sur des pontons, au milieu des anciens salins.', src: 'Préfecture de l\'Aude, et office de tourisme pour les pontons', url: 'https://www.aude.gouv.fr/contenu/telechargement/20280/138996/file/note_presentation_pprl_pdm_appro.pdf' },
+  ] },
+  // La Redorte
+  '11190': { L: [
+    { y: 1694, s: 0, titre: 'Vauban protège le canal', recit: 'Quand il pleut beaucoup, le canal du Midi peut déborder. Vauban fait bâtir un mur percé d\'arches, qui rejette l\'eau en trop dans l\'Argent-Double. Il est terminé vers 1694, et il est toujours là.', src: 'Grand Carcassonne Tourisme, et site du canal du Midi', url: 'https://rando-admin.grand-carcassonne-tourisme.fr/api/fr/touristiccontents/12415/epanchoir-de-largent-double.pdf' },
+    { y: 2018, s: 5, titre: 'L\'Argent-Double déborde', recit: 'Le 15 octobre, de grandes crues frappent l\'Aude. À La Redorte, une trace relevée près du pont du canal garde la hauteur atteinte par l\'Argent-Double.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/809628/site' },
+  ] },
+  // Couiza
+  '11103': { L: [
+    { y: 1518, s: 0, titre: 'Un mariage fait entrer les Joyeuse', recit: 'L\'héritière de la famille de Voisins épouse Jean de Joyeuse. Couiza passe ainsi à une famille qui deviendra l\'une des plus puissantes du royaume.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1540, s: 0, titre: 'Un château de la Renaissance', recit: 'Jean de Joyeuse fait bâtir un grand château près de l\'Aude, entre 1540 et 1550 environ. Trop près : les crues rendent vite les caves inhabitables.', src: 'Ministère de la Culture, et Société d\'études scientifiques de l\'Aude', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102662' },
+    { y: 1746, s: 10, titre: 'Le château est vendu', recit: 'Castanier d\'Auriac achète le château. À la Révolution, sa propriétaire quitte la France, et le château est vendu au profit de l\'État.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Saint-Martin-Lalande
+  '11356': { L: [
+    { y: 1197, s: 0, titre: 'L\'église est citée', recit: 'Un texte parle pour la première fois de l\'église Saint-Martin de la Lande. Elle est rebâtie au milieu du XIVe siècle.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11356_-_Saint-Martin-Lalande' },
+    { y: 1211, s: 0, titre: 'Une bataille tout près d\'ici', recit: 'Simon de Montfort est assiégé dans Castelnaudary. Le comte de Foix attaque les renforts en route près de Saint-Martin, mais il est battu. Il fait pourtant courir le bruit que Montfort est mort.', src: 'Cathar Castles, et Wikipédia en anglais', url: 'https://catharcastles.info/castelnaudary.php' },
+  ] },
+  // Peyriac-Minervois
+  '11286': { L: [
+    { y: 1079, s: 0, titre: 'Les moines ont la moitié du château', recit: 'La moitié du château de Peyriac est donnée à l\'abbaye de Saint-Pons-de-Thomières. Les moines la gardent jusqu\'à la Révolution.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1599, s: 0, titre: 'Des peintures au château', recit: 'Un château a été rebâti au XVIe siècle. À l\'intérieur, des peintures portent la date de 1599. Paul Tournal, de Narbonne, les décrit lors d\'une visite en 1844.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1978, s: 6, titre: 'Les carnets du tonnelier', recit: 'Louis Barthas, tonnelier à Peyriac, a raconté sa guerre de 14-18 dans 19 cahiers. Ils sont publiés en 1978, après sa mort. Le livre est lu aujourd\'hui jusqu\'aux États-Unis.', src: 'Éditions de l\'université Yale, et Wikipédia en anglais', url: 'https://yalebooks.yale.edu/?p=54995' },
+  ] },
+  // Azille
+  '11022': { L: [
+    { y: 1240, s: 0, titre: 'Trencavel prend le château', recit: 'Raymond Trencavel veut reprendre les terres que la croisade a enlevées à sa famille. Pendant sa révolte, il s\'empare du château d\'Azille.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1361, s: 0, titre: 'Un couvent à Azille', recit: 'Isabelle de Lévis fonde un couvent de Clarisses, des religieuses qui suivent sainte Claire. Il est prévu pour quatorze sœurs et une abbesse.', src: 'Ministère de la Culture, notice de la chapelle des Clarisses', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102546' },
+    { y: 1792, s: 10, titre: 'Le couvent est vendu', recit: 'La Révolution ferme les couvents. Les bâtiments des Clarisses, présentes depuis plus de quatre siècles, sont vendus.', src: 'Ministère de la Culture, notice de la chapelle des Clarisses', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102546' },
+  ] },
+  // Villeneuve-Minervois
+  '11433': { L: [
+    { y: 1890, s: 6, titre: 'Le dernier meunier', recit: 'Pierre Ourliac est le dernier à faire tourner le moulin à vent de Pech-Rouzaud. Il arrête en 1890.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11433_-_Villeneuve-Minervois' },
+    { y: 1894, s: 6, titre: 'Le village change de nom', recit: 'Il s\'appelait Villeneuve-les-Chanoines. La Révolution avait déjà essayé Villeneuve-Minervois. En 1894, ce nom revient pour de bon.', src: 'Geneawiki, et Wikipédia qui cite l\'EHESS', url: 'https://fr.geneawiki.com/wiki/11433_-_Villeneuve-Minervois' },
+  ] },
+  // Caux-et-Sauzens
+  '11084': { L: [
+    { y: 1292, s: 0, titre: 'Une famille pour cinq siècles', recit: 'La famille de Roger de Cahuzac devient seigneur de Caux. Elle garde cette terre jusqu\'en 1792, pendant cinq cents ans.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1790, s: 10, titre: 'Deux villages n\'en font qu\'un', recit: 'Au début de la Révolution, entre 1790 et 1794, la commune de Caux absorbe sa voisine, Sauzens. Chacune avait son église, et les deux existent encore.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11084_-_Caux-et-Sauzens' },
+  ] },
+  // Cavanac
+  '11085': { L: [
+    { y: 1272, s: 0, titre: 'Le roi prend le château', recit: 'Le château de Cavanac est cité en 1259. Treize ans plus tard, le roi le confisque. Il le cède ensuite à une autre famille.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1658, s: 0, titre: 'Le château est restauré', recit: 'Jean Sébastien de Siran, seigneur de Cavanac, fait de grands travaux. Le château avait une tour avec un pigeonnier, des écuries et une basse-cour.', src: 'Société d\'études scientifiques de l\'Aude, et ministère de la Culture', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1793, s: 10, titre: 'Le château est confisqué', recit: 'Pendant la Révolution, l\'État prend le château à son dernier seigneur, monsieur de Poulhariez, et le vend.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Chalabre
+  '11091': { L: [
+    { y: 1162, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Chalabre. C\'est l\'une des plus anciennes traces trouvées à ce jour. La famille de Bruyères le restaure au XVe siècle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1732, s: 10, titre: 'Un hôtel de ville tout neuf', recit: 'La ville finit de reconstruire sa mairie, au même endroit que l\'ancienne. Les travaux ont duré sept ans. La rampe de l\'escalier est protégée comme monument historique.', src: 'Ministère de la Culture, notice de l\'hôtel de ville', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102651' },
+    { y: 1776, s: 10, titre: 'Une halle pour le blé', recit: 'Chalabre bâtit une halle, où l\'on vend le blé à l\'abri.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11091_-_Chalabre' },
+  ] },
+  // Pomas
+  '11293': { L: [
+    { y: 1319, s: 0, titre: 'Un village fortifié', recit: 'Un texte cite la place forte de Pomas. Le château d\'aujourd\'hui est plus récent : il est refait au XVIe siècle, avec trois petites tours rondes aux angles.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102863' },
+    { y: 1589, s: 0, titre: 'Une trêve pour les paysans', recit: 'En pleine guerre de Religion, des députés se réunissent à Pomas le 22 décembre. Ils préparent la « trêve de labourage », pour que l\'on puisse travailler la terre.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102863' },
+  ] },
+  // Conilhac-Corbières
+  '11098': { L: [
+    { y: 1142, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Conilhac. Il n\'en reste rien. L\'ancienne porte fortifiée du village a été démolie au XVIIIe siècle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1987, s: 6, titre: 'Le jazz s\'installe au village', recit: 'Un festival de jazz naît à Conilhac. Depuis, le village reçoit des artistes connus, chaque fin de semaine de novembre.', src: 'Tourisme Occitanie', url: 'https://www.tourisme-occitanie.com/festival-jazz-conilhac/conilhac-corbieres/fmaocci' },
+  ] },
+  // Berriac
+  '11037': { L: [
+    { y: 1119, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Berriac. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1213, s: 0, titre: 'Montfort donne le village', recit: 'Pendant la croisade contre les cathares, Simon de Montfort donne Berriac à l\'abbaye de Lagrasse. Les moines en deviennent les seigneurs.', src: 'Société d\'études scientifiques de l\'Aude, et Wikipédia', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1576, s: 0, titre: 'Les moines vendent Berriac', recit: 'Après plus de trois siècles et demi, l\'abbaye de Lagrasse vend le village à un bourgeois de Carcassonne, le sieur Pelatier.', src: 'Société d\'études scientifiques de l\'Aude, et Wikipédia', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Villepinte
+  '11434': { L: [
+    { y: 1807, s: 10, titre: 'Un clocher pour l\'église', recit: 'L\'église Saint-Jean-Baptiste avait été bâtie hors des murs vers 1500. En 1807, elle reçoit un clocher et un porche.', src: 'Geneawiki, et ministère de la Culture', url: 'https://fr.geneawiki.com/wiki/11434_-_Villepinte' },
+    { y: 1966, s: 6, titre: 'La marine loin de la mer', recit: 'La marine nationale installe à La Lauzette un centre de transmissions. Ce centre assure les communications de la marine. Il y travaille encore une quarantaine de personnes en 2003.', src: 'Assemblée nationale, et La Dépêche, citée par Wikipédia, pour l\'année', url: 'https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QOSD104.pdf' },
+  ] },
+  // Labastide-d'Anjou
+  '11178': { L: [
+    { y: 1370, s: 0, titre: 'Un duc fonde le village', recit: 'Louis d\'Anjou, frère du roi Charles V, gouverne le Languedoc. Il crée ici une bastide, une ville neuve, qui porte encore son nom. Une autre source donne 1373.', src: 'Geneawiki, et Wikipédia pour 1373', url: 'https://fr.geneawiki.com/wiki/11178_-_Labastide-d%27Anjou' },
+    { y: 1889, s: 6, titre: 'Une nouvelle église', recit: 'Onze ans plus tôt, un terrain a été donné à condition d\'y bâtir l\'église du village. En 1889, Saint-Jean-Baptiste devient l\'église de la paroisse.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11178_-_Labastide-d%27Anjou' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
