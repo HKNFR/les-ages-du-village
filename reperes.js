@@ -11,6 +11,7 @@ export const REPERES = {
     { y: 1874, s: 10, titre: 'Des milliers de soldats au village', recit: 'Après la défaite de 1870, l\'armée s\'entraîne en grand. À l\'automne, environ 6 000 hommes viennent ici, dans un village d\'environ 500 habitants. La commune prête 85 hectares et réclame un pont : une crue de la Rougeanne avait emporté l\'ancien.', src: 'Bernard Faine, site de la commune', url: 'https://www.moussoulens.fr/camp/' },
   ], plus: {
     4: { recit: 'Des officiers allemands logent au château et chez l\'habitant. En août, des avions alliés bombardent les convois sur la route nationale. Des habitants s\'abritent sous la roche du Baux.', src: 'souvenirs d\'habitants recueillis en 2017, site de la commune', url: 'https://www.moussoulens.fr/ete-1944-souvenirs/' },
+    5: { recit: 'Au bord de la Rougeanne pousse un Zelkova, « l\'arbre de cent ans ». On raconte qu\'un soldat de Napoléon en a rapporté la graine de Russie. Rien ne le prouve.', src: 'Grand Carcassonne Tourisme', url: 'https://rando-admin.grand-carcassonne-tourisme.fr/api/fr/touristiccontents/474374/le-zelkova-de-moussoulens.pdf' },
   } },
   // Montolieu
   '11253': { L: [
