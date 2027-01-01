@@ -82,6 +82,151 @@ export const REPERES = {
     { y: 1640, s: 0, titre: 'Les remparts tombent', recit: 'Le seigneur, Jean de Lordat, fait abattre les remparts pour bâtir son château en dehors de l\'enceinte. Le dessin rond du vieux village, lui, se voit toujours.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
     { y: 1939, s: 6, titre: 'Un camp pour les réfugiés d\'Espagne', recit: 'Ils fuient la victoire de Franco. Le 16 février, les 2 500 premiers arrivent au camp, en lisière de Bram, sur la commune de Montréal. Le 22 mars, ils sont 17 000, derrière des barbelés.', src: 'Mémorial de la Retirada, ville de Bram', url: 'https://www.intramuros.org/bram/decouvrir/14739' },
   ] },
+  // Narbonne
+  '11262': { L: [
+    { y: 759, s: 0, titre: 'Pépin le Bref prend la ville', recit: 'Depuis 719, un gouverneur musulman tient Narbonne. Pépin le Bref, père de Charlemagne, prend la ville et rattache la région à son royaume.', src: 'Encyclopædia Universalis, et Routes touristiques de France pour l\'année', url: 'https://www.universalis.fr/encyclopedie/narbonne/' },
+    { y: 1355, s: 0, titre: 'Le Prince Noir pille la ville', recit: 'Pendant la guerre de Cent Ans, l\'armée anglaise arrive le 8 novembre et pille la ville. Mais la citadelle résiste et tire sur elle. Le 10, le Prince Noir repart vers l\'ouest.', src: 'Wikipédia en anglais, qui cite les historiens Burne, Sumption et Madden', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
+    { y: 1868, s: 6, titre: 'La ville sort de ses remparts', recit: 'Les murs étouffent la ville. Leur démolition commence et dure jusqu\'en 1884. Il en reste peu de chose : ils avaient été bâtis en partie avec des pierres romaines.', src: 'Wikipédia, et ministère de la Culture pour les pierres romaines', url: 'https://fr.wikipedia.org/wiki/Narbonne' },
+    { y: 1871, s: 6, titre: 'Une semaine de Commune', recit: 'Le 24 mars, des républicains prennent l\'hôtel de ville, en soutien à Paris. Une partie des soldats les rejoint. L\'armée met fin à la Commune le 31. Les 44 civils jugés à Rodez sont acquittés.', src: 'Wikipédia en anglais, qui cite l\'historien Marc César', url: 'https://en.wikipedia.org/wiki/Narbonne_Commune' },
+    { y: 1907, s: 6, titre: 'Le vin ne se vend plus', recit: 'Le 5 mai, 80 000 personnes au moins manifestent ici. Le maire, Ernest Ferroul, soutient les vignerons. Il est arrêté le 19 juin. La troupe tire sur la foule, et des habitants sont tués.', src: 'Wikipédia en anglais, qui cite Bon, 2010', url: 'https://en.wikipedia.org/wiki/Revolt_of_the_Languedoc_winegrowers' },
+  ] },
+  // Carcassonne
+  '11069': { L: [
+    { y: 1209, s: 0, titre: 'La Cité tombe', recit: 'Le vicomte Trencavel est accusé de protéger les cathares. La croisade assiège la Cité, qui se rend le 15 août. Simon de Montfort devient vicomte.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
+    { y: 1247, s: 0, titre: 'Une ville neuve de l\'autre côté de l\'Aude', recit: 'En 1240, une révolte échoue et les faubourgs de la Cité sont rasés. Saint Louis permet ensuite aux habitants de bâtir une ville neuve sur l\'autre rive. C\'est la bastide, le centre d\'aujourd\'hui.', src: 'Office de tourisme de Carcassonne et Centre des monuments nationaux', url: 'https://www.tourisme-carcassonne.fr/en/discover/the-bastide-saint-louis/' },
+    { y: 1355, s: 0, titre: 'La ville basse brûle', recit: 'Pendant la guerre de Cent Ans, le Prince Noir arrive en novembre. Les habitants se réfugient dans la Cité. Ils offrent de l\'argent pour sauver la ville basse. Il refuse et la fait brûler.', src: 'Wikipédia en anglais, qui cite les historiens Sumption et Burne', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
+    { y: 1659, s: 0, titre: 'La Cité ne garde plus la frontière', recit: 'Le traité des Pyrénées donne le Roussillon à la France. La frontière s\'éloigne, et la Cité ne sert plus. Ses remparts deviennent une réserve de pierres.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
+    { y: 1696, s: 0, titre: 'Des draps royaux à la Trivalle', recit: 'Guillaume Castanier a acheté le lieu deux ans plus tôt. En octobre, sa fabrique de draps devient manufacture royale. Ses draps partent vers le Levant. La production s\'arrête en 1789, à cause des dettes.', src: 'La manufacture royale de Carcassonne, collection Duo, ministère de la Culture', url: 'https://carcassonne.fr/sites/default/files/fichierattache/duo_manufacture_royale_web.pdf' },
+    { y: 1853, s: 10, titre: 'La Cité est sauvée', recit: 'Les remparts ont failli être démolis. Jean-Pierre Cros-Mayrevieille, d\'ici, et Prosper Mérimée les ont défendus. Viollet-le-Duc commence la restauration.', src: 'Centre des monuments nationaux', url: 'https://www.monuments-nationaux.fr/var/cmn_inter/storage/original/application/04c4ac49032d69b1d28487e75f935011.pdf' },
+    { y: 1997, s: 5, titre: 'La Cité au patrimoine mondial', recit: 'En décembre, l\'Unesco inscrit la ville fortifiée au patrimoine mondial, pour ses remparts et pour la restauration menée par Viollet-le-Duc.', src: 'Unesco, Centre du patrimoine mondial', url: 'https://whc.unesco.org/en/list/345' },
+  ] },
+  // Castelnaudary
+  '11076': { L: [
+    { y: 1211, s: 0, titre: 'Montfort assiégé dans la ville', recit: 'Pendant la croisade contre les cathares, le comte de Toulouse, Raymond VI, assiège Castelnaudary. Simon de Montfort s\'y est réfugié avec ses croisés.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11076_-_Castelnaudary' },
+    { y: 1355, s: 0, titre: 'Le Prince Noir brûle la ville', recit: 'Le 31 octobre, pendant la guerre de Cent Ans, l\'armée anglaise prend la ville. Ses murs de terre crue la protègent mal. L\'église Saint-Michel est reconstruite à la fin du siècle.', src: 'Conférence de L. Ariès, AVF Castelnaudary, et ministère de la Culture', url: 'https://avf.asso.fr/castelnaudary/wp-content/uploads/sites/224/2022/04/Conf.-L.Aries-12-04-22-.pdf' },
+    { y: 1632, s: 0, titre: 'Un duc contre le roi', recit: 'Le 1er septembre, le duc de Montmorency, révolté avec le frère du roi, est battu près de la ville par l\'armée de Louis XIII. Blessé et capturé, il est exécuté à Toulouse le 30 octobre.', src: 'Wikipédia en anglais, d\'après plusieurs historiens', url: 'https://en.wikipedia.org/wiki/Battle_of_Castelnaudary' },
+    { y: 1681, s: 10, titre: 'La fête sur le Grand Bassin', recit: 'En mai, les premières barques passent sur le canal. La ville avait payé pour qu\'il passe chez elle et pour avoir un grand port. Le commerce du blé l\'enrichit.', src: 'Canal du Midi, page de Castelnaudary', url: 'https://www.canal-du-midi.com/en/explore/stopover-towns/castelnaudary' },
+    { y: 1976, s: 6, titre: 'La Légion étrangère arrive', recit: 'La Légion doit quitter la Corse, où une partie des habitants ne veut plus d\'elle. Le 23 novembre, les premiers engagés s\'installent à la caserne Lapasset, au centre de la ville.', src: 'Foreign Legion Info, histoire de la Légion', url: 'https://foreignlegion.info/2013/10/12/1976-gile-corsica-castelnaudary/' },
+  ] },
+  // Limoux
+  '11206': { L: [
+    { y: 1317, s: 0, titre: 'Cathédrale pendant un an', recit: 'Le pape Jean XXII fait de l\'église Saint-Martin une cathédrale. Les religieuses de Prouille, à qui elle appartient, protestent. La décision est annulée en 1318.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102748' },
+    { y: 1355, s: 0, titre: 'Le Prince Noir détruit Limoux', recit: 'C\'est une ville riche. Après Carcassonne et Narbonne, l\'armée anglaise descend jusqu\'ici et la détruit, pendant la guerre de Cent Ans.', src: 'Wikipédia en anglais, qui cite les historiens Sumption et Madden', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
+    { y: 1891, s: 6, titre: 'L\'Aude déborde', recit: 'Le 25 octobre, la rivière envahit la ville. Un repère posé rue Blanquerie montre l\'eau environ 90 centimètres plus haut que lors de la crue de 1872.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624860/site' },
+    { y: 2013, s: 5, titre: 'Le carnaval reconnu', recit: 'Le carnaval de Limoux entre au patrimoine immatériel national. Il dure environ trois mois, les fins de semaine, de janvier à mars.', src: 'Aude Tourisme, page de Limoux', url: 'https://audetourisme.com/en/aude-in-brief/upper-aude-valley/limoux' },
+  ] },
+  // Lézignan-Corbières
+  '11203': { L: [
+    { y: 806, s: 0, titre: 'Charlemagne cite l\'église', recit: 'Le 5 avril, un acte de Charlemagne donne l\'église de Lézignan à l\'abbé de Lagrasse. Plus tard, les abbés s\'en servent pour réclamer toute la seigneurie, sans succès.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102743' },
+    { y: 1907, s: 6, titre: 'Les vignerons se rassemblent', recit: 'Le vin ne se vend plus. Le 28 avril, 20 000 à 25 000 personnes manifestent à Lézignan. C\'est quatre fois plus qu\'à Coursan, deux semaines avant.', src: 'Wikipédia en anglais, qui cite Bon, 2010', url: 'https://en.wikipedia.org/wiki/Revolt_of_the_Languedoc_winegrowers' },
+    { y: 1909, s: 6, titre: 'La première cave coopérative de l\'Aude', recit: 'Deux ans après la révolte, des vignerons s\'unissent pour faire et vendre leur vin ensemble. La façade de 1909 est toujours là, avec de grands foudres en chêne.', src: 'Guide Hachette des vins', url: 'https://www.hachette-vins.com/guide-vins/producteurs/9953/le-chai-des-vignerons-de-lezignan' },
+    { y: 1999, s: 5, titre: 'L\'eau dans la ville', recit: 'Le 12 novembre, après des pluies terribles, l\'eau envahit le centre. Lézignan est l\'une des villes les plus touchées de l\'Aude. Des repères de crue montrent encore sa hauteur.', src: 'Repères de crues et Public Sénat', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/625319/site' },
+  ] },
+  // Port-la-Nouvelle
+  '11266': { L: [
+    { y: 1844, s: 10, titre: 'La Nouvelle devient une commune', recit: 'Le 21 juillet, une décision du roi Louis-Philippe crée la commune de La Nouvelle, née autour du port, au bout du canal de la Robine.', src: 'Canal du Midi, et dossier du débat public sur le port', url: 'https://canal-du-midi.com/en/explore/along-the-waters/canal-de-jonction-canal-de-la-robine/port-la-nouvelle' },
+    { y: 1857, s: 6, titre: 'Le train remplace les barques', recit: 'La gare ouvre sur la ligne de Narbonne à Perpignan. Le canal perd ses marchandises. La Nouvelle se tourne aussi vers les bains de mer. Une autre source donne 1855.', src: 'Canal du Midi, et dossier du débat public sur le port', url: 'https://canal-du-midi.com/en/explore/along-the-waters/canal-de-jonction-canal-de-la-robine/port-la-nouvelle' },
+  ] },
+  // Coursan
+  '11106': { L: [
+    { y: 933, s: 0, titre: 'Coursan est cité', recit: 'Un texte parle du domaine de Coursan. C\'est la plus ancienne trace trouvée à ce jour. Un château fort est cité en 1195.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102665' },
+    { y: 1632, s: 0, titre: 'La grande crue', recit: 'Du 14 au 16 octobre, un orage fait déborder l\'Aude. Plus de 250 personnes meurent, dont des soldats et des gens qui accompagnent le roi Louis XIII.', src: 'Livret de la paroisse, sur l\'histoire de Coursan', url: 'https://www.aude.catholique.fr/paroisses/notre-dame-de-la-clape/coursan-livret.pdf' },
+    { y: 1706, s: 10, titre: 'Un pont sur l\'Aude', recit: 'Les crues emportaient les ponts de bois. En 1685, les États de Languedoc votent l\'argent d\'un vrai pont. Il ouvre vers 1706, après plus de vingt ans de travaux.', src: 'Livret de la paroisse, sur l\'histoire de Coursan', url: 'https://www.aude.catholique.fr/paroisses/notre-dame-de-la-clape/coursan-livret.pdf' },
+    { y: 1834, s: 10, titre: 'Des signaux sur le clocher', recit: 'Le conseil municipal accepte l\'installation d\'un télégraphe optique sur le clocher. Ses grands bras envoient des messages que l\'on lit de loin.', src: 'Livret de la paroisse, sur l\'histoire de Coursan', url: 'https://www.aude.catholique.fr/paroisses/notre-dame-de-la-clape/coursan-livret.pdf' },
+    { y: 1907, s: 6, titre: 'La révolte du vin passe par ici', recit: 'Le vin ne se vend plus. Le 14 avril, plus de 5 000 personnes manifestent à Coursan. Elles étaient environ 1 000 à Ouveillan, une semaine plus tôt.', src: 'Wikipédia en anglais, qui cite Bon, 2010', url: 'https://en.wikipedia.org/wiki/Revolt_of_the_Languedoc_winegrowers' },
+  ] },
+  // Sigean
+  '11379': { L: [
+    { y: 737, s: 0, titre: 'La bataille de la Berre', recit: 'Charles Martel assiège Narbonne. Une armée venue d\'Espagne arrive au secours de la ville. Il la bat près de la Berre, mais ne prend pas Narbonne. Le lieu exact est discuté.', src: 'Routes touristiques de France, la bataille de la Berre', url: 'https://www.routes-touristiques.com/actualite-touristique/histoire/la-bataille-de-la-berre-11.html' },
+    { y: 1974, s: 6, titre: 'Des lions au bord des étangs', recit: 'Le 8 avril, la Réserve africaine ouvre au public. Le projet, accepté en 1972, devait aussi protéger ce coin de nature alors que la côte se bâtissait.', src: 'Réserve africaine de Sigean, son histoire', url: 'https://www.reserveafricainesigean.fr/en/history' },
+  ] },
+  // Trèbes
+  '11397': { L: [
+    { y: 1215, s: 0, titre: 'L\'église est citée', recit: 'Un acte parle de l\'église de Trèbes pour la première fois. En 1253, un texte du pape la cite comme église de paroisse.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102911' },
+    { y: 1686, s: 0, titre: 'Vauban corrige le canal', recit: 'En visite, Vauban voit que les crues de l\'Orbiel peuvent boucher le canal. Il demande un pont pour le faire passer au-dessus. Le pont-canal est construit de 1688 à 1690.', src: 'Ministère de la Culture, et dossier de la ville de Trèbes', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102912' },
+    { y: 1810, s: 10, titre: 'Trèbes n\'est plus le grand port', recit: 'Jusque-là, le canal évitait Carcassonne, et Trèbes était le port principal du pays. Fin mai, le canal passe enfin par Carcassonne. Le commerce y part.', src: 'Ville de Trèbes, De port en port en Carcassès', url: 'https://ville-trebes.com/app/uploads/sites/12/2026/04/De-port-en-port-en-Carcasses.pdf' },
+    { y: 2018, s: 5, titre: 'L\'Aude monte de sept mètres', recit: 'Le 15 octobre, il tombe 350 mm de pluie en dix heures. Six personnes meurent à Trèbes. Depuis, 52 maisons ont été rachetées et rasées pour laisser de la place au fleuve.', src: 'Banque des Territoires', url: 'https://www.banquedesterritoires.fr/experience/trebes-donne-de-lespace-au-fleuve-et-davantage-de-securite-aux-habitants-11' },
+  ] },
+  // Gruissan
+  '11170': { L: [
+    { y: 1165, s: 0, titre: 'Le château est cité', recit: 'Un texte parle du château de Gruissan. Il appartient à l\'archevêque de Narbonne et surveille l\'arrivée par la mer. Les maisons se serrent en rond autour du rocher.', src: 'Ministère de la Culture et office de tourisme de Gruissan', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102701' },
+    { y: 1973, s: 6, titre: 'Un port neuf', recit: 'En décembre, on pose la première pierre de Port-Gruissan. L\'État aménage alors la côte du Languedoc pour y attirer les vacanciers.', src: 'Office de tourisme de Gruissan', url: 'https://www.gruissan-mediterranee.com/en/news-a/Port-Gruissan-celebrates-its-50th-anniversary/' },
+    { y: 1986, s: 6, titre: 'Les chalets au cinéma', recit: 'Le film « 37°2 le matin », de Jean-Jacques Beineix, rend célèbre la plage des Chalets. Ces maisons de bois sur pilotis étaient d\'abord des abris simples pour l\'été.', src: 'Tourisme Occitanie, page de Gruissan', url: 'https://www.tourisme-occitanie.com/fr/fiche/poi/gruissan-gruissan_TFOPOILAR0110000051/' },
+  ] },
+  // Leucate
+  '11202': { L: [
+    { y: 1590, s: 0, titre: 'Françoise de Cezelly tient la place', recit: 'Son mari, gouverneur de Leucate, est prisonnier des Espagnols. Ils promettent de le libérer si elle livre la place. Elle refuse. Sa statue est sur la place de la République.', src: 'Office de tourisme de Leucate', url: 'https://en.tourisme-leucate.com/discover/leucate-in-the-mediterranean/leucate-a-whole-history/' },
+    { y: 1637, s: 0, titre: 'Les Espagnols sont repoussés', recit: 'Pendant la guerre entre la France et l\'Espagne, l\'armée espagnole assiège Leucate fin août. L\'armée française arrive et la bat à la fin de septembre.', src: 'Wikipédia en anglais, qui cite les Archives de l\'Aude', url: 'https://en.wikipedia.org/wiki/Siege_of_Leucate' },
+    { y: 1659, s: 0, titre: 'Le château ne sert plus', recit: 'Le traité des Pyrénées donne le Roussillon à la France. La frontière s\'éloigne de Leucate. Louis XIV fait ensuite raser le château.', src: 'Office de tourisme de Leucate', url: 'https://en.tourisme-leucate.com/discover/leucate-in-the-mediterranean/leucate-a-whole-history/' },
+  ] },
+  // Fleury
+  '11145': { L: [
+    { y: 1736, s: 10, titre: 'Pérignan devient un duché', recit: 'Le village s\'appelle alors Pérignan. Il devient le duché de Fleury. Un château et sa chapelle se construisent entre 1735 et 1750. La chapelle est toujours là.', src: 'Wikipédia, et ministère de la Culture pour la chapelle', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102689' },
+    { y: 1814, s: 10, titre: 'Fleury garde son nom', recit: 'La Révolution lui avait rendu son ancien nom, Pérignan. À partir de 1814, le village s\'appelle Fleury pour de bon.', src: 'Geneawiki, histoire administrative', url: 'https://fr.geneawiki.com/wiki/11145_-_Fleury' },
+  ] },
+  // Cuxac-d'Aude
+  '11116': { L: [
+    { y: 993, s: 0, titre: 'L\'église est citée', recit: 'Un texte parle de l\'église Saint-Martin pour la première fois. En 1212, l\'archevêque de Narbonne la donne aux chanoines de sa cathédrale.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102668' },
+    { y: 1999, s: 5, titre: 'La digue cède', recit: 'Les 12 et 13 novembre, l\'Aude déborde et une digue se rompt. Cinq personnes meurent à Cuxac. L\'eau monte environ 2,50 mètres plus haut qu\'en 1996.', src: 'Public Sénat, et repères de crues', url: 'https://www.publicsenat.fr/actualites/societe/inondations-l-aude-deja-durement-touchee-il-y-a-a-peine-20-ans-134398' },
+  ] },
+  // Sallèles-d'Aude
+  '11369': { L: [
+    { y: 1787, s: 10, titre: 'Un canal vers Narbonne', recit: 'Après une dizaine d\'années de travaux, le canal de Jonction est terminé. Il passe par Sallèles et relie le canal du Midi à la Robine, qui va à Narbonne.', src: 'Canal du Midi, le canal de Jonction', url: 'https://www.canal-du-midi.com/en/explore/along-the-waters/canal-de-jonction-canal-de-la-robine/locks-canal-jonction' },
+    { y: 1907, s: 6, titre: 'Une première réunion', recit: 'Le vin ne se vend plus. Le 24 mars, les vignerons d\'Argeliers tiennent ici leur première réunion, devant 300 personnes. Deux mois après, ils sont plus de 200 000 à Carcassonne.', src: 'Wikipédia en anglais, qui cite Bon, 2010', url: 'https://en.wikipedia.org/wiki/Revolt_of_the_Languedoc_winegrowers' },
+    { y: 1976, s: 6, titre: 'Des potiers romains sous les champs', recit: 'Des tessons sortaient de terre pendant les labours. Les fouilles commencent et durent jusqu\'en 1997. On trouve 17 fours : ici, on fabriquait des amphores à vin. Un musée ouvre en 1992.', src: 'Narbo Via, dossier sur Amphoralis', url: 'https://arretetonchar.fr/wp-content/uploads/2024/10/NarboVia-11-Dossier-enseignant-Amphoralis.pdf' },
+  ] },
+  // Quillan
+  '11304': { L: [
+    { y: 1280, s: 0, titre: 'Un château au bord de l\'Aude', recit: 'Un texte cite le château de Quillan. La ville appartient aux archevêques de Narbonne. Ses ruines dominent encore la rivière.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102873' },
+    { y: 1929, s: 6, titre: 'Chapeaux et rugby', recit: 'L\'usine de chapeaux Bourrel fait vivre la ville : 900 personnes y travaillent en 1930. Son patron préside aussi le club de rugby. Il recrute, et Quillan devient champion de France.', src: 'Ministère de la Culture, notice de l\'usine, et Grand Sud insolite', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001222' },
+    { y: 1955, s: 6, titre: 'Après le chapeau, le Formica', recit: 'Le chapeau ne se vend plus, et l\'usine s\'arrête vers 1955. Formica reprend les lieux pour fabriquer des panneaux. Une autre source place son arrivée en 1952.', src: 'Ministère de la Culture, notice de l\'usine, et Grand Sud insolite', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001222' },
+    { y: 2004, s: 5, titre: 'L\'usine Formica ferme', recit: 'La fermeture est annoncée le 5 décembre 2003. Elle touche 149 salariés. Les dernières machines partent le 30 juin 2004.', src: 'Grand Sud insolite', url: 'https://www.grandsudinsolite.fr/2314--.html' },
+  ] },
+  // Pennautier
+  '11279': { L: [
+    { y: 1620, s: 0, titre: 'Un château pour un homme d\'argent', recit: 'La famille de Reich a acheté la terre en 1580. Elle gère l\'argent des États de Languedoc. Elle fait bâtir le château, agrandi ensuite.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102852' },
+    { y: 1789, s: 10, titre: 'La manufacture tient bon', recit: 'Une crise a ruiné beaucoup de fabricants de draps. La manufacture royale de Pennautier travaille encore, alors que celles de Cuxac et de Conques sont abandonnées.', src: 'La manufacture royale de Carcassonne, collection Duo, ministère de la Culture', url: 'https://carcassonne.fr/sites/default/files/fichierattache/duo_manufacture_royale_web.pdf' },
+  ] },
+  // Palaja
+  '11272': { L: [
+    { y: 917, s: 0, titre: 'Un autel est béni', recit: 'Une première église existe déjà : son autel est consacré cette année-là. Elle a disparu. L\'église actuelle date au plus tôt du XIVe siècle.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102846' },
+    { y: 1575, s: 0, titre: 'Les remparts sont rasés', recit: 'Pendant les guerres de Religion, les protestants prennent le village. Il est repris en 1575, et ses fortifications sont rasées.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102846' },
+  ] },
+  // Ouveillan
+  '11269': { L: [
+    { y: 1907, s: 6, titre: 'Les vignerons se réunissent', recit: 'Le vin ne se vend plus. Le 7 avril, environ 1 000 personnes se rassemblent à Ouveillan. Le mouvement grossit chaque dimanche.', src: 'Wikipédia en anglais, la révolte des vignerons', url: 'https://en.wikipedia.org/wiki/Revolt_of_the_Languedoc_winegrowers' },
+    { y: 1909, s: 6, titre: 'Le château du Terral est fini', recit: 'Il a fallu vingt ans pour bâtir ce grand château derrière une ancienne ferme. Dehors, il imite le XVIIe siècle. Dedans, le XVIIIe.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000027' },
+    { y: 1983, s: 6, titre: 'Fontcalvy est protégée', recit: 'Cette grande ferme fortifiée appartenait aux moines de Fontfroide, qui vivaient de leurs terres. Elle est en ruine. L\'État la classe monument historique le 9 décembre.', src: 'Ministère de la Culture, notice de Fontcalvy', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102845' },
+  ] },
+  // Vinassan
+  '11441': { L: [
+    { y: 899, s: 0, titre: 'Un roi cite l\'église', recit: 'Un acte du roi Charles le Simple parle de l\'église de Vinassan. Il est fait en faveur de l\'archevêque de Narbonne.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102928' },
+    { y: 1889, s: 6, titre: 'L\'église s\'agrandit', recit: 'On décide de restaurer et d\'agrandir l\'église, en gardant le chœur ancien. Le village comptait 519 habitants en 1881. Ils sont 717 en 1911.', src: 'Ministère de la Culture, notice de l\'église ; recensements', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102928' },
+  ] },
+  // Conques-sur-Orbiel
+  '11099': { L: [
+    { y: 1500, s: 0, titre: 'Les frères Saptes font du drap', recit: 'Vers 1500, ces drapiers achètent un moulin sur l\'Orbiel. Ils y réunissent tout le travail de la laine, du lavage au tissage. C\'est une première dans la région.', src: 'Ministère de la Culture, notice du château, et collection Duo', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102656' },
+    { y: 1779, s: 10, titre: 'La fabrique disparaît', recit: 'Le château des Saptes est vendu à un médecin de Carcassonne. Il fait raser presque tous les ateliers et met un jardin à la place. Le lieu devient une ferme.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102656' },
+    { y: 2018, s: 5, titre: 'L\'Orbiel déborde', recit: 'Le 15 octobre, des pluies très fortes tombent sur l\'Aude. L\'Orbiel sort de son lit. Un repère de crue au moulin des Saptes garde la trace de l\'eau.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/797612/site' },
+  ] },
+  // Montréal
+  '11254': { L: [
+    { y: 1207, s: 0, titre: 'Cathares et catholiques débattent', recit: 'Avant la croisade, on essaie encore de convaincre. Pendant plusieurs jours, le futur saint Dominique discute ici avec les cathares devant les habitants. Le débat se tient en 1206 ou 1207.', src: 'Encyclopædia Universalis', url: 'https://www.universalis.fr/encyclopedie/albigeois-reperes-chronologiques/' },
+    { y: 1318, s: 0, titre: 'Une église de chanoines', recit: 'L\'église Saint-Vincent devient collégiale : des chanoines y prient ensemble chaque jour. Le grand bâtiment que l\'on voit date du XIVe siècle.', src: 'Wikipédia, et ministère de la Culture pour le bâtiment', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102784' },
+    { y: 1355, s: 0, titre: 'Montréal brûle', recit: 'En novembre, pendant la guerre de Cent Ans, l\'armée du Prince Noir ravage le pays. Montréal est incendiée.', src: 'Wikipédia', url: 'https://fr.wikipedia.org/wiki/Montr%C3%A9al_(Aude)' },
+  ] },
+  // Argeliers
+  '11012': { L: [
+    { y: 1154, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château d\'Argeliers, donné à l\'abbaye de Quarante. Le mur très épais d\'une cour pourrait en être un reste.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102537' },
+    { y: 1907, s: 6, titre: 'La révolte part d\'ici', recit: 'Le vin ne se vend plus. Le 11 mars, Marcelin Albert et 87 vignerons d\'Argeliers partent pour Narbonne. Deux mois plus tard, plus de 200 000 personnes manifestent à Carcassonne.', src: 'Wikipédia, pages d\'Argeliers et de la révolte de 1907', url: 'https://fr.wikipedia.org/wiki/Argeliers' },
+  ] },
+  // Saint-Nazaire-d'Aude
+  '11360': { L: [
+    { y: 1257, s: 0, titre: 'Les moines achètent le village', recit: 'L\'abbaye de Fontfroide achète Saint-Nazaire. Saint Louis confirme la vente en juin. Les moines veulent aussi le bois du Somail, mais ne l\'obtiennent qu\'en 1539.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11360_-_Saint-Nazaire-d%27Aude' },
+    { y: 1681, s: 10, titre: 'Le canal passe au Somail', recit: 'Le canal est inauguré en mai. Le hameau du Somail devient une étape pour les voyageurs, avec son port, son auberge et sa chapelle.', src: 'Canal du Midi, Le Somail, et Geneawiki', url: 'https://canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/le-somail' },
+    { y: 1787, s: 10, titre: 'Jefferson s\'arrête à l\'auberge', recit: 'Le 15 mai, Thomas Jefferson voyage sur le canal et fait halte au Somail. Il deviendra président des États-Unis en 1801.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11360_-_Saint-Nazaire-d%27Aude' },
+    { y: 1857, s: 6, titre: 'Le train vide le port', recit: 'Le chemin de fer de Toulouse à Sète est ouvert. L\'année suivante, la barque des voyageurs s\'arrête. Le port du Somail perd son activité.', src: 'Canal du Midi, Le Somail', url: 'https://canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/le-somail' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
