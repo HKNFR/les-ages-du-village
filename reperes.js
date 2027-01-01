@@ -522,7 +522,7 @@ export const REPERES = {
   // Ventenac-en-Minervois
   '11405': { L: [
     { y: 1681, s: 0, titre: 'Un pont pour les bateaux', recit: 'Pierre-Paul Riquet a fait passer le canal du Midi au-dessus d\'une petite rivière, le Répudre. Il meurt avant la fin. Les premières barques traversent le 23 mai.', src: 'Site du canal du Midi', url: 'https://www.canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/repudre-aqueduct' },
-    { y: 1966, s: 6, titre: 'Le village change de nom', recit: 'Il s\'appelait Ventenac-d\'Aude. Il devient Ventenac-en-Minervois, du nom du pays qui l'entoure.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11405_-_Ventenac-en-Minervois' },
+    { y: 1966, s: 6, titre: 'Le village change de nom', recit: 'Il s\'appelait Ventenac-d\'Aude. Il devient Ventenac-en-Minervois, du nom du pays qui l\'entoure.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11405_-_Ventenac-en-Minervois' },
   ] },
   // Paraza
   '11273': { L: [
