@@ -3,7 +3,7 @@ import { creerGravure } from './gravure.js?v=12300555';
 import { preparerPhoto } from './photo.js?v=12300555';
 import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300555';
 import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300555';
-import { REPERES, decorDe, sommet } from './reperes.js?v=12300555';
+import { REPERES, decorDe, sommet } from './reperes.js?v=01011030';
 import { charger, phrase, ouvrirFiche } from './commune.js?v=12300555';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
@@ -38,8 +38,10 @@ function dessinerCarte() {
 }
 document.fonts.load('italic 600 20px "Cormorant Garamond"').catch(() => 0).then(dessinerCarte);
 
-let ici = null, fiche = null; const faits = () => {
-  if (repere) { $('faits').textContent = 'Source : '; if (repere.url) $('faits').append(Object.assign(document.createElement('a'), { href: repere.url, target: '_blank', rel: 'noopener', textContent: `${repere.src} ↗` })); else $('faits').append(repere.src); if (repere.imgs?.length) { const z = document.createElement('span'); z.className = 'vues'; for (const i of repere.imgs) { const l = Object.assign(document.createElement('a'), { href: `${BASE}/storage/v1/object/public/publies/${i}`, target: '_blank', rel: 'noopener' }), m = Object.assign(document.createElement('img'), { src: l.href, alt: 'Photo ou document sur cette date, à ouvrir en grand' }); m.onload = () => taille(); l.append(m); z.append(l); } $('faits').append(z); } }
+let ici = null, fiche = null; const repereVu = () => repere, plusIci = () => repere ? null : REPERES[ici?.[4]]?.plus?.[epoque]; // ce qui s'est passé ici à une date commune à tous
+const faits = () => {
+  const plus = plusIci();
+  if (repere || plus) { const repere = plus || repereVu(); $('faits').textContent = 'Source : '; if (!repere.imgs?.length) $('faits').prepend(Object.assign(document.createElement('span'), { className: 'lg', textContent: 'Image imaginée. ' })); if (repere.url) $('faits').append(Object.assign(document.createElement('a'), { href: repere.url, target: '_blank', rel: 'noopener', textContent: `${repere.src} ↗` })); else $('faits').append(repere.src); if (repere.imgs?.length) { const z = document.createElement('span'); z.className = 'vues'; for (const i of repere.imgs) { const l = Object.assign(document.createElement('a'), { href: `${BASE}/storage/v1/object/public/publies/${i}`, target: '_blank', rel: 'noopener' }), m = Object.assign(document.createElement('img'), { src: l.href, alt: 'Photo ou document sur cette date, à ouvrir en grand' }); m.onload = () => taille(); l.append(m); z.append(l); } $('faits').append(z); } }
   else $('faits').textContent = fiche && ORDRE.includes(epoque) ? phrase(fiche, epoque) : ''; $('fc-ouvrir').hidden = !fiche && !souvenirsV.length;
 }; $('fc-ouvrir').onclick = () => { if (!fiche && !souvenirsV.length) return; const v = ici; ouvrirFiche(v, fiche || { p: [] }); if (souvenirsV.length) { const h = document.createElement('h3'), d = document.createElement('div'); h.textContent = 'Les souvenirs des habitants'; d.className = 'souvenirs'; montrerPublies(souvenirsV, d); $('fc-corps').prepend(h, d); } if (connu(v[4])) chargerNoms(v[4]).then((P) => { if (ici !== v) return; const L = P.filter((x) => x[11] === v[4] || x[12] === v[4]), h = document.createElement('h3'), p = document.createElement('p'); h.textContent = 'Ses morts à la guerre'; p.textContent = compte(L, v[4], 'à la guerre'); $('fc-corps').lastElementChild.before(h, p); }).catch(() => {}); };
 let mode = 'france', intention = 0, epoque = 6, fige = matchMedia('(prefers-reduced-motion: reduce)').matches, soir = 14, filtre; const T = { value: 0 }, px = { x: 0, y: 0, u: 0, v: 0 };
@@ -72,7 +74,7 @@ function choisirEpoque(i, sec) { repere = null; epoque = i; clearTimeout(tombee)
   if (i === 11) tombee = setTimeout(() => decor.aller(12), 6000); // 1946 : la pierre, puis ceux qui se souviennent
   if (i === 4) tombee = setTimeout(() => { decor.aller(4); document.body.classList.add('nuit'); }, 8000); // 1944 : le jour, puis la nuit
   if (i === 2) { glas(); tombee = setTimeout(() => { decor.aller(2); $('recit').textContent = 'Les cheminées ne fument plus. Les hommes sont partis.'; }, 11000); } // 1914 : le départ, puis le village vidé
-  $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); marquer(); $('lire').hidden = !LUS[i]; $('lire').textContent = i === 5 ? 'Les autres guerres' : 'Lire les noms'; $('ph-ouvrir2').hidden = i !== 5; $('emmenes').hidden = i !== 4 || !connu(ici?.[4]); document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3 || i === 11))); faits(); regler(); taille(); }
+  $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = plusIci()?.recit || EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); marquer(); $('lire').hidden = !LUS[i]; $('lire').textContent = i === 5 ? 'Les autres guerres' : 'Lire les noms'; $('ph-ouvrir2').hidden = i !== 5; $('emmenes').hidden = i !== 4 || !connu(ici?.[4]); document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3 || i === 11))); faits(); regler(); taille(); }
 $('dateP').onclick = () => ouvrirDepot({ code: ici[4], commune: ici[0] }, 'date');
 const jour = (n, sec) => { epoque = n ? 7 : 6; decor.aller(epoque, sec); document.body.classList.toggle('nuit', !!n); nommerB($('bascule'), n ? 'Revenir au jour' : 'Faire tomber la nuit'); soir = 1e9; regler(); };
 $('bascule').onclick = () => jour(epoque === 6);
