@@ -86,7 +86,6 @@ export const REPERES = {
   '11262': { L: [
     { y: 759, s: 0, titre: 'Pépin le Bref prend la ville', recit: 'Depuis 719, un gouverneur musulman tient Narbonne. Pépin le Bref, père de Charlemagne, prend la ville et rattache la région à son royaume.', src: 'Encyclopædia Universalis, et Routes touristiques de France pour l\'année', url: 'https://www.universalis.fr/encyclopedie/narbonne/' },
     { y: 1355, s: 0, titre: 'Le Prince Noir pille la ville', recit: 'Pendant la guerre de Cent Ans, l\'armée anglaise arrive le 8 novembre et pille la ville. Mais la citadelle résiste et tire sur elle. Le 10, le Prince Noir repart vers l\'ouest.', src: 'Wikipédia en anglais, qui cite les historiens Burne, Sumption et Madden', url: 'https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1355' },
-    { y: 1868, s: 6, titre: 'La ville sort de ses remparts', recit: 'Les murs étouffent la ville. Leur démolition commence et dure jusqu\'en 1884. Il en reste peu de chose : ils avaient été bâtis en partie avec des pierres romaines.', src: 'Wikipédia, et ministère de la Culture pour les pierres romaines', url: 'https://fr.wikipedia.org/wiki/Narbonne' },
     { y: 1871, s: 6, titre: 'Une semaine de Commune', recit: 'Le 24 mars, des républicains prennent l\'hôtel de ville, en soutien à Paris. Une partie des soldats les rejoint. L\'armée met fin à la Commune le 31. Les 44 civils jugés à Rodez sont acquittés.', src: 'Wikipédia en anglais, qui cite l\'historien Marc César', url: 'https://en.wikipedia.org/wiki/Narbonne_Commune' },
     { y: 1907, s: 6, titre: 'Le vin ne se vend plus', recit: 'Le 5 mai, 80 000 personnes au moins manifestent ici. Le maire, Ernest Ferroul, soutient les vignerons. Il est arrêté le 19 juin. La troupe tire sur la foule, et des habitants sont tués.', src: 'Wikipédia en anglais, qui cite Bon, 2010', url: 'https://en.wikipedia.org/wiki/Revolt_of_the_Languedoc_winegrowers' },
   ] },
@@ -161,7 +160,6 @@ export const REPERES = {
   ] },
   // Fleury
   '11145': { L: [
-    { y: 1736, s: 10, titre: 'Pérignan devient un duché', recit: 'Le village s\'appelle alors Pérignan. Il devient le duché de Fleury. Un château et sa chapelle se construisent entre 1735 et 1750. La chapelle est toujours là.', src: 'Wikipédia, et ministère de la Culture pour la chapelle', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102689' },
     { y: 1814, s: 10, titre: 'Fleury garde son nom', recit: 'La Révolution lui avait rendu son ancien nom, Pérignan. À partir de 1814, le village s\'appelle Fleury pour de bon.', src: 'Geneawiki, histoire administrative', url: 'https://fr.geneawiki.com/wiki/11145_-_Fleury' },
   ] },
   // Cuxac-d'Aude
@@ -212,8 +210,6 @@ export const REPERES = {
   // Montréal
   '11254': { L: [
     { y: 1207, s: 0, titre: 'Cathares et catholiques débattent', recit: 'Avant la croisade, on essaie encore de convaincre. Pendant plusieurs jours, le futur saint Dominique discute ici avec les cathares. Le débat se tient en 1206 ou 1207.', src: 'Encyclopædia Universalis', url: 'https://www.universalis.fr/encyclopedie/albigeois-reperes-chronologiques/' },
-    { y: 1318, s: 0, titre: 'Une église de chanoines', recit: 'L\'église Saint-Vincent devient collégiale : des chanoines y prient ensemble chaque jour. Le grand bâtiment que l\'on voit date du XIVe siècle.', src: 'Wikipédia, et ministère de la Culture pour le bâtiment', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102784' },
-    { y: 1355, s: 0, titre: 'Montréal brûle', recit: 'En novembre, pendant la guerre de Cent Ans, l\'armée du Prince Noir ravage le pays. Montréal est incendiée.', src: 'Wikipédia', url: 'https://fr.wikipedia.org/wiki/Montr%C3%A9al_(Aude)' },
   ] },
   // Argeliers
   '11012': { L: [
