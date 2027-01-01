@@ -1,60 +1,49 @@
-// « On ouvre l'album » : une page de vieux papier couvre l'écran pendant le chargement, puis se déchire de haut en bas.
-// Script simple, lu avant app.js, pour que la page soit là tout de suite. app.js appelle ouvrirAlbum() quand le village est prêt.
+// « On ouvre l'album » : des nuages couvrent l'écran pendant le chargement, puis s'écartent depuis le milieu et découvrent le village.
+// Script simple, lu avant app.js, pour que les nuages soient là tout de suite. app.js appelle ouvrirAlbum() quand le village est prêt.
 (() => {
   const boite = document.getElementById('attente'), toile = document.createElement('canvas'), c = toile.getContext('2d');
-  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches, ne = performance.now();
-  let L, H, R, page, gauche, droite, bord, etat = 0; // etat : 0 attente, 1 déchirure, 2 fini
-  const feuille = (l, h, r = R) => { const t = document.createElement('canvas'); t.width = Math.ceil(l * r); t.height = Math.ceil(h * r); const x = t.getContext('2d'); x.scale(r, r); return [t, x]; };
-  const hasard = (g) => () => (g = (g * 16807) % 2147483647) / 2147483647;
-  const bruit = (g, pas) => { const a = hasard(g), V = Array.from({ length: 2000 }, a); return (y) => { const k = y / pas, i = Math.floor(k), f = k - i, s = f * f * (3 - 2 * f); return (V[i] + (V[i + 1] - V[i]) * s) * 2 - 1; }; };
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches, ne = performance.now(), DUREE = 2.8, N = 420;
+  let L, H, R, D, nuages = [], etat = 0; // etat : 0 attente, 1 les nuages s'écartent, 2 fini
+  const hasard = (g) => () => (g = (g * 16807) % 2147483647) / 2147483647, doux = (u) => { u = Math.max(0, Math.min(1, u)); return u * u * (3 - 2 * u); };
 
-  function dessiner() {
-    L = innerWidth; H = innerHeight; R = Math.min(devicePixelRatio || 1, 1.5); toile.width = Math.ceil(L * R); toile.height = Math.ceil(H * R);
-    let x; [page, x] = feuille(L, H); const a = hasard(7), m = Math.min(L, H);
-    x.fillStyle = '#f1e7d2'; x.fillRect(0, 0, L, H);
-    for (let i = 0; i < 26; i++) { const px = a() * L, py = a() * H, r = m * (0.12 + a() * 0.4), g = x.createRadialGradient(px, py, 0, px, py, r); g.addColorStop(0, i % 3 ? '#b98d4f12' : '#fffaf030'); g.addColorStop(1, i % 3 ? '#b98d4f00' : '#fffaf000'); x.fillStyle = g; x.fillRect(px - r, py - r, 2 * r, 2 * r); }
-    x.lineWidth = 0.6; for (let i = 0; i < L * H / 1500; i++) { const px = a() * L, py = a() * H, t = a() * 6.3; x.strokeStyle = a() < 0.5 ? '#7d5a3720' : '#ffffff50'; x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(t) * 7, py + Math.sin(t) * 7); x.stroke(); }
-    let g = x.createRadialGradient(L / 2, H / 2, m * 0.35, L / 2, H / 2, Math.hypot(L, H) * 0.56); g.addColorStop(0, '#8a5f2c00'); g.addColorStop(1, '#8a5f2c48'); x.fillStyle = g; x.fillRect(0, 0, L, H);
-    const pli = Math.min(90, L * 0.13); g = x.createLinearGradient(0, 0, pli, 0); g.addColorStop(0, '#3a2412a0'); g.addColorStop(0.25, '#3a241248'); g.addColorStop(1, '#3a241200'); x.fillStyle = g; x.fillRect(0, 0, pli, H); // le creux de la reliure
-    const e = Math.max(16, m * 0.045), d = Math.max(pli * 0.55, e); x.strokeStyle = '#7d5a37a0'; x.lineWidth = 1.5; x.strokeRect(d, e, L - d - e, H - 2 * e); x.lineWidth = 0.7; x.strokeRect(d + 6, e + 6, L - d - e - 12, H - 2 * e - 12);
-    const mx = (d + L - e) / 2, my = H / 2, f = '"Cormorant Garamond",Georgia,serif', libre = L - d - e - 48; let t = 68; x.textAlign = 'center'; x.fillStyle = '#33241a';
-    x.font = `700 ${t}px ${f}`; t = Math.min(t, t * libre / x.measureText('Les âges du village').width); x.font = `700 ${t}px ${f}`; x.fillText('Les âges du village', mx, my - 14);
-    x.strokeStyle = '#7d5a37'; x.lineWidth = 1; x.beginPath(); x.moveTo(mx - 80, my + 14); x.lineTo(mx - 12, my + 14); x.moveTo(mx + 12, my + 14); x.lineTo(mx + 80, my + 14); x.stroke(); x.save(); x.translate(mx, my + 14); x.rotate(Math.PI / 4); x.fillStyle = '#7d5a37'; x.fillRect(-4, -4, 8, 8); x.restore();
-    x.fillStyle = '#33241a'; x.font = `italic 600 25px ${f}`; x.fillText('On ouvre l\'album…', mx, my + 54);
-    peindre(0);
+  // Un nuage, peint comme à l'aérographe : de grosses masses douces, puis des bosses de plus en plus petites, chacune avec son ombre en bas à droite et sa lumière en haut à gauche
+  function coton(g) {
+    const a = hasard(g), t = document.createElement('canvas'); t.width = N; t.height = N * 0.7; const x = t.getContext('2d'), h = t.height;
+    const touche = (X, Y, r, coul, o) => { const k = x.createRadialGradient(X, Y, 0, X, Y, r); for (const [p, v] of [[0, 1], [0.35, 0.86], [0.65, 0.42], [0.85, 0.11], [1, 0]]) k.addColorStop(p, `rgba(${coul},${o * v})`); x.fillStyle = k; x.fillRect(X - r, Y - r, 2 * r, 2 * r); };
+    const M = Array.from({ length: 9 }, (_, i) => { const u = (i - 4) / 4.4, r = N * (0.1 + 0.085 * (1 - u * u) + a() * 0.035); return [N * (0.5 + u * 0.33), h * 0.66 - r * (0.45 + a() * 0.55), r]; });
+    for (const [X, Y, r] of M) touche(X, Y, r * 1.25, '222,214,200', 0.95); // la masse
+    for (const [n, e, o] of [[26, 0.62, 0.5], [60, 0.38, 0.42], [50, 0.24, 0.22]]) for (let i = 0; i < n; i++) { const [X, Y, r] = M[Math.floor(a() * 9)], an = a() * 6.283, d = Math.sqrt(a()) * r * 0.95, q = r * e * (0.7 + a() * 0.6), px = X + Math.cos(an) * d, py = Y + Math.sin(an) * d * 0.9, haut = doux((h * 0.72 - py) / (h * 0.5)); touche(px + q * 0.3, py + q * 0.42, q, '176,168,158', o * 0.5); touche(px - q * 0.1, py - q * 0.14, q * 0.95, '255,252,244', o * (0.5 + 0.9 * haut)); }
+    return t;
   }
-  function couper() { // les deux morceaux, avec le blanc du papier qui apparaît le long de la déchirure
-    const g = Date.now() % 9973 + 1, A = bruit(g, 150), B = bruit(g + 1, 34), C = bruit(g + 2, 8), D = bruit(g + 3, 2.5), E = bruit(g + 4, 21), F = bruit(g + 5, 5), am = Math.min(46, L * 0.07);
-    bord = (y) => L * (0.55 - 0.1 * y / H) + A(y) * am + B(y) * am * 0.3 + C(y) * 3.5 + D(y) * 1.3;
-    const levre = (y) => 7 + E(y) * 4 + F(y) * 2, mince = (y) => 2.5 + F(y + 900) * 1.5;
-    const morceau = (cote) => { const [t, x] = feuille(L, H), tracer = (f) => { x.beginPath(); x.moveTo(cote * L, 0); for (let y = 0; y <= H + 1; y++) x.lineTo(f(y), y); x.lineTo(cote * L, H + 1); x.closePath(); };
-      tracer(cote ? bord : (y) => bord(y) + levre(y)); x.fillStyle = '#fffaf0'; x.fill(); x.lineWidth = 0.8; x.strokeStyle = '#a5835a90'; x.stroke(); tracer(cote ? (y) => bord(y) + mince(y) : bord); x.clip(); x.drawImage(page, 0, 0, L, H); return t; };
-    gauche = morceau(0); droite = morceau(1);
+  let cotons;
+  function preparer() {
+    L = innerWidth; H = innerHeight; R = Math.min(1, 900 / Math.max(L, H)); toile.width = Math.ceil(L * R); toile.height = Math.ceil(H * R); D = Math.hypot(L, H) / 2; // flou par nature : peu de points suffisent
+    cotons ||= [11, 47, 83, 131].map(coton); const a = hasard(29), pas = Math.max(120, D / 5); nuages = [];
+    for (let y = -pas / 2; y < H + pas; y += pas * 0.62) for (let x = -pas / 2; x < L + pas; x += pas) { const px = x + (a() - 0.5) * pas, py = y + (a() - 0.5) * pas * 0.7; nuages.push({ x: px, y: py, d: Math.hypot(px - L / 2, py - H / 2) / D, a: Math.atan2(py - H / 2, px - L / 2) + (a() - 0.5) * 0.5, t: pas * (1.9 + a() * 1.3), i: Math.floor(a() * 4), m: a() < 0.5 ? -1 : 1, v: 0.8 + a() * 0.5 }); }
+    nuages.sort((p, q) => p.y - q.y); if (!etat) peindre(0, 0);
   }
-  let ombre; { let x; [ombre, x] = feuille(64, 1, 1); const g = x.createLinearGradient(0, 0, 64, 0); g.addColorStop(0, '#1d120a'); g.addColorStop(0.35, '#1d120a60'); g.addColorStop(1, '#1d120a00'); x.fillStyle = g; x.fillRect(0, 0, 64, 1); }
-  const doux = (u) => { u = Math.max(0, Math.min(1, u)); return u * u * (3 - 2 * u); };
-  const DUREE = 1.9;
-  function peindre(s) { // s : secondes depuis le début de la déchirure
-    c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, toile.width, toile.height); if (!s) { c.drawImage(page, 0, 0); return; }
-    const front = H * (0.4 * doux(s / 0.38) + 0.75 * doux((s - 0.46) / 0.5)), fuite = Math.max(0, (s - 0.86) / (DUREE - 0.86)), loin = fuite * fuite * (L * 0.72 + 90), pas = Math.max(2, Math.round(3 * R)); // deux coups de main, puis les morceaux s'écartent
-    for (let Y = 0; Y < toile.height; Y += pas) {
-      const y = Y / R, h = Math.min(pas, toile.height - Y), v = (front - y) / H; if (v <= 0) { c.globalAlpha = 1; c.drawImage(page, 0, Y, toile.width, toile.height - Y, 0, Y, toile.width, toile.height - Y); break; }
-      const k = L * 0.1 * Math.pow(v, 1.5) + loin * (1 + 0.35 * (1 - y / H)), ec = Math.round(k * R), b = bord(y) * R, la = 64 * R, o = Math.min(1, k / 26);
-      c.globalAlpha = 0.5 * o; c.drawImage(ombre, b - ec, Y, la, h); c.save(); c.translate(b + ec, 0); c.scale(-1, 1); c.drawImage(ombre, 0, Y, la, h); c.restore();
-      c.globalAlpha = 1; c.drawImage(gauche, 0, Y, toile.width, h, -ec, Y, toile.width, h); c.drawImage(droite, 0, Y, toile.width, h, ec, Y, toile.width, h);
-      c.globalAlpha = 0.2 * o; c.drawImage(ombre, b + ec + 4 * R, Y, la, h); c.save(); c.translate(b - ec, 0); c.scale(-1, 1); c.drawImage(ombre, 0, Y, la, h); c.restore(); // le papier se courbe près du bord
+  function peindre(s, flotte = s) { // s : secondes depuis le début de l'ouverture ; flotte : lente dérive pendant l'attente
+    c.setTransform(R, 0, 0, R, 0, 0); c.globalCompositeOperation = 'source-over'; c.globalAlpha = 1; c.clearRect(0, 0, L, H); c.fillStyle = '#d6cfc2'; c.fillRect(0, 0, L, H);
+    if (s > 0) { const r = D * 1.75 * Math.pow(s / DUREE, 1.25), g = c.createRadialGradient(L / 2, H / 2, 0, L / 2, H / 2, Math.max(1, r)); g.addColorStop(0, '#000'); g.addColorStop(0.45, '#000'); g.addColorStop(1, '#0000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = doux(s / 0.5); c.fillStyle = g; c.fillRect(0, 0, L, H); c.globalCompositeOperation = 'source-over'; }
+    for (const n of nuages) {
+      const u = Math.max(0, Math.min(1, (s - n.d * 1.05) / 1.7)), e = u * u * (2 - u), al = 1 - doux((u - 0.25) / 0.75); if (al <= 0.004) continue; // ceux du milieu partent les premiers
+      const k = e * D * 1.05 * n.v, t = n.t * (1 + e * 0.55), x = n.x + Math.cos(n.a) * k + Math.sin(flotte * 0.5 + n.x) * 7, y = n.y + Math.sin(n.a) * k * 0.85 + Math.cos(flotte * 0.4 + n.y) * 4;
+      c.globalAlpha = al; c.save(); c.translate(x, y); c.scale(n.m, 1); c.drawImage(cotons[n.i], -t / 2, -t * 0.35, t, t * 0.7); c.restore();
     }
     c.globalAlpha = 1;
   }
-  const finir = (suite) => { if (etat === 2) return; etat = 2; boite.remove(); removeEventListener('resize', dessiner); page = gauche = droite = null; suite?.(); };
-  if (!calme && c) { boite.append(toile); boite.classList.add('album'); addEventListener('resize', dessiner); dessiner(); document.fonts?.load('700 40px "Cormorant Garamond"').then(() => document.fonts.load('italic 600 25px "Cormorant Garamond"')).then(() => { if (!etat) dessiner(); }).catch(() => {}); }
+  const finir = (suite) => { if (etat === 2) return; etat = 2; boite.remove(); removeEventListener('resize', preparer); nuages = []; cotons = null; suite?.(); };
+  if (!calme && c) {
+    boite.prepend(toile); boite.classList.add('album'); addEventListener('resize', preparer); preparer();
+    const attendre = (n) => { if (etat) return; peindre(0, (n - ne) / 1000); requestAnimationFrame(attendre); }; requestAnimationFrame(attendre);
+  }
   window.ouvrirAlbum = (suite) => {
     if (calme || !c) { boite.style.opacity = 0; setTimeout(finir, 900, suite); return; } // animations réduites : simple fondu
-    setTimeout(() => { // on laisse au moins le temps de lire la page
-      removeEventListener('resize', dessiner); etat = 1; couper(); boite.classList.add('dechire'); let s = 0, avant = 0;
-      const pas = (n) => { if (etat === 2) return; if (avant) s += Math.min(0.05, (n - avant) / 1000); avant = n; if (s >= DUREE) return finir(suite); peindre(s || 0.001); requestAnimationFrame(pas); };
-      requestAnimationFrame(pas); setTimeout(finir, 6000, suite); // garde-fou : rien ne doit rester devant le site
+    setTimeout(() => { // on laisse au moins le temps de voir les nuages
+      const base = (performance.now() - ne) / 1000; etat = 1; boite.classList.add('ouvre'); let s = 0, avant = 0;
+      const pas = (n) => { if (etat === 2) return; if (avant) s += Math.min(0.05, (n - avant) / 1000); avant = n; if (s >= DUREE) return finir(suite); peindre(s, base + s); requestAnimationFrame(pas); };
+      requestAnimationFrame(pas); setTimeout(finir, 7000, suite); // garde-fou : rien ne doit rester devant le site
     }, Math.max(0, 900 - (performance.now() - ne)));
   };
-  window.__album = { peindre, couper, DUREE };
+  window.__album = { peindre, DUREE };
 })();

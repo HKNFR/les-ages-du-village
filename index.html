@@ -112,7 +112,7 @@ header,#forme,.bas,#carteS,.onglets,.onglets button,#nom,.acces>*,.regl button,.
 }
 @media(max-width:700px) and (orientation:portrait) and (max-height:680px){.acces>*{min-height:56px}#titre{top:12px}#forme{top:94px}.bas #recit{font-size:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-#attente{position:fixed;inset:0;z-index:9;display:grid;place-content:center;text-align:center;background:var(--papier);transition:opacity .8s;font:italic 600 25px var(--t)}#attente.album p{opacity:0}#attente canvas{position:absolute;inset:0;width:100%;height:100%}#attente.dechire{background:none;pointer-events:none}
+#attente{position:fixed;inset:0;z-index:9;display:grid;place-content:center;text-align:center;background:var(--papier);transition:opacity .8s;font:italic 600 25px var(--t)}#attente p{position:relative;transition:opacity .45s}#attente.ouvre p{opacity:0}#attente canvas{position:absolute;inset:0;width:100%;height:100%}#attente.ouvre{background:none;pointer-events:none}
 </style>
 </head>
 <body>
@@ -175,7 +175,7 @@ header,#forme,.bas,#carteS,.onglets,.onglets button,#nom,.acces>*,.regl button,.
   <h3>Vous êtes une mairie ?</h3><p>Une affiche avec un QR code peut mener vos habitants tout droit à la page de votre commune. <a href="affiche.html">Préparer l'affiche de ma commune</a></p></div></dialog>
 <div id="voile"></div>
 <div id="attente"><p>On ouvre l'album…</p></div>
-<script src="./album.js?v=01011415"></script>
-<script type="module" src="./app.js?v=01011415"></script>
+<script src="./album.js?v=01011430"></script>
+<script type="module" src="./app.js?v=01011430"></script>
 </body>
 </html>
