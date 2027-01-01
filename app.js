@@ -11,7 +11,7 @@ const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySe
   ['1914', 'Août, le départ', 'Le tocsin a sonné. Les hommes partent, le village les regarde s\'éloigner.'],
   ['1920', 'Le monument', 'Tout le village est là, autour de ses morts. On lit les noms, un par un.'],
   ['1944', 'L\'Occupation, avant le couvre-feu', 'La nuit tombe. Devant la boutique, on se presse. Une seule fenêtre restera allumée.'],
-  ['2026', 'Aujourd\'hui', 'Même colline, même rivière, même vent. À vous de raconter la suite.'],
+  [String(Math.max(2027, new Date().getFullYear())), 'Aujourd\'hui', 'Même colline, même rivière, même vent. À vous de raconter la suite.'],
 ];
 EPOQUES[11] = ['1946', 'Les noms ajoutés', 'La paix est revenue, avec de nouveaux noms à graver. Les chiens de guerre aussi sont là.'];
 EPOQUES[13] = ['1936', 'L\'été des congés payés', 'On danse, on se baigne, on veut croire que la guerre est finie pour toujours.'];
