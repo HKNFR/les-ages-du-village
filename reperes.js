@@ -1,7 +1,7 @@
 // Les dates propres à chaque village. y : année ; s : décor d'évocation ; src : d'où vient l'information.
-// sans : dates communes à tous que celles-ci remplacent. plus : ce qui s'est passé ici à une date commune à tous (clé : numéro de l'époque).
+// Un village qui a ses dates ne garde des dates communes que le mémorial (1920, 1946), aujourd'hui, et celles de plus. plus : ce qui s'est passé ici à une date commune à tous (clé : numéro de l'époque).
 export const REPERES = {
-  '11259': { sans: [0], L: [
+  '11259': { L: [
     { y: 934, s: 0, titre: 'Le village est en bas, au Baux', recit: 'Le premier village connu serait en bas, sous une immense voûte de roche, au-dessus de la Rougeanne. Le comte de Carcassonne donne ces terres et leur église à l\'abbaye de Montolieu.', src: 'Site de la commune, d\'après l\'archéologue Marie-Élise Gardel', url: 'https://www.moussoulens.fr/le-baux/' },
     { y: 1175, s: 0, titre: 'Le village monte sur la hauteur', recit: 'Roger, vicomte de Carcassonne, permet aux habitants de déplacer leur village sur une hauteur et d\'y bâtir une forteresse. Les textes consultés ne disent pas pourquoi. Sans doute pour mieux se protéger, mais cela reste à confirmer.', src: 'Site du château de Moussoulens', url: 'https://chateau-de-moussoulens.com/histoire/' },
     { y: 1355, s: 0, titre: 'Le Prince Noir brûle le château', recit: 'Début novembre, pendant la guerre de Cent Ans, l\'armée du Prince Noir marche vers Carcassonne. Selon le site du château, elle le pille et l\'incendie. Il sera reconstruit. Un document d\'époque reste à trouver.', src: 'Site du château de Moussoulens', url: 'https://chateau-de-moussoulens.com/histoire/' },

@@ -3,7 +3,7 @@ import { creerGravure } from './gravure.js?v=12300555';
 import { preparerPhoto } from './photo.js?v=12300555';
 import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300555';
 import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300555';
-import { REPERES, decorDe, sommet } from './reperes.js?v=01011030';
+import { REPERES, decorDe, sommet } from './reperes.js?v=01011040';
 import { charger, phrase, ouvrirFiche } from './commune.js?v=12300555';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
   ['1350', 'Le Moyen Âge, la nuit', 'Les portes vont fermer. Un cortège de torches passe le pont et remonte vers les remparts.'],
@@ -51,7 +51,7 @@ addEventListener('pointermove', (e) => { px.x = e.clientX / innerWidth * 2 - 1; 
 let tombee = 0, repere = null, frise = [], proposees = [], souvenirsV = [];
 // La frise : les dates communes à tous, celles du village, et celles proposées par les habitants puis relues
 function tracer() {
-  const R0 = REPERES[ici?.[4]], communes = ORDRE.filter((n) => !R0?.sans.includes(n)).map((n) => ({ y: +EPOQUES[n][0], e: n })), S = [...communes, ...(R0?.L || []), ...proposees], m = sommet(fiche, S.map((x) => x.y)); if (m) S.push(m);
+  const R0 = REPERES[ici?.[4]], communes = ORDRE.filter((n) => !R0 || LUS[n] || R0.plus?.[n]).map((n) => ({ y: +EPOQUES[n][0], e: n })), S = [...communes, ...(R0?.L || []), ...proposees], m = sommet(fiche, S.map((x) => x.y)); if (m) S.push(m);
   frise = S.sort((p, q) => p.y - q.y); $('dates').replaceChildren(...frise.map((x, k) => { const b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.textContent = x.y; b.style.left = `${100 * k / (frise.length - 1)}%`; if (x.e == null) { b.className = 'propre'; b.title = x.titre; } b.onclick = () => aller(x); return b; })); $('curseur').max = frise.length - 1; marquer();
 }
 // La barre du temps : une seule date affichée, on fait glisser le bouton pour en changer
