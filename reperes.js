@@ -1158,6 +1158,129 @@ export const REPERES = {
     { y: 1310, s: 0, titre: 'Le roi confie Airoux', recit: 'Airoux appartient au roi. Il en confie la seigneurie à la famille des Fontaines.', src: 'Ministère de la Culture, notice PA00102508', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102508' },
     { y: 1762, s: 10, titre: 'Le moulin des Pontnau', recit: 'Le meunier Pontnau fait construire un moulin à vent à Airoux. Il tournera jusqu\'en 1914.', src: 'Couleur Lauragais, sur la route des moulins à vent', url: 'https://couleur-lauragais.fr/pages/journaux/2012/cl141/balade.html' },
   ] },
+  // Cascastel-des-Corbières
+  '11071': { L: [
+    { y: 861, s: 0, titre: 'Cascastel apparaît', recit: 'Un acte du roi Charles le Chauve cite Cascastel. C\'est la plus ancienne trace écrite du village.', src: 'Site du château de Cascastel', url: 'https://cascastelchateau.fr/patrimoine/' },
+    { y: 1349, s: 0, titre: 'Après la peste', recit: 'La peste et le mauvais temps ont frappé Cascastel. Le 3 juin, l\'abbé de Lagrasse baisse l\'impôt que les habitants lui doivent sur les olives.', src: 'Site du château de Cascastel', url: 'https://cascastelchateau.fr/patrimoine/' },
+    { y: 1779, s: 10, titre: 'Des mines et des forges', recit: 'Joseph Gaspard Pailhoux, seigneur de Cascastel, obtient le droit d\'exploiter les mines des Corbières. On y travaille le fer.', src: 'Site du château de Cascastel', url: 'https://cascastelchateau.fr/patrimoine/' },
+    { y: 1891, s: 6, titre: 'Villeneuve s\'en va', recit: 'En décembre, une loi sépare Villeneuve-les-Corbières de Cascastel. Il y a maintenant deux communes.', src: 'Site du château de Cascastel', url: 'https://cascastelchateau.fr/patrimoine/' },
+  ] },
+  // Saint-Martin-le-Vieil
+  '11357': { L: [
+    { y: 1170, s: 0, titre: 'L\'abbaye de Villelongue', recit: 'Des moines commencent à bâtir l\'abbaye de Villelongue, dans la vallée du Vernassonne, près de Saint-Martin-le-Vieil.', src: 'Abbaye de Villelongue (en anglais)', url: 'http://abbaye-de-villelongue.com/en/history-abbaye-villelongue.php' },
+    { y: 1180, s: 0, titre: 'Le château de Saint-Martin', recit: 'Un texte cite le château. Il en reste un donjon carré de 17 mètres et une tour ronde, bâtis un peu plus tard.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1791, s: 10, titre: 'L\'abbaye est vendue', recit: 'Pendant la Révolution, l\'abbaye de Villelongue et ses terres sont vendues. Il n\'y restait que trois moines.', src: 'Abbaye de Villelongue (en anglais)', url: 'http://abbaye-de-villelongue.com/en/history-abbaye-villelongue.php' },
+    { y: 1963, s: 6, titre: 'Un médecin sauve l\'abbaye', recit: 'Le docteur André Eloffe achète l\'abbaye de Villelongue et commence à protéger ses bâtiments.', src: 'Abbaye de Villelongue (en anglais)', url: 'http://abbaye-de-villelongue.com/en/history-abbaye-villelongue.php' },
+  ] },
+  // Payra-sur-l'Hers
+  '11275': { L: [
+    { y: 1119, s: 0, titre: 'L\'église de l\'abbaye', recit: 'L\'église de Payra appartient à l\'abbaye d\'Alet.', src: 'Ministère de la Culture, notice PA00102851', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102851' },
+    { y: 1584, s: 0, titre: 'Un ami du futur roi', recit: 'Jacques de Marion, seigneur de Payra, gouverne la ville de Montréal pour Henri de Navarre, le futur Henri IV. Devenu roi, celui-ci lui écrira pour le remercier.', src: 'Mon village Payra, la seigneurie', url: 'https://payra-monvillage.fr/index.php/la-seigneurie-de-payra-sur-lhers/' },
+    { y: 1933, s: 6, titre: 'Le village change de nom', recit: 'Au printemps, la commune de Payra prend le nom de Payra-sur-l\'Hers.', src: 'Mon village Payra, la seigneurie', url: 'https://payra-monvillage.fr/index.php/la-seigneurie-de-payra-sur-lhers/' },
+  ] },
+  // Castelreng
+  '11078': { L: [
+    { y: 1088, s: 0, titre: 'Une église consacrée', recit: 'L\'évêque de Narbonne, Dalmace, vient consacrer l\'église de Castelreng. Il en reste un mur, qui porte le clocher, et un grand porche.', src: 'Ministère de la Culture, notice PA00102636', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102636' },
+    { y: 1119, s: 0, titre: 'Un village fortifié', recit: 'Un texte parle pour la première fois des défenses de Castelreng. Une porte fortifiée, construite plus tard, est toujours debout.', src: 'Christine Belcikowski, visite à Castelreng', url: 'http://belcikowski.org/publications/?p=6481' },
+    { y: 1833, s: 10, titre: 'Les vieux murs remontés', recit: 'Les murs de l\'ancienne église de Castelreng s\'affaissent. On les remonte.', src: 'Christine Belcikowski, visite à Castelreng', url: 'http://belcikowski.org/publications/?p=6481' },
+  ] },
+  // Mireval-Lauragais
+  '11234': { L: [
+    { y: 1318, s: 0, titre: 'Un nouvel évêché', recit: 'La paroisse de Mireval passe sous l\'autorité du nouvel évêque de Saint-Papoul.', src: 'Ministère de la Culture, notice PA00102729', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102729' },
+    { y: 1823, s: 10, titre: 'Le moulin de Saint-Jean', recit: 'On construit à Mireval le moulin à vent de Saint-Jean. Ses ailes et son toit en bois ont été refaits dans les années 1970.', src: 'Commune de Mireval-Lauragais', url: 'https://mireval-lauragais.fr/decouvrir/situation/' },
+    { y: 1837, s: 10, titre: 'De gros travaux à l\'église', recit: 'L\'église de Mireval est largement réparée. Sa porte d\'entrée, à l\'ouest, n\'a pas été touchée.', src: 'Ministère de la Culture, notice PA00102729', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102729' },
+  ] },
+  // Lacombe
+  '11182': { L: [
+    { y: 1850, s: 10, titre: 'Lacombe devient une commune', recit: 'Lacombe, dans la Montagne Noire, devient une commune à part entière.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1944, s: 6, titre: 'L\'attaque du maquis', recit: 'Le 20 juillet, l\'armée allemande attaque les résistants de la Montagne Noire. Une partie des troupes serait passée par Lacombe pour atteindre leur camp de La Galaube.', src: 'Lauragais Patrimoine, le maquis de la Montagne Noire', url: 'http://www.lauragais-patrimoine.fr/HISTOIRE/LE_MAQUIS_DE_LA_MONTAGNE_NOIRE/MAQUIS01.html' },
+  ] },
+  // La Pomarède
+  '11292': { L: [
+    { y: 1211, s: 0, titre: 'Ils s\'échappent dans la nuit', recit: 'Simon de Montfort, chef de la croisade contre les cathares, assiège le château de La Pomarède. Les défenseurs s\'enfuient de nuit avant sa chute.', src: 'Commune de La Pomarède', url: 'https://www.la-pomarede.fr/histoire-jusqu-en-1950' },
+    { y: 1316, s: 0, titre: 'Un pape passe deux nuits', recit: 'D\'après l\'histoire du village, le pape Jean XXII dort deux nuits à La Pomarède. Une tour du château porte son nom.', src: 'Commune de La Pomarède', url: 'https://www.la-pomarede.fr/histoire-jusqu-en-1950' },
+    { y: 1950, s: 6, titre: 'Le château devient communal', recit: 'Madame de Brignac, la dernière châtelaine, vend le château à la commune de La Pomarède.', src: 'Commune de La Pomarède', url: 'https://www.la-pomarede.fr/histoire-jusqu-en-1950' },
+  ] },
+  // Cabrespine
+  '11056': { L: [
+    { y: 1215, s: 0, titre: 'Un château sur son rocher', recit: 'Un texte cite le château de Cabrespine. Le village appartient à l\'abbaye de Lagrasse, jusqu\'à la Révolution.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1636, s: 0, titre: 'Deux croix sculptées', recit: 'Cette date est gravée sur deux croix de pierre de Cabrespine. Depuis 1980, elles sont à l\'abri dans l\'église.', src: 'Ministère de la Culture, notice PA00102578', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102578' },
+    { y: 1968, s: 6, titre: 'Le gouffre géant', recit: 'Pendant l\'été, les spéléologues Jean Guiraud et Gérard Brat franchissent une rivière souterraine et découvrent l\'immense salle du gouffre de Cabrespine.', src: 'Gouffre géant de Cabrespine, dossier de presse', url: 'https://www.gouffre-de-cabrespine.com/wp-content/uploads/2022/04/DP-Gouffre-Geant-de-Cabrespine-2022-V2.pdf' },
+    { y: 1988, s: 6, titre: 'Le gouffre ouvre ses portes', recit: 'Après un an de travaux, le public peut enfin visiter le gouffre de Cabrespine.', src: 'Gouffre géant de Cabrespine, dossier de presse', url: 'https://www.gouffre-de-cabrespine.com/wp-content/uploads/2022/04/DP-Gouffre-Geant-de-Cabrespine-2022-V2.pdf' },
+  ] },
+  // Laurac
+  '11196': { L: [
+    { y: 1070, s: 0, titre: 'Le château de Laurac', recit: 'Un texte cite le château de Laurac. Le village donnera son nom à toute une région : le Lauragais.', src: 'Commune de Laurac', url: 'https://laurac-le-grand.fr/la-commune/histoire/' },
+    { y: 1200, s: 0, titre: 'La maison de Blanche', recit: 'Vers cette date, Blanche de Laurac, devenue veuve, entre chez les cathares avec sa plus jeune fille. Elle dirige une maison de femmes à Laurac.', src: 'Catharisme.eu, page sur Laurac', url: 'https://www.catharisme.eu/decouverte/tourisme-culturel/laurac/' },
+    { y: 1221, s: 0, titre: 'Les habitants se révoltent', recit: 'Hugues de Lacy avait reçu Laurac de Simon de Montfort, chef de la croisade. Les habitants se soulèvent et il doit s\'enfuir.', src: 'Commune de Laurac', url: 'https://laurac-le-grand.fr/la-commune/histoire/' },
+    { y: 1555, s: 0, titre: 'Une date sur le clocher', recit: 'Cette année est inscrite sur la tour du clocher de Laurac.', src: 'Commune de Laurac', url: 'https://laurac-le-grand.fr/la-commune/histoire/' },
+  ] },
+  // Val de Lambronne
+  '11080': { L: [
+    { y: 1973, s: 6, titre: 'Le château de Caudeval', recit: 'Le château de Caudeval est protégé pour ses façades, son escalier et ses décors en plâtre. Ses parties les plus anciennes ont environ 800 ans.', src: 'Ministère de la Culture, notice PA00102637', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102637' },
+    { y: 2016, s: 5, titre: 'Deux villages réunis', recit: 'Le 1er janvier, Caudeval et Gueytes-et-Labastide forment une seule commune : Val de Lambronne.', src: 'Geneawiki, page sur Caudeval', url: 'https://fr.geneawiki.com/index.php?title=11_-_Caudeval' },
+  ] },
+  // Montclar
+  '11242': { L: [
+    { y: 1212, s: 0, titre: 'Un nouveau seigneur', recit: 'Simon de Montfort, chef de la croisade contre les cathares, donne Montclar à un de ses lieutenants, Philippe de Golan.', src: 'Montolieu, village du livre, page sur Montclar', url: 'http://www.montolieu-village.com/_autour_de_montolieu/les_circulades/montclar/_montclar.html' },
+    { y: 1265, s: 0, titre: 'Un château disparu', recit: 'Un texte cite le château de Montclar. Il n\'en reste aucune trace aujourd\'hui.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+  ] },
+  // Saint-Polycarpe
+  '11364': { L: [
+    { y: 780, s: 0, titre: 'Une abbaye dans la vallée', recit: 'Vers cette date, Attala fonde l\'abbaye de Saint-Polycarpe et en devient le premier abbé. Certains placent sa fondation en 811.', src: 'Ministère de la Culture, notice PA00102894', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102894' },
+    { y: 1324, s: 0, titre: 'Un château disparu', recit: 'Un texte cite un château à Saint-Polycarpe. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1771, s: 10, titre: 'L\'abbaye est supprimée', recit: 'L\'abbaye de Saint-Polycarpe ferme, après des années de conflits religieux. Ses revenus vont à l\'école des prêtres de Narbonne.', src: 'Christine Belcikowski, visite à l\'abbaye de Saint-Polycarpe', url: 'http://belcikowski.org/publications/?p=5041' },
+  ] },
+  // Belvis
+  '11036': { L: [
+    { y: 1276, s: 0, titre: 'Belvis en héritage', recit: 'La famille d\'Aniort partage ses terres. Pierre Roger d\'Aniort reçoit Belvis et son château, bâti sur un rocher.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1642, s: 0, titre: 'Des cloches datées', recit: 'Cette année est inscrite sur les cloches de l\'église de Belvis.', src: 'Commune de Belvis', url: 'https://www.belvis.fr/presentation-de-belvis-11' },
+    { y: 1989, s: 6, titre: 'La grotte de la Cauna', recit: 'La grotte de la Cauna, à Belvis, est protégée. Des chasseurs de la Préhistoire y ont vécu il y a plus de 30 000 ans.', src: 'Ministère de la Culture, notice PA00102929', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102929' },
+  ] },
+  // Mas-Cabardès
+  '11222': { L: [
+    { y: 1319, s: 0, titre: 'Le château du Mas', recit: 'Un texte cite le château de Mas-Cabardès. Il se dresse sur un rocher, derrière des murs et un pont-levis.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1545, s: 0, titre: 'La croix des tisserands', recit: 'Cette date est sculptée sur une croix de pierre de Mas-Cabardès. On y voit une navette, l\'outil des tisserands, nombreux au village.', src: 'Ministère de la Culture, notice PA00102762', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102762' },
+    { y: 1791, s: 10, titre: 'Le château vendu en morceaux', recit: 'Pendant la Révolution, le château de Mas-Cabardès est vendu. Les acheteurs le démolissent pour revendre ses pierres.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+  ] },
+  // Embres-et-Castelmaure
+  '11125': { L: [
+    { y: 1404, s: 0, titre: 'L\'église de Castelmaure', recit: 'C\'est la plus ancienne mention connue de l\'église Saint-Félix de Castelmaure. Elle existait déjà depuis longtemps.', src: 'Ministère de la Culture, notice PA00102675', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102675' },
+    { y: 1921, s: 6, titre: 'La cave des vignerons', recit: 'Les vignerons d\'Embres et de Castelmaure s\'unissent et ouvrent leur cave coopérative.', src: 'Caves coopératives, page sur Embres-et-Castelmaure', url: 'https://www.cavescooperatives.fr/article-30003758.html' },
+    { y: 1967, s: 6, titre: 'Les premières bouteilles', recit: 'La cave de Castelmaure met pour la première fois son vin en bouteilles.', src: 'Vinalia, histoire de Castelmaure', url: 'https://www.vinalia.fr/blog/culture-du-vin/castelmaure-cave-cooperative-corbieres-histoire-carignan.html' },
+  ] },
+  // Villerouge-Termenès
+  '11435': { L: [
+    { y: 1110, s: 0, titre: 'Le château de l\'archevêque', recit: 'Un texte cite le château de Villerouge. Ses quatre tours sont toujours là. Il appartient à l\'archevêque de Narbonne.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1321, s: 0, titre: 'Le dernier des cathares', recit: 'Guilhem Bélibaste, le dernier « parfait » cathare connu du Languedoc, est brûlé à Villerouge-Termenès.', src: 'Guide de visite de Villerouge-Termenès', url: 'https://cdt11.media.tourinsoft.eu/upload/guide-de-visite-villerouge-fr.pdf' },
+    { y: 1901, s: 6, titre: 'Le tramway arrive', recit: 'Un tramway relie Mouthoumet à Narbonne en passant par Villerouge-Termenès. Il roule jusqu\'en 1930.', src: 'Guide de visite de Villerouge-Termenès', url: 'https://cdt11.media.tourinsoft.eu/upload/guide-de-visite-villerouge-fr.pdf' },
+  ] },
+  // Baraigne
+  '11026': { L: [
+    { y: 1155, s: 0, titre: 'Baraigne apparaît', recit: 'Un texte cite le village sous le nom de Veranano. C\'est la plus ancienne mention connue de Baraigne.', src: 'Commune de Baraigne', url: 'https://baraigne.fr/histoire-patrimoine/' },
+    { y: 1830, s: 10, titre: 'Un nouveau moulin', recit: 'Vers cette date, on construit le moulin à vent actuel de Baraigne. Il remplace un moulin plus ancien, aujourd\'hui disparu.', src: 'Commune de Baraigne', url: 'https://baraigne.fr/histoire-patrimoine/' },
+    { y: 1975, s: 6, titre: 'Le château revit', recit: 'La restauration du château de Baraigne commence. Il avait été construit pour la famille de Buisson.', src: 'Commune de Baraigne', url: 'https://baraigne.fr/histoire-patrimoine/' },
+  ] },
+  // Davejean
+  '11117': { L: [
+    { y: 1261, s: 0, titre: 'Davejean passe au roi', recit: 'Olivier de Termes, seigneur du pays, cède Davejean au roi Louis IX, celui qu\'on appelle Saint Louis.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence' },
+    { y: 1362, s: 0, titre: 'Un château disparu', recit: 'Un texte cite le château de Davejean. Il n\'en reste aucune trace aujourd\'hui.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence' },
+  ] },
+  // Pradelles-Cabardès
+  '11297': { L: [
+    { y: 1849, s: 10, titre: 'La glace de Pierre Piquemol', recit: 'Pierre Piquemol se lance dans le commerce de la glace à Pradelles. L\'hiver, on tasse la neige dans des puits. L\'été, on vend la glace dans la plaine.', src: 'Camping le Martinet Rouge, page sur les glacières (en anglais)', url: 'https://www.camping-martinet.fr/en/pradelles-cabardes-and-glaciers/' },
+    { y: 1927, s: 6, titre: 'La dernière glacière', recit: 'La glace fabriquée en usine a pris la place de la neige tassée. La dernière glacière de Pradelles ferme.', src: 'La Belle Aude, l\'histoire des glacières', url: 'https://www.labelleaude.fr/articles/lhistoire-rafraichissante-sorbet/' },
+  ] },
+  // Mazerolles-du-Razès
+  '11228': { L: [
+    { y: 870, s: 0, titre: 'Un cadeau du roi', recit: 'Le roi Charles le Chauve donne Mazerolles au comte de Carcassonne.', src: 'Communauté de communes Razès-Malepère, le tour du Razès', url: 'https://www.yumpu.com/fr/document/view/20123331/tour-razespdf-communaute-de-communes-razes-malepere' },
+    { y: 943, s: 0, titre: 'L\'église aux moines de Lagrasse', recit: 'L\'église de Mazerolles est rattachée au monastère de Lagrasse.', src: 'Ministère de la Culture, notice PA00102769', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102769' },
+  ] },
+  // Bellegarde-du-Razès
+  '11032': { L: [
+    { y: 1210, s: 0, titre: 'Le village résiste', recit: 'Simon de Montfort, chef de la croisade contre les cathares, prend Bellegarde après une forte résistance. Le village avait alors deux portes.', src: 'Communauté de communes Razès-Malepère, le tour du Razès', url: 'https://www.yumpu.com/fr/document/view/20123331/tour-razespdf-communaute-de-communes-razes-malepere' },
+    { y: 1912, s: 6, titre: 'La mairie et l\'école', recit: 'C\'est l\'année de naissance du bâtiment qui réunit la mairie et l\'école de Bellegarde. La commune a annoncé la fête de ses cent ans pour 2012.', src: 'Bellegarde-du-Razès, mon village (blog local)', url: 'https://bellegardedurazes-monvillage.blogspot.com/2012/01/' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
