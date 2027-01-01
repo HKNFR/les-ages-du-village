@@ -674,6 +674,142 @@ export const REPERES = {
     { y: 1530, s: 0, titre: 'Une nouvelle église', recit: 'On bâtit l\'église Saint-Alexandre, celle d\'aujourd\'hui. Ses voûtes ont été refaites en 1872.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102507' },
     { y: 1808, s: 10, titre: 'L\'étang voisin est asséché', recit: 'Aigues-Vives possède une part du grand étang de Marseillette. Marie-Anne Coppinger, une veuve venue d\'Irlande, le fait vider en quatre ans. Des champs remplacent l\'eau.', src: 'Commune d\'Aigues-Vives, page sur l\'étang', url: 'https://aiguesvives11.fr/letang-asseche-de-marseillette' },
   ] },
+  // Saint-Denis
+  '11339': { L: [
+    { y: 1293, s: 0, titre: 'Une bastide protégée par le roi', recit: 'Le plus ancien document qui cite Saint-Denis date de cette année-là : le roi a accordé des privilèges aux habitants de cette bastide, une petite ville neuve. Deux consuls en font la liste pour les protéger.', src: 'Commune de Saint-Denis', url: 'https://saintdenis-aude.fr/fondation-de-saint-denis/' },
+    { y: 1300, s: 0, titre: 'Une forêt pour les habitants', recit: 'Le 7 février, le roi donne la forêt de la Serre aux habitants de Saint-Denis, sans rien leur demander en échange.', src: 'Commune de Saint-Denis', url: 'https://saintdenis-aude.fr/fondation-de-saint-denis/' },
+    { y: 1631, s: 0, titre: 'Une moitié pour les habitants', recit: 'La seigneurie de Saint-Denis est partagée en deux : une moitié pour le marquis de Saissac, l\'autre pour la communauté des habitants. Plus tard, la communauté devient son propre seigneur.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+  ] },
+  // Paziols
+  '11276': { L: [
+    { y: 1257, s: 0, titre: 'Un seigneur vend aux moines', recit: 'Olivier de Termes vend Paziols à l\'abbaye de Fontfroide. Les moines gardent le village jusqu\'en 1701.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1913, s: 6, titre: 'Les vignerons s\'unissent', recit: 'Le 24 décembre, les vignerons de Paziols fondent leur cave coopérative. Le bâtiment se construit de 1914 à 1917, pendant la guerre, et reçoit un toit en béton armé.', src: 'Caves coopératives de France', url: 'https://www.cavescooperatives.fr/article-22063345.html' },
+  ] },
+  // Escales
+  '11126': { L: [
+    { y: 979, s: 0, titre: 'Une première chapelle', recit: 'Un texte cite une chapelle à Escales. L\'église actuelle la remplace vers la fin du XIe siècle. Son autel est taillé dans un sarcophage de l\'époque romaine.', src: 'Mairie d\'Escales', url: 'https://www.mairie-escales.fr/patrimoine/2/leglise' },
+    { y: 1231, s: 0, titre: 'Le village est vendu', recit: 'Les chanoines de Saint-Just, à Narbonne, vendent la seigneurie d\'Escales.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence' },
+  ] },
+  // Roubia
+  '11324': { L: [
+    { y: 858, s: 0, titre: 'Un cadeau du roi', recit: 'Le roi de France donne Roubia à un homme nommé Isembert. En 1038, le village passe à l\'abbaye de Lagrasse.', src: 'Commune de Roubia', url: 'https://www.roubia.fr/l%E2%80%99histoire' },
+    { y: 1690, s: 0, titre: 'Un pont sur le canal', recit: 'Le canal du Midi passe à Roubia. Cette année-là, on construit l\'arche du pont en pierre de taille.', src: 'Commune de Roubia', url: 'https://www.roubia.fr/l%E2%80%99histoire' },
+    { y: 1833, s: 10, titre: 'L\'école au-dessus du four', recit: 'Roubia construit sa maison d\'école, avec une classe et un logement pour l\'instituteur, juste au-dessus du four communal.', src: 'Commune de Roubia', url: 'https://www.roubia.fr/l%E2%80%99histoire' },
+    { y: 1898, s: 6, titre: 'La poste arrive en bateau', recit: 'Un service de barques transporte le courrier sur le canal du Midi, et des barques de marchands passent à Roubia. L\'électricité arrive deux ans plus tard.', src: 'Commune de Roubia', url: 'https://www.roubia.fr/l%E2%80%99histoire' },
+  ] },
+  // Couffoulens
+  '11102': { L: [
+    { y: 1063, s: 0, titre: 'Un village fortifié', recit: 'Un texte cite pour la première fois le site fortifié de Couffoulens. Il dépend alors des comtes de Carcassonne.', src: 'Ministère de la Culture, notice PA00102659', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102659' },
+    { y: 1215, s: 0, titre: 'Un nouveau maître', recit: 'Après la croisade contre les cathares, Couffoulens est donné à Simon de Montfort, le chef des croisés. Le village revient à l\'un de ses lieutenants, Pierre de Voisins.', src: 'Ministère de la Culture, notice PA00102659', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102659' },
+    { y: 1793, s: 10, titre: 'Le château change de mains', recit: 'Confisqué pendant la Révolution, le château de Couffoulens est acheté par Étienne Sarrand. Sa famille se le transmet depuis huit générations.', src: 'Château de Couffoulens', url: 'https://chateaudecouffoulens.fr/' },
+  ] },
+  // Magrie
+  '11211': { L: [
+    { y: 1036, s: 0, titre: 'Le nom apparaît', recit: 'C\'est la plus ancienne trace écrite connue du nom de Magrie.', src: 'Commune de Magrie', url: 'https://magrie.fr/decouverte-du-village/patrimoine/' },
+    { y: 1174, s: 0, titre: 'Donné aux Hospitaliers', recit: 'L\'archevêque Pons donne l\'église et le château de Magrie aux Hospitaliers de Saint-Jean de Jérusalem, des moines soldats.', src: 'Commune de Magrie', url: 'https://magrie.fr/decouverte-du-village/patrimoine/' },
+    { y: 1857, s: 6, titre: 'Deux cadrans pour 22 francs', recit: 'Le 2 novembre, le peintre Villanou est chargé de peindre deux cadrans solaires à Magrie. Le travail est payé 22 francs.', src: 'Commune de Magrie', url: 'https://magrie.fr/decouverte-du-village/patrimoine/' },
+    { y: 1882, s: 6, titre: 'La fontaine du 14 juillet', recit: 'Magrie inaugure la fontaine du village le jour de la fête nationale. Sa statue suit un modèle du sculpteur Carrier-Belleuse.', src: 'Commune de Magrie', url: 'https://magrie.fr/decouverte-du-village/patrimoine/' },
+  ] },
+  // Montazels
+  '11240': { L: [
+    { y: 1352, s: 0, titre: 'Un village fortifié', recit: 'Un registre cite le « castrum » de Montazels, c\'est-à-dire un village fortifié. Le lieu était sans doute habité bien avant.', src: 'Commune de Montazels', url: 'https://montazels.fr/le-village/' },
+    { y: 1751, s: 10, titre: 'La fontaine du Griffoul', recit: 'Trois artisans du pays commencent la grande fontaine ronde de Montazels, appelée le Griffoul. Les travaux se terminent en 1784.', src: 'Ministère de la Culture, notice PA00102775', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102775' },
+    { y: 1852, s: 10, titre: 'Un futur curé célèbre', recit: 'Bérenger Saunière naît à Montazels. Devenu curé de Rennes-le-Château, il inspire de nombreuses légendes de trésor.', src: 'Commune de Montazels', url: 'https://montazels.fr/le-village/' },
+    { y: 1939, s: 6, titre: 'Six cents réfugiés à l\'abri', recit: 'Montazels accueille environ 600 réfugiés espagnols, surtout des femmes et des enfants, qui fuient la fin de la guerre d\'Espagne. Ils dorment sur la paille dans l\'ancienne usine de chapeaux, de février 1939 à mai 1940.', src: 'Commune de Montazels', url: 'https://montazels.fr/le-village/' },
+  ] },
+  // Villardonnel
+  '11413': { L: [
+    { y: 1725, s: 10, titre: 'La seigneurie est vendue', recit: 'La famille de Voisins vend la seigneurie de Villardonnel au seigneur de Canecaude, un hameau voisin. À l\'origine, le village appartenait à l\'abbaye de Montolieu.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1759, s: 10, titre: 'Le curé raconte l\'ancien fort', recit: 'Le curé de Villardonnel écrit que les restes d\'un vieux fort et d\'une tour ont été rasés deux ans plus tôt.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1786, s: 10, titre: 'Le dernier seigneur', recit: 'Antoine Mahul achète la seigneurie de Villardonnel. Trois ans avant la Révolution, c\'est le dernier seigneur du village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+  ] },
+  // Puivert
+  '11303': { L: [
+    { y: 1279, s: 0, titre: 'Le lac se vide d\'un coup', recit: 'Un lac s\'étendait au pied de Puivert. D\'après les chroniqueurs, son barrage naturel cède cette année-là et l\'eau ravage la vallée jusqu\'à Mirepoix.', src: 'Château de Puivert', url: 'https://chateau-de-puivert.com/' },
+    { y: 1310, s: 0, titre: 'Le château des musiciens', recit: 'On date de cette année-là le grand donjon de Puivert. Dans une salle, des personnages sculptés jouent de la cornemuse, du luth ou du tambourin.', src: 'Château de Puivert', url: 'https://chateau-de-puivert.com/' },
+    { y: 1907, s: 6, titre: 'Le château est protégé', recit: 'Le château de Puivert, en partie démoli, est classé monument historique.', src: 'Château de Puivert', url: 'https://chateau-de-puivert.com/' },
+  ] },
+  // La Digne-d'Aval
+  '11120': { L: [
+    { y: 1162, s: 0, titre: 'Le village apparaît', recit: 'C\'est la date des premiers écrits connus sur La Digne.', src: 'Site sur La Digne-d\'Aval, page patrimoine', url: 'https://digne-aval.pagesperso-orange.fr/pages/decouvertes/patrimoine.htm' },
+    { y: 1232, s: 0, titre: 'Un château disparu', recit: 'Un texte cite le château de La Digne-d\'Aval. Il n\'en reste rien. Une porte de la première enceinte, le portail du Midi, est encore là.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence' },
+    { y: 1789, s: 10, titre: 'Un nom définitif', recit: 'Pendant la Révolution, le village reçoit le nom qu\'il porte encore : La Digne-d\'Aval.', src: 'Site sur La Digne-d\'Aval, page patrimoine', url: 'https://digne-aval.pagesperso-orange.fr/pages/decouvertes/patrimoine.htm' },
+  ] },
+  // Castelnau-d'Aude
+  '11077': { L: [
+    { y: 1262, s: 0, titre: 'Le seigneur perd son village', recit: 'En avril, le sénéchal de Carcassonne, qui juge au nom du roi, confisque la seigneurie de Castelnau. Elle est donnée à Philippe de Montfort.', src: 'Commune de Castelnau-d\'Aude', url: 'https://www.castelnaudaude.fr/votre-ville/histoire-de-castelnau-daude' },
+    { y: 1355, s: 0, titre: 'Le Prince Noir passe', recit: 'Le 7 novembre, l\'armée anglaise du Prince Noir passe près de Castelnau. Rien ne prouve que le village ait été ravagé.', src: 'Commune de Castelnau-d\'Aude', url: 'https://www.castelnaudaude.fr/votre-ville/histoire-de-castelnau-daude' },
+    { y: 1761, s: 10, titre: 'Un étang devient un champ', recit: 'Le marquis de Castries hérite du domaine. Il fait assécher un ancien étang pour le mettre en culture.', src: 'Commune de Castelnau-d\'Aude', url: 'https://www.castelnaudaude.fr/votre-ville/histoire-de-castelnau-daude' },
+  ] },
+  // Saint-Michel-de-Lanès
+  '11359': { L: [
+    { y: 1175, s: 0, titre: 'Une église sur la hauteur', recit: 'Un texte cite pour la première fois une église à Saint-Michel-de-Lanès. Elle est reconstruite dans la seconde moitié du XVe siècle.', src: 'Ministère de la Culture, notice PA00102888', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102888' },
+    { y: 1212, s: 0, titre: 'Simon de Montfort au château', recit: 'Pendant la croisade contre les cathares, son chef, Simon de Montfort, occupe le château de Saint-Michel-de-Lanès.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+  ] },
+  // Issel
+  '11175': { L: [
+    { y: 1377, s: 0, titre: 'Le village des potiers', recit: 'Jean Gabalda, venu d\'une famille italienne, installe une fabrique de poteries à Issel. La terre du village supporte bien le feu. La cassole, le plat du cassoulet, y serait née.', src: 'Couleur Lauragais, article sur la poterie', url: 'https://couleur-lauragais.fr/pages/journaux/2009/cl111/special-decoration.html' },
+    { y: 1621, s: 0, titre: 'Des gardes à la porte', recit: 'À Issel, on transforme la conciergerie, le bâtiment de l\'entrée, pour y loger des gardes.', src: 'Couleur Lauragais, balade à Issel', url: 'https://couleur-lauragais.fr/pages/journaux/2000/cl20/balade.htm' },
+  ] },
+  // Axat
+  '11021': { L: [
+    { y: 1900, s: 6, titre: 'L\'électricité part des gorges', recit: 'Le 25 décembre, l\'ingénieur Joachim Estrade met en route l\'usine Saint-Georges, près d\'Axat. L\'eau de l\'Aude y fabrique du courant. Dès 1901, plus de cent communes en profitent.', src: 'Site Teuliere, histoire de l\'usine Saint-Georges', url: 'https://teuliere.github.io/st-georges/usine-st-georges.html' },
+    { y: 1904, s: 6, titre: 'Le train arrive', recit: 'Le 22 mai, la ligne de chemin de fer de Quillan à Saint-Paul-de-Fenouillet ouvre. Le train s\'arrête à Axat.', src: 'Site Teuliere, histoire de la voie ferrée', url: 'https://teuliere.github.io/voie-ferree-historique/voie-ferree-historique.html' },
+  ] },
+  // Fontiers-Cabardès
+  '11150': { L: [
+    { y: 1269, s: 0, titre: 'Une église loin du village', recit: 'Un texte cite l\'église de Fontiers. Elle se trouve à une demi-lieue du village, environ deux kilomètres. Peu à peu, les habitants cessent d\'y aller.', src: 'Ministère de la Culture, notice PA00102692', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102692' },
+    { y: 1535, s: 0, titre: 'Une chapelle de plus', recit: 'On construit une chapelle dans l\'église Saint-Clément de Fontiers. Les travaux durent jusqu\'en 1537.', src: 'Site de Fontiers-Cabardès', url: 'https://www.fontiers-cabardes.com/le-patrimoine/' },
+    { y: 1727, s: 10, titre: 'La fontaine de l\'Horloge', recit: 'Cette date est celle de la fontaine placée à côté de la tour de l\'Horloge. Le haut de la fontaine est refait en 1821.', src: 'Site de Fontiers-Cabardès', url: 'https://www.fontiers-cabardes.com/le-patrimoine/' },
+    { y: 1974, s: 6, titre: 'Dix-sept cloches', recit: 'Le fondeur Dominique Bolife fabrique les dix-sept cloches qui sonnent dans le clocher de Fontiers-Cabardès.', src: 'Site de Fontiers-Cabardès', url: 'https://www.fontiers-cabardes.com/le-patrimoine/' },
+  ] },
+  // Peyrens
+  '11284': { L: [
+    { y: 1610, s: 0, titre: 'Le village revient au roi', recit: 'Louis XIII devient roi de France. Cette année-là, la seigneurie de Peyrens revient à la couronne.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1890, s: 6, titre: 'Le vieux château tombe', recit: 'Vers cette date, on démolit l\'ancien château de Peyrens, qui se trouvait devant la mairie.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+  ] },
+  // Laurabuc
+  '11195': { L: [
+    { y: 1227, s: 0, titre: 'Le nom apparaît', recit: 'C\'est la plus ancienne trace écrite connue du village. Un texte en latin l\'appelle « Sanctus Petrus de Lauriaco Bug ».', src: 'Couleur Lauragais, histoire de Laurabuc', url: 'https://www.couleur-lauragais.fr/pages/journaux/2010/cl122/histoire.html' },
+    { y: 1854, s: 10, titre: 'Un calvaire contre le choléra', recit: 'En 1835, une épidémie de choléra frappe le Lauragais et les habitants de Laurabuc font un vœu. Leur calvaire est inauguré cette année-là.', src: 'Couleur Lauragais, histoire de Laurabuc', url: 'https://www.couleur-lauragais.fr/pages/journaux/2010/cl122/histoire.html' },
+    { y: 2000, s: 5, titre: 'La chapelle renaît', recit: 'Des apprentis reconstruisent à l\'identique la chapelle de Laurabuc, achevée en 1871 en haut de la colline.', src: 'Couleur Lauragais, histoire de Laurabuc', url: 'https://www.couleur-lauragais.fr/pages/journaux/2010/cl122/histoire.html' },
+  ] },
+  // Aragon
+  '11011': { L: [
+    { y: 1287, s: 0, titre: 'Un village fortifié', recit: 'Les textes citent le « castrum » d\'Aragon, c\'est-à-dire le village fortifié. Depuis la croisade contre les cathares, il appartient au roi, qui le confie à des seigneurs.', src: 'Ministère de la Culture, notice PA00102536', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102536' },
+    { y: 1317, s: 0, titre: 'La paroisse dans une lettre du pape', recit: 'En avril, une lettre officielle du pape Jean XXII cite Aragon parmi les paroisses.', src: 'Aragon en Cabardès', url: 'https://aragonencabardes.fr/patrimoine-bati/' },
+    { y: 1988, s: 6, titre: 'Un plafond peint retrouvé', recit: 'Dans l\'église d\'Aragon, on redécouvre le décor peint de la charpente. Il date du début du XIVe siècle.', src: 'Aragon en Cabardès', url: 'https://aragonencabardes.fr/patrimoine-bati/' },
+  ] },
+  // Verzeille
+  '11408': { L: [
+    { y: 1119, s: 0, titre: 'Le château des comtes', recit: 'Un texte cite le château de Verzeille, qui appartient aux comtes de Carcassonne. Il n\'en reste aujourd\'hui qu\'un pan de mur.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1215, s: 0, titre: 'Les moines de Lagrasse', recit: 'L\'abbaye de Lagrasse devient seigneur de Verzeille. Elle garde le village jusqu\'en 1790, pendant la Révolution.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 2018, s: 5, titre: 'Le Lauquet déborde', recit: 'Le 15 octobre, la rivière du Lauquet sort de son lit à Verzeille. Un repère garde la trace de la hauteur de l\'eau.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/site/route-du-lauquet-1' },
+  ] },
+  // Malras
+  '11214': { L: [
+    { y: 1264, s: 0, titre: 'Le seigneur de Puivert', recit: 'Vers cette date, Jean de Bruyères, seigneur de Puivert, tient aussi Malras. Sa famille garde le village plus d\'un siècle.', src: 'Site sur l\'histoire de Malras', url: 'https://malras.e-monsite.com/pages/histoire-de-malras.html' },
+    { y: 1558, s: 0, titre: 'Limoux vote à Malras', recit: 'La peste frappe la région. Les habitants de Limoux se réunissent à Malras pour élire leurs consuls, les responsables de la ville.', src: 'Site sur l\'histoire de Malras', url: 'https://malras.e-monsite.com/pages/histoire-de-malras.html' },
+    { y: 1717, s: 10, titre: 'Une nouvelle famille au château', recit: 'Vers cette date, la famille de Jarland achète la seigneurie de Malras. Elle agrandit l\'église et reste jusqu\'à la Révolution.', src: 'Site sur l\'histoire de Malras', url: 'https://malras.e-monsite.com/pages/histoire-de-malras.html' },
+  ] },
+  // Talairan
+  '11386': { L: [
+    { y: 1271, s: 0, titre: 'Un village fortifié', recit: 'Un texte cite pour la première fois le « castrum » de Talairan, c\'est-à-dire le village fortifié.', src: 'Communauté de communes, page sur Talairan', url: 'https://www.ccrlcm.fr/territoire/communes/annuaire-communes/talairan' },
+    { y: 1665, s: 0, titre: 'La chapelle de l\'Aire', recit: 'C\'est la plus ancienne trace écrite de la chapelle Notre-Dame-de-l\'Aire, à Talairan. Le bâtiment est bien plus vieux : il remonte aux XIIIe et XIVe siècles.', src: 'Ministère de la Culture, notice PA00102906', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102906' },
+    { y: 1794, s: 10, titre: 'Le château confisqué', recit: 'Pendant la Révolution, le château de Talairan est confisqué à son propriétaire, Davisard.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
+  ] },
+  // Sainte-Colombe-sur-l'Hers
+  '11336': { L: [
+    { y: 1845, s: 10, titre: 'Le pays des peignes', recit: 'Le 21 mars, le maire de Sainte-Colombe décrit au préfet l\'industrie du peigne. Une machine à tailler les dents, apparue en 1843, commence à remplacer le travail à la main.', src: 'Ministère de la Culture, fiche sur les peignes en corne', url: 'https://www.culture.gouv.fr/Media/Medias-creation-rapide/La-fabrication-de-peignes-de-toilette-en-corne-naturelle.pdf' },
+    { y: 1947, s: 6, titre: 'Le feu à l\'usine', recit: 'Un incendie touche l\'usine de peignes Gramont, à Sainte-Colombe-sur-l\'Hers.', src: 'Ministère de la Culture, fiche sur les peignes en corne', url: 'https://www.culture.gouv.fr/Media/Medias-creation-rapide/La-fabrication-de-peignes-de-toilette-en-corne-naturelle.pdf' },
+    { y: 1965, s: 6, titre: 'La fin des peignes en bois', recit: 'L\'usine Gramont ferme à Sainte-Colombe-sur-l\'Hers. Elle vendait ses peignes en bois jusqu\'au Maghreb, et ces ventes se sont arrêtées.', src: 'Ministère de la Culture, fiche sur les peignes en corne', url: 'https://www.culture.gouv.fr/Media/Medias-creation-rapide/La-fabrication-de-peignes-de-toilette-en-corne-naturelle.pdf' },
+  ] },
+  // Villesèquelande
+  '11437': { L: [
+    { y: 1355, s: 0, titre: 'Brûlé par le Prince Noir', recit: 'L\'armée anglaise du Prince Noir brûle le village, qui s\'appelle alors Villesèque. Les survivants le reconstruisent à l\'endroit où se trouve Villesèquelande aujourd\'hui.', src: 'Commune de Villesèquelande', url: 'https://www.villesequelande.com/notre-histoire/' },
+    { y: 1438, s: 0, titre: 'Les routiers attaquent', recit: 'Le chef de guerre Rodrigue de Villandrando force l\'entrée du village avec ses soldats. L\'église Sainte-Marie est détruite.', src: 'Commune de Villesèquelande', url: 'https://www.villesequelande.com/notre-histoire/' },
+    { y: 1744, s: 10, titre: 'Maire, une charge qui s\'achète', recit: 'Jean Escargueil achète la charge de maire de Villesèquelande. C\'est le roi qui l\'installe dans cette fonction.', src: 'Commune de Villesèquelande', url: 'https://www.villesequelande.com/notre-histoire/' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
