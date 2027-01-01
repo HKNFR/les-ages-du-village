@@ -196,16 +196,17 @@ $('cloche').onclick = () => { $('son').click(); $('cloche').textContent = son ? 
 $('recueil').addEventListener('close', () => { clearTimeout(suite); $('guerres').hidden = false; $('portee').hidden = true; });
 
 // ---------- boucle
-let avant = performance.now(), lent = 0, vu = 0;
+let avant = performance.now(), lent = 0, vu = 0, album = true; // album : la page d'ouverture est encore à l'écran
 function image(dt) { const d = fige ? 0 : dt; T.value += d; px.u += (px.x - px.u) * 0.04; px.v += (px.y - px.v) * 0.04; if (mode === 'france' && scrollY < 80 && (soir -= d) < 0 && document.activeElement !== $('nom')) jour(1); decor.image(fige ? 1e-6 : dt, fige ? 0 : px.u, fige ? 0 : px.v); if (filtre && son) filtre.frequency.value = 330 + 170 * Math.sin(T.value * 0.4) * Math.sin(T.value * 0.17); }
 // Si l'appareil peine, on affiche moins d'images par seconde avant de toucher à la netteté, qui ne descend jamais sous 1.
 let saut = 1, tour = 0, cumul = 0; const net1 = Math.min(1, devicePixelRatio);
 function boucle(n) {
   requestAnimationFrame(boucle); const brut = n - avant; avant = n; if (scrollY > innerHeight * 1.1 || document.hidden) return; cumul += brut; if (++tour % saut) return;
-  image(Math.min(0.1, cumul / 1000)); lent = lent * 0.95 + cumul / saut * 0.05; cumul = 0;
+  image(Math.min(0.1, cumul / 1000)); lent = lent * 0.95 + cumul / saut * 0.05; cumul = 0; if (album) { vu = lent = 0; return; } // la déchirure coûte cher : on ne juge pas l'appareil pendant ce temps
   if (++vu > 45 && lent > 24) { if (qual > 1.35) qual = 1.35; else if (saut < 2) saut = 2; else if (qual > net1) qual = Math.max(net1, qual * 0.85); else if (saut < 3) saut = 3; else return; taille(); vu = 0; lent = 0; }
 }
-image(0.016); $('attente').style.opacity = 0; setTimeout(() => $('attente').remove(), 900);
+image(0.016);
 // arrivée directe dans un village, depuis le QR code d'une affiche : ?commune=11259
 const venu = villes.find((v) => v[4] === new URLSearchParams(location.search).get('commune')); if (venu) entrer(venu);
+setTimeout(() => window.ouvrirAlbum(() => { album = false; }), venu ? 900 : 0); // dans un village, on attend que le voile soit levé
 window.__essai = { image, entrer, trouver, choisirEpoque, jour }; requestAnimationFrame(boucle);
