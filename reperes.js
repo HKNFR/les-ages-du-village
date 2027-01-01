@@ -530,6 +530,150 @@ export const REPERES = {
     { y: 1271, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Paraza. Il a disparu plus tard, démoli quand on a creusé le canal du Midi. Celui d\'aujourd\'hui date de la fin du XVIe siècle.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
     { y: 1677, s: 0, titre: 'Riquet lance le pont du Répudre', recit: 'Pierre-Paul Riquet loge au château de Paraza pendant le chantier du canal. Le 8 septembre, il confie à Emmanuel de l\'Estang un pont pour faire passer les bateaux au-dessus du Répudre.', src: 'Site du canal du Midi, et office de tourisme', url: 'https://www.canal-du-midi.com/en/explore/along-the-waters/carcassonne-to-beziers/repudre-aqueduct' },
   ] },
+  // Fendeille
+  '11138': { L: [
+    { y: 1210, s: 0, titre: 'Un cadeau de Simon de Montfort', recit: 'Pendant la croisade contre les cathares, son chef, Simon de Montfort, donne Fendeille au chevalier de Fontaines. La famille de Fontaines y reste jusqu\'au XVIIe siècle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1760, s: 10, titre: 'Le château change de visage', recit: 'François de Gauzy, marquis de Malespina, possède le château de Fendeille. À partir de cette année-là, il fait construire une nouvelle façade, du côté sud.', src: 'Christine Belcikowski, article sur l\'église et le château', url: 'http://belcikowski.org/publications2/a-leglise-et-au-chateau-de-fendeille-dans-laude/' },
+  ] },
+  // Bages
+  '11024': { L: [
+    { y: 1589, s: 0, titre: 'Le village assiégé', recit: 'Pendant les guerres de Religion, Bages a choisi le camp de la Ligue, des catholiques en révolte contre le roi. Le duc de Montmorency assiège le village de juillet à la fin d\'août.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1801, s: 10, titre: 'Les pêcheurs s\'organisent', recit: 'Les pêcheurs de l\'étang créent leur prud\'homie, une assemblée qui fixe les règles de la pêche. Elle existe toujours.', src: 'Cap au Sud, page sur Bages et son étang', url: 'http://capausud.wifeo.com/bages-et-son-etang.php' },
+    { y: 1879, s: 6, titre: 'Le vent apporte l\'eau', recit: 'La source est à plus de 2 km de Bages. Une pompe, poussée par un moulin à vent, amène l\'eau au village. Un lavoir est construit deux ans plus tard.', src: 'Cap au Sud, page sur Bages et son étang', url: 'http://capausud.wifeo.com/bages-et-son-etang.php' },
+  ] },
+  // Marseillette
+  '11220': { L: [
+    { y: 1808, s: 10, titre: 'L\'étang devient une plaine', recit: 'Marie-Anne Coppinger, une veuve venue d\'Irlande, a acheté le grand étang de Marseillette. Après quatre ans de travaux, l\'eau est partie. Elle y fait bâtir des fermes, mais s\'y ruine.', src: 'Commune d\'Aigues-Vives, page sur l\'étang', url: 'https://aiguesvives11.fr/letang-asseche-de-marseillette' },
+    { y: 1852, s: 10, titre: 'La terre partagée', recit: 'L\'ancien étang est vendu, puis divisé entre beaucoup de petits propriétaires des villages autour. Un tunnel de plus de 2 km, percé un an avant, amène l\'eau de l\'Aude pour laver le sel.', src: 'Commune d\'Aigues-Vives, page sur l\'étang', url: 'https://aiguesvives11.fr/letang-asseche-de-marseillette' },
+    { y: 1999, s: 5, titre: 'L\'eau revient', recit: 'Le 12 novembre, une grande crue inonde de nouveau l\'ancien étang. L\'eau arrive jusqu\'à la façade d\'une maison, au lieu-dit Sainte-Marie.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/759181/site' },
+  ] },
+  // Cournanel
+  '11105': { L: [
+    { y: 889, s: 0, titre: 'Le nom de Cournanel est écrit', recit: 'Un texte parle de Cournanel. C\'est l\'une des plus anciennes traces du village trouvées à ce jour.', src: 'Ministère de la Culture, notice du château des évêques', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102663' },
+    { y: 1119, s: 0, titre: 'Une place forte', recit: 'Un texte cite la place forte de Cournanel. Le village appartient à l\'abbé d\'Alet.', src: 'Ministère de la Culture, notice du château des évêques', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102663' },
+    { y: 1607, s: 0, titre: 'Les évêques s\'installent ici', recit: 'Les guerres de Religion ont détruit le palais des évêques à Alet. Le 24 août, l\'évêque, Monseigneur de Polverel, vient vivre au château de Cournanel.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Preixan
+  '11299': { L: [
+    { y: 844, s: 0, titre: 'Le nom de Preixan est écrit', recit: 'Un texte parle du domaine de Preixan. C\'est l\'une des plus anciennes traces du village trouvées à ce jour.', src: 'Montolieu-village.com, page sur Preixan', url: 'http://www.montolieu-village.com/_autour_de_montolieu/les_circulades/preixan/_preixan.html' },
+    { y: 1209, s: 0, titre: 'La croisade devant les murs', recit: 'Simon de Montfort, chef de la croisade contre les cathares, arrive devant le château de Preixan. Le comte de Foix, qui en est le seigneur, lui ouvre les portes. Il change de camp peu après.', src: 'Montolieu-village.com, page sur Preixan', url: 'http://www.montolieu-village.com/_autour_de_montolieu/les_circulades/preixan/_preixan.html' },
+    { y: 1858, s: 6, titre: 'Une église dans le château', recit: 'Le château de Preixan, pris par l\'État à la Révolution, n\'existe plus. On bâtit la nouvelle église à sa place, dans ses anciens murs.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+  ] },
+  // Durban-Corbières
+  '11124': { L: [
+    { y: 1020, s: 0, titre: 'Le château est cité', recit: 'Un texte parle du château de Durban. Ses ruines dominent toujours le village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1390, s: 0, titre: 'Durban pris par un prince d\'Aragon', recit: 'La frontière est toute proche. Le prince Jean, fils du roi d\'Aragon, s\'empare de Durban.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 2015, s: 5, titre: 'Un arbre de 300 ans à l\'honneur', recit: 'À Durban pousse un cade, un genévrier sauvage, âgé d\'environ trois siècles. Il est élu Arbre de l\'Aude.', src: 'Commune de Durban-Corbières, dépliant', url: 'https://durban-corbieres.fr/wp-content/uploads/2024/04/depliant_durban_2024-1.pdf' },
+  ] },
+  // Villedaigne
+  '11421': { L: [
+    { y: 1940, s: 6, titre: 'L\'Orbieu en crue', recit: 'Le 17 octobre, l\'Orbieu envahit Villedaigne. Une marque sur un mur garde la hauteur de l\'eau.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624986/site' },
+    { y: 1999, s: 5, titre: 'L\'eau derrière la mairie', recit: 'Le 12 novembre, l\'Orbieu déborde de nouveau. La hauteur de l\'eau a été relevée sur une façade, côté rue, derrière la mairie.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624986/site' },
+    { y: 2018, s: 5, titre: 'Encore une grande crue', recit: 'Le 15 octobre, l\'eau traverse une nouvelle fois Villedaigne. Sa hauteur est relevée près d\'un petit pont.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/802860/site' },
+  ] },
+  // Saint-Hilaire
+  '11344': { L: [
+    { y: 970, s: 0, titre: 'L\'abbaye prend le nom d\'Hilaire', recit: 'On retrouve les restes de saint Hilaire, ancien évêque de Carcassonne. Le comte Roger et la comtesse Adélaïde donnent alors son nom à l\'abbaye.', src: 'Sacred Destinations, page sur l\'abbaye (en anglais)', url: 'https://www.sacred-destinations.com/france/saint-hilaire-aude' },
+    { y: 1531, s: 0, titre: 'Un vin qui fait des bulles', recit: 'Selon la tradition, les moines de l\'abbaye découvrent ici la blanquette, un vin blanc pétillant. Ce serait le plus ancien du monde.', src: 'Tourisme Occitanie', url: 'https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/abbaye-de-saint-hilaire-saint-hilaire_TFOPCULAR0110000016/' },
+    { y: 1758, s: 10, titre: 'L\'abbaye devient l\'église du village', recit: 'L\'évêque de Carcassonne a fermé l\'abbaye dix ans plus tôt, et ses bâtiments ont été vendus. Son église devient celle de tous les habitants.', src: 'Sacred Destinations, page sur l\'abbaye (en anglais)', url: 'https://www.sacred-destinations.com/france/saint-hilaire-aude' },
+  ] },
+  // Trausse
+  '11396': { L: [
+    { y: 1791, s: 10, titre: 'La chapelle est vendue', recit: 'La Révolution vend la chapelle Saint-Roch. Son acheteur veut s\'en servir pour ses travaux des champs. Une pierre, au-dessus d\'une porte, porte l\'année 1774.', src: 'La Sauvegarde de l\'art français', url: 'https://www.sauvegardeartfrancais.fr/wp/wp-content/uploads/trausse-aude.pdf' },
+    { y: 1812, s: 10, titre: 'Soixante habitants la rachètent', recit: 'Soixante habitants de Trausse se réunissent pour racheter la chapelle Saint-Roch. On peut de nouveau y prier. La fête du saint tombe le 16 août.', src: 'La Sauvegarde de l\'art français', url: 'https://www.sauvegardeartfrancais.fr/wp/wp-content/uploads/trausse-aude.pdf' },
+    { y: 1932, s: 6, titre: 'Une cloche pour Saint-Roch', recit: 'On ajoute un petit clocher à la chapelle Saint-Roch. Une association d\'habitants s\'occupe d\'elle depuis 1981.', src: 'La Sauvegarde de l\'art français', url: 'https://www.sauvegardeartfrancais.fr/wp/wp-content/uploads/trausse-aude.pdf' },
+  ] },
+  // Campagne-sur-Aude
+  '11063': { L: [
+    { y: 1147, s: 0, titre: 'Campagne donné aux Templiers', recit: 'Avant de partir en croisade, le vicomte Roger Trencavel écrit son testament. Il laisse Campagne aux Templiers, des moines soldats. Ils renforcent le fort, tout en rond.', src: 'Commune de Campagne-sur-Aude', url: 'https://www.campagne-sur-aude.fr/histoire-et-patrimoine/' },
+    { y: 1916, s: 6, titre: 'Un hôpital pour les soldats', recit: 'Au hameau de Campagne-les-Bains, l\'établissement thermal devient un hôpital militaire. On y soigne des soldats de la Grande Guerre blessés aux poumons. Il ferme en 1922.', src: 'Commune de Campagne-sur-Aude', url: 'https://www.campagne-sur-aude.fr/histoire-et-patrimoine/' },
+  ] },
+  // Sainte-Eulalie
+  '11340': { L: [
+    { y: 949, s: 0, titre: 'Un comte donne le village', recit: 'Le comte de Carcassonne donne Sainte-Eulalie à l\'abbaye de Montolieu. L\'abbé en reste le seigneur jusqu\'à la Révolution.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1940, s: 6, titre: 'Le Fresquel déborde', recit: 'En octobre, le Fresquel envahit ses rives. Une plaque de fonte, scellée dans un mur du pont, garde la trace de cette crue.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/625212/site' },
+    { y: 2018, s: 5, titre: 'Le parc sous l\'eau', recit: 'Le 15 octobre, le Fresquel déborde encore. L\'eau recouvre le petit parc, en contrebas du pont.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/625212/site' },
+  ] },
+  // Montséret
+  '11256': { L: [
+    { y: 1060, s: 0, titre: 'Un seigneur de Montséret', recit: 'Le 14 mai, un acte nomme pour la première fois un seigneur de Montséret. Le village est alors perché sur les rochers, autour du château.', src: 'Ministère de la Culture, dossier sur le château', url: 'https://www.culture.gouv.fr/Media/medias-creation-rapide/telecharger-la-notice-detaillee-et-illustree4' },
+    { y: 1134, s: 0, titre: 'Le château est détruit', recit: 'Bernard Amat, seigneur de Montséret, s\'est battu contre le vicomte de Narbonne. Le vicomte gagne. Bernard Amat perd ses terres et son château.', src: 'Ministère de la Culture, dossier sur le château', url: 'https://www.culture.gouv.fr/Media/medias-creation-rapide/telecharger-la-notice-detaillee-et-illustree4' },
+    { y: 1592, s: 0, titre: '1 300 soldats au château', recit: 'Pendant les guerres de Religion, Jehan de Saint-Marsal installe ses troupes à Montséret, avec 1 300 tireurs, contre les protestants. Le vieux village sera ensuite abandonné.', src: 'Ministère de la Culture, dossier sur le château', url: 'https://www.culture.gouv.fr/Media/medias-creation-rapide/telecharger-la-notice-detaillee-et-illustree4' },
+    { y: 2024, s: 5, titre: 'Les ruines sont protégées', recit: 'Le 15 mars, l\'État inscrit les restes du château parmi les monuments historiques. Le village d\'aujourd\'hui s\'est installé dans la plaine au XIXe siècle.', src: 'Ministère de la Culture, notice du château', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000066' },
+  ] },
+  // Homps
+  '11172': { L: [
+    { y: 1148, s: 0, titre: 'L\'église donnée aux Hospitaliers', recit: 'L\'archevêque de Narbonne donne l\'église Saint-Étienne aux Hospitaliers, des moines soldats qui soignent aussi les malades.', src: 'Ministère de la Culture, notice de l\'ancienne église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102703' },
+    { y: 1237, s: 0, titre: 'Une maison de moines soldats', recit: 'Les Hospitaliers créent à Homps une commanderie. C\'est à la fois leur maison et le centre de leurs terres.', src: 'Ministère de la Culture, notice de l\'ancienne église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102703' },
+    { y: 1830, s: 10, titre: 'Le port du vin', recit: 'Les vignes gagnent du terrain dans la région. Le port de Homps, sur le canal du Midi, travaille de plus en plus.', src: 'Site du canal du Midi', url: 'https://www.canal-du-midi.com/en/the-canal-du-midi/itinerary-and-ports/homps/' },
+  ] },
+  // Roullens
+  '11327': { L: [
+    { y: 1296, s: 0, titre: 'Roullens échangé avec le roi', recit: 'Le seigneur Guillaume de Voisins fait un échange avec le roi et reçoit les terres de Couffoulens. Roullens en fait partie, et son nom est écrit dans les actes.', src: 'Commune de Roullens', url: 'https://www.roullens.fr/histoire-de-la-ville' },
+    { y: 1793, s: 10, titre: 'Les terres de la marquise', recit: 'La marquise de Poulpry a quitté la France pendant la Révolution. L\'État prend ses terres de Roullens.', src: 'Commune de Roullens', url: 'https://www.roullens.fr/histoire-de-la-ville' },
+    { y: 1944, s: 6, titre: 'Le drame de Baudrigue', recit: 'Le 19 août, la libération de Carcassonne approche. Au domaine de Baudrigue, des soldats allemands fusillent des résistants, puis font sauter un dépôt de munitions.', src: 'Commune de Roullens', url: 'https://www.roullens.fr/histoire-de-la-ville' },
+  ] },
+  // Pouzols-Minervois
+  '11296': { L: [
+    { y: 1157, s: 0, titre: 'Le village de Saint-Sernin', recit: 'Un texte cite le village sous le nom de Saint-Sernin, en latin. Son église porte toujours ce nom. Le village passe ensuite aux moines de Fontfroide.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102865' },
+    { y: 1660, s: 0, titre: 'Louis XIV de passage ?', recit: 'Selon l\'histoire du château, le jeune roi Louis XIV y est reçu le 2 janvier, avec sa mère et Mazarin. Une deuxième source reste à trouver.', src: 'Château de Pouzols', url: 'https://chateaupouzols.com/notre-histoire/' },
+    { y: 1786, s: 10, titre: 'Un château tout neuf', recit: 'Monsieur de Gaillac, officier du roi et seigneur de Pouzols, fait bâtir le château actuel. Il se trouve à la place de l\'ancien.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+  ] },
+  // Cépie
+  '11090': { L: [
+    { y: 1215, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Cépie. Son seigneur est l\'abbé de Lagrasse. Plus tard, le château devient une maison.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1891, s: 6, titre: 'L\'Aude déborde', recit: 'Le 25 octobre, l\'Aude monte jusqu\'au domaine de l\'Horte. Une marque verte, sur la façade, garde la hauteur de l\'eau.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://formation-reperesdecrues.developpement-durable.gouv.fr/export/624635/site' },
+    { y: 1940, s: 6, titre: 'Une nouvelle crue', recit: 'Le 17 octobre, l\'Aude revient jusqu\'à la façade du domaine de l\'Horte. Une plaque le rappelle.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://formation-reperesdecrues.developpement-durable.gouv.fr/export/624635/site' },
+  ] },
+  // Thézan-des-Corbières
+  '11390': { L: [
+    { y: 1910, s: 6, titre: 'Une horloge pour le village', recit: 'Thézan construit son clocher, avec ses cloches et son horloge.', src: 'Office de tourisme Corbières Minervois', url: 'https://www.tourisme-corbieres-minervois.com/en/?p=46331' },
+    { y: 1970, s: 6, titre: 'Thézan devient des Corbières', recit: 'Le village s\'appelait seulement Thézan. Cette année-là, il ajoute à son nom celui de son pays, les Corbières.', src: 'Geneawiki, histoire de la commune', url: 'https://fr.geneawiki.com/wiki/11390_-_Th%C3%A9zan-des-Corbi%C3%A8res' },
+  ] },
+  // Val-du-Faby
+  '11131': { L: [
+    { y: 1134, s: 0, titre: 'Rouvenac est cité', recit: 'Un texte parle de Rouvenac. C\'est l\'une des plus anciennes traces trouvées à ce jour sur la commune. Le nom de Fa, lui, apparaît au siècle suivant.', src: 'Office de tourisme des Pyrénées audoises', url: 'https://www.pyreneesaudoises.com/nos-villages/val-du-faby/' },
+    { y: 1585, s: 0, titre: 'Rouvenac détruit', recit: 'Beaucoup d\'habitants de Rouvenac sont protestants. Pendant les guerres de Religion, le village est détruit une première fois. Il le sera encore en 1598.', src: 'Office de tourisme des Pyrénées audoises', url: 'https://www.pyreneesaudoises.com/nos-villages/val-du-faby/' },
+    { y: 1904, s: 6, titre: 'On détourne le ruisseau', recit: 'À Fa, le ruisseau du Rial inonde le village. On creuse un canal pour le faire passer ailleurs.', src: 'Office de tourisme des Pyrénées audoises', url: 'https://www.pyreneesaudoises.com/nos-villages/val-du-faby/' },
+    { y: 2019, s: 5, titre: 'Fa et Rouvenac se réunissent', recit: 'Le 1er janvier, les deux villages forment une seule commune. Elle prend le nom de leur vallée, le val du Faby.', src: 'Geneawiki, et office de tourisme', url: 'https://fr.geneawiki.com/wiki/11131_-_Val-du-Faby' },
+  ] },
+  // Fontcouverte
+  '11148': { L: [
+    { y: 911, s: 0, titre: 'Une réunion d\'évêques', recit: 'L\'archevêque de Narbonne réunit les évêques de la région dans l\'église de Fontcouverte. Celle d\'aujourd\'hui l\'a remplacée au XIIe siècle.', src: 'Commune de Fontcouverte', url: 'http://www.fontcouverte11.fr/la-commune/le-patrimoine/' },
+    { y: 1597, s: 0, titre: 'Naissance de Jean-François Régis', recit: 'Jean-François Régis naît à Fontcouverte le 31 janvier. Ce prêtre aide les malades et les pauvres. L\'Église catholique en fait un saint en 1737.', src: 'Encyclopédie catholique (en anglais)', url: 'https://www.newadvent.org/cathen/08464a.htm' },
+    { y: 1937, s: 6, titre: 'La piscine ouvre', recit: 'En juin, Fontcouverte inaugure sa piscine, longue de 25 mètres. On y organise même des compétitions. Elle ferme en 1999.', src: 'Commune de Fontcouverte', url: 'http://www.fontcouverte11.fr/la-commune/le-patrimoine/' },
+  ] },
+  // Montferrand
+  '11243': { L: [
+    { y: 1095, s: 0, titre: 'Un pape à Saint-Pierre ?', recit: 'Le pape Urbain II aurait béni l\'église de Saint-Pierre-d\'Alzonne, au pied du village. Mais aucun texte ne parle d\'elle avant le XVe siècle.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102778' },
+    { y: 1213, s: 0, titre: 'Un château est cité', recit: 'Un texte parle du château de Montferrand. Le village domine le passage entre Toulouse et la Méditerranée.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1827, s: 10, titre: 'Un obélisque pour Riquet', recit: 'Après deux ans de travaux, un obélisque de 20 mètres est terminé sur les rochers de Naurouze. Il rend hommage à Pierre-Paul Riquet, le créateur du canal du Midi.', src: 'Aude Tourisme', url: 'https://www.audetourisme.com/en/fiche/montferrand/obelisque-de-riquet_TFOPCULAR011V507NAF/' },
+  ] },
+  // Mailhac
+  '11212': { L: [
+    { y: 1119, s: 0, titre: 'L\'église et le château sont cités', recit: 'Un texte parle de l\'église et du château de Mailhac. Au XIIIe siècle, le château appartient aux vicomtes de Narbonne.', src: 'Société d\'études scientifiques de l\'Aude', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1933, s: 6, titre: 'Des tombes sous les vignes', recit: 'Deux tombes très anciennes, d\'avant les Romains, sont fouillées à Mailhac. Des centaines d\'autres suivront. Odette et Jean Taffanel, jeunes vignerons, y consacrent leur vie.', src: 'Étude archéologique, et ministère de la Culture', url: 'https://core.ac.uk/download/223913329.pdf' },
+    { y: 1976, s: 6, titre: 'Un cadeau à tous', recit: 'Odette et Jean Taffanel donnent à l\'État leurs terrains et tout ce qu\'ils ont découvert à Mailhac. Leur travail est connu dans toute l\'Europe.', src: 'Ministère de la Culture', url: 'https://www.culture.gouv.fr/switchToLanguage/411509/fre-FR' },
+  ] },
+  // Sainte-Valière
+  '11366': { L: [
+    { y: 1245, s: 0, titre: 'Le village vendu aux moines', recit: 'Olivier de Termes, un seigneur des Corbières, vend le château de Sainte-Valière à l\'abbaye de Fontfroide. Les moines gardent le village plus de quatre siècles.', src: 'Mairie de Sainte-Valière', url: 'https://www.mairie-sainte-valiere.fr/vie-au-village/patrimoine' },
+    { y: 1683, s: 0, titre: 'Un habitant achète le village', recit: 'L\'abbaye de Fontfroide vend Sainte-Valière à Pierre Bousquat, qui s\'occupait déjà du village pour elle.', src: 'Mairie de Sainte-Valière', url: 'https://www.mairie-sainte-valiere.fr/vie-au-village/patrimoine' },
+    { y: 1793, s: 10, titre: 'Mont-Floréal', recit: 'La Révolution ne veut plus de noms de saints. Sainte-Valière s\'appelle pour un temps Mont-Floréal.', src: 'Mairie de Sainte-Valière', url: 'https://www.mairie-sainte-valiere.fr/vie-au-village/patrimoine' },
+    { y: 1938, s: 6, titre: 'La cave des 13 vents', recit: 'Les vignerons de Sainte-Valière construisent leur cave coopérative. Elle fait du vin jusqu\'en 2010. Des entreprises et des artistes y travaillent maintenant.', src: 'Mairie de Sainte-Valière', url: 'https://www.mairie-sainte-valiere.fr/vie-au-village/patrimoine' },
+  ] },
+  // Rustiques
+  '11330': { L: [
+    { y: 1739, s: 10, titre: 'Un seigneur sous l\'église', recit: 'Jean de Fontaines, seigneur de Rustiques, est enterré dans le chœur de l\'église Saint-Martin. Il laisse de l\'argent pour refaire le carrelage.', src: 'Paroisse Sainte-Trinité-en-Alaric', url: 'https://www.aude.catholique.fr/paroisses/sainte-trinite-en-alaric/pdf/eglise-saint-martin-rustiques-1.pdf' },
+    { y: 1943, s: 6, titre: 'Une très vieille cloche', recit: 'La cloche de l\'église de Rustiques sonne depuis la fin du XVe siècle. L\'État la classe monument historique.', src: 'Paroisse Sainte-Trinité-en-Alaric', url: 'https://www.aude.catholique.fr/paroisses/sainte-trinite-en-alaric/pdf/eglise-saint-martin-rustiques-1.pdf' },
+    { y: 2008, s: 5, titre: 'Deux nouvelles cloches', recit: 'Le 26 avril, l\'évêque de Carcassonne bénit deux cloches neuves pour l\'église de Rustiques. L\'une est dédiée à saint Martin, l\'autre à la Vierge Marie.', src: 'Paroisse Sainte-Trinité-en-Alaric', url: 'https://www.aude.catholique.fr/paroisses/sainte-trinite-en-alaric/pdf/eglise-saint-martin-rustiques-1.pdf' },
+  ] },
+  // Aigues-Vives
+  '11001': { L: [
+    { y: 1269, s: 0, titre: 'Une église est citée', recit: 'Des textes parlent d\'une première église à Aigues-Vives. Une haute tour carrée, sans doute du XIIe siècle, se dresse juste à côté.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102507' },
+    { y: 1530, s: 0, titre: 'Une nouvelle église', recit: 'On bâtit l\'église Saint-Alexandre, celle d\'aujourd\'hui. Ses voûtes ont été refaites en 1872.', src: 'Ministère de la Culture, notice de l\'église', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102507' },
+    { y: 1808, s: 10, titre: 'L\'étang voisin est asséché', recit: 'Aigues-Vives possède une part du grand étang de Marseillette. Marie-Anne Coppinger, une veuve venue d\'Irlande, le fait vider en quatre ans. Des champs remplacent l\'eau.', src: 'Commune d\'Aigues-Vives, page sur l\'étang', url: 'https://aiguesvives11.fr/letang-asseche-de-marseillette' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
