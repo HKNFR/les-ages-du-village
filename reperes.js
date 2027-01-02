@@ -1374,6 +1374,163 @@ export const REPERES = {
     { y: 1300, s: 0, titre: 'Un chevalier à Gougounet', recit: 'Le chevalier Guillaume-Pierre de Saint-Félix est seigneur de Gougounet, un domaine de Villefloure.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
     { y: 1348, s: 0, titre: 'Un château disparu', recit: 'Un texte cite le château de Gougounet, à Villefloure. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
   ] },
+  // Castans
+  '11075': { L: [
+    { y: 1584, s: 0, titre: 'Le château pris et repris', recit: 'Des huguenots, des protestants venus de Mazamet, prennent le château de Castans. Le 22 juillet, les catholiques du marquis de Mirepoix le reprennent.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1656, s: 0, titre: 'La chapelle Saint-Roch', recit: 'On construit une chapelle entre les hameaux de Laviale et Lafargue, à Castans. Elle est dédiée à saint Roch.', src: 'Commune de Castans', url: 'https://castans.fr/decouvrir-castans/' },
+    { y: 1860, s: 6, titre: 'L\'église de Laviale', recit: 'L\'église Notre-Dame de l\'Assomption, au hameau de Laviale, à Castans, est restaurée.', src: 'Commune de Castans', url: 'https://castans.fr/decouvrir-castans/' },
+  ] },
+  // Laprade
+  '11189': { L: [
+    { y: 1591, s: 0, titre: 'La famille de Couderc', recit: 'La famille de Couderc fait partie des seigneurs de Laprade. Elle y est encore en 1655.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1818, s: 10, titre: 'Laprade devient une commune', recit: 'Laprade devient une commune à part entière.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+  ] },
+  // Limousis
+  '11205': { L: [
+    { y: 1260, s: 0, titre: 'Le château de Limousis', recit: 'Un texte cite le château de Limousis. Une de ses tourelles porte aujourd\'hui l\'horloge du village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1648, s: 0, titre: 'Le puits du village', recit: 'Cette date est gravée sur le vieux puits de la place de Limousis.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1811, s: 10, titre: 'La grotte de Limousis', recit: 'On découvre la grotte de Limousis.', src: 'Grand Sud Insolite, page sur la grotte de Limousis', url: 'https://www.grandsudinsolite.fr/203--.html' },
+  ] },
+  // Plaigne
+  '11290': { L: [
+    { y: 1270, s: 0, titre: 'Le château de Plaigne', recit: 'Un texte cite le château de Plaigne.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1683, s: 0, titre: 'Plaigne et l\'ordre de Malte', recit: 'Le 24 mars, Anne de Plaigne vend le village. Le même jour, il passe à François-Paul de Béon Cazaux, qui y installe une maison de l\'ordre de Malte.', src: 'Christine Belcikowski, À Plaigne, un jour de mars', url: 'http://belcikowski.org/publications/?p=4588' },
+    { y: 1903, s: 6, titre: 'Le petit train passe', recit: 'Le tramway à vapeur de Castelnaudary à Belpech s\'arrête à Plaigne. Il roule jusqu\'en 1933.', src: 'Christine Belcikowski, À Plaigne, un jour de mars', url: 'http://belcikowski.org/publications/?p=4588' },
+  ] },
+  // Saint-Ferriol
+  '11341': { L: [
+    { y: 1155, s: 0, titre: 'Une église à Saint-Ferriol', recit: 'Un texte parle pour la première fois du lieu. Il cite une église dédiée à saint Ferréol, qui a donné son nom au village.', src: 'Site du château de Saint-Ferriol', url: 'https://www.st-ferriol.com/histoire.htm' },
+    { y: 1393, s: 0, titre: 'Le village est vendu', recit: 'Étienne Marty achète les terres de Saint-Ferriol et d\'Espinet, et en devient le seigneur.', src: 'Site du château de Saint-Ferriol', url: 'https://www.st-ferriol.com/histoire.htm' },
+    { y: 1586, s: 0, titre: 'Le seigneur blessé au combat', recit: 'François de Plaigne, seigneur de Saint-Ferriol, est blessé à mort à la bataille de Cruzy, pendant les guerres de Religion.', src: 'Site du château de Saint-Ferriol', url: 'https://www.st-ferriol.com/histoire.htm' },
+    { y: 1630, s: 0, titre: 'La cheminée d\'Anne de Mauléon', recit: 'Une grande cheminée du château de Saint-Ferriol porte cette date, le nom d\'Anne de Mauléon et celui de l\'artisan, Ferrand.', src: 'Site du château de Saint-Ferriol', url: 'https://www.st-ferriol.com/histoire.htm' },
+  ] },
+  // Albières
+  '11007': { L: [
+    { y: 1131, s: 0, titre: 'Albières apparaît', recit: 'C\'est la première mention d\'Albières. Amiel d\'Auriac promet fidélité à l\'archevêque de Narbonne.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1557, s: 0, titre: 'Le seigneur d\'Albières', recit: 'Audoin de Châteauneuf, seigneur d\'Albières, promet à son tour fidélité à l\'archevêque de Narbonne.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+  ] },
+  // Coustouge
+  '11110': { L: [
+    { y: 1271, s: 0, titre: 'Le château de Coustouge', recit: 'Un texte cite le château de Coustouge. Il en reste une salle voûtée, dans un angle du vieux village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 2025, s: 5, titre: 'Le village fuit le feu', recit: 'Le 5 août, un immense incendie part de Ribaute et gagne les Corbières. Les habitants de Coustouge sont évacués.', src: 'Feux de forêt, article du 5 août 2025', url: 'https://feuxdeforet.fr/2025/08/05/violent-feu-dans-laude-la-situation-a-19h30/' },
+  ] },
+  // Mouthoumet
+  '11260': { L: [
+    { y: 1263, s: 0, titre: 'Olivier de Termes vend', recit: 'Olivier de Termes vend le village et le château de Mouthoumet à Raymond d\'Aban. Sa famille les garde près de trois siècles.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1580, s: 0, titre: 'Une nouvelle famille', recit: 'Mouthoumet passe à la famille de Casamajour.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1857, s: 6, titre: 'Une nouvelle église', recit: 'Le 17 mai, l\'évêque de Carcassonne, Mgr de la Bouillerie, bénit l\'église de Mouthoumet, qui vient d\'être reconstruite.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1905, s: 6, titre: 'Le bout de la ligne', recit: 'Un tramway à vapeur relie Les Palais à Mouthoumet. Il transporte à la fois des voyageurs et des marchandises.', src: 'Site du village de Laroque-de-Fa', url: 'http://laroquedefa.fr/village/histoire.htm' },
+  ] },
+  // Belflou
+  '11030': { L: [
+    { y: 1206, s: 0, titre: 'Belflou apparaît', recit: 'C\'est la plus ancienne mention de Belflou.', src: 'Ministère de la Culture, notice PA00102555', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102555' },
+    { y: 1210, s: 0, titre: 'Belflou change de maître', recit: 'Simon de Montfort, chef de la croisade contre les cathares, donne Belflou au chevalier de Fontaines.', src: 'Ministère de la Culture, notice PA00102555', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102555' },
+    { y: 1581, s: 0, titre: 'Un capitaine protestant', recit: 'Pendant les guerres de Religion, un capitaine protestant occupe Belflou.', src: 'Ministère de la Culture, notice PA00102555', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102555' },
+  ] },
+  // Sallèles-Cabardès
+  '11368': { L: [
+    { y: 1260, s: 0, titre: 'Le château de Sallèles', recit: 'Un texte cite le château de Sallèles-Cabardès. Il n\'en reste que des pans de mur.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1947, s: 6, titre: 'Les gravures de la grotte', recit: 'Dans la grotte du Gazel, on découvre des chevaux et des bouquetins gravés par des hommes de la préhistoire.', src: 'Ministère de la Culture, notice PA00102898', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102898' },
+  ] },
+  // Taurize
+  '11387': { L: [
+    { y: 1260, s: 0, titre: 'Le château de Taurize', recit: 'Un texte cite le château de Taurize. Il en reste la tour, qui fait maintenant partie de l\'église.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
+    { y: 1778, s: 10, titre: 'La tour devient église', recit: 'On abat un mur de la vieille tour de Taurize pour la relier à une nouvelle nef, la grande salle de l\'église.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
+  ] },
+  // Feuilla
+  '11143': { L: [
+    { y: 1272, s: 0, titre: 'Le château de Feuilla', recit: 'Un texte cite le château de Feuilla.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1880, s: 6, titre: 'Le château aux habitants', recit: 'Vers cette date, la commune de Feuilla achète l\'ancien château des seigneurs.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Vignevieille
+  '11409': { L: [
+    { y: 1215, s: 0, titre: 'Un seigneur venu du Nord', recit: 'Après la croisade contre les cathares, Vignevieille est donné à Alain de Roucy. Il le tient de l\'abbaye de Lagrasse.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1261, s: 0, titre: 'Vignevieille vendu au roi', recit: 'Olivier de Termes, qui a repris Vignevieille, le vend au roi de France.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1708, s: 10, titre: 'Les platanes de la place', recit: 'On plante huit platanes sur la place de l\'église de Vignevieille.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+  ] },
+  // Cazalrenoux
+  '11087': { L: [
+    { y: 1269, s: 0, titre: 'Le prieuré de Barsa', recit: 'Des moines ont un prieuré à Barsa, près de Cazalrenoux. C\'est aujourd\'hui une ferme, avec les ruines d\'un château.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1317, s: 0, titre: 'Un nouvel évêque', recit: 'L\'église de Cazalrenoux dépend maintenant de l\'évêque de Mirepoix. Avant, elle dépendait de Toulouse, puis de Pamiers.', src: 'Ministère de la Culture, notice PA00102649', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102649' },
+  ] },
+  // Bouisse
+  '11044': { L: [
+    { y: 842, s: 0, titre: 'Un cadeau du roi', recit: 'Le roi Charles le Chauve donne Bouisse à Milon, un de ses fidèles.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1260, s: 0, titre: 'Bouisse à vendre', recit: 'Olivier de Termes reçoit l\'autorisation de vendre Bouisse à Pierre de Voisins, seigneur d\'Arques.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1660, s: 0, titre: 'Le château de Bouisse', recit: 'Vers cette date, le château actuel est construit ou refait pour la famille de Saint-Jean, baron de Bouisse.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1951, s: 6, titre: 'La famille Nelli au château', recit: 'La famille Nelli, de Carcassonne, achète le château de Bouisse.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+  ] },
+  // Fraisse-Cabardès
+  '11156': { L: [
+    { y: 1330, s: 0, titre: 'Le château de l\'évêque', recit: 'Un texte cite le château de Fraisse-Cabardès, bâti vers 1280. Il appartient aux évêques de Carcassonne.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1722, s: 10, titre: 'Le château démoli', recit: 'Trop vieux, le château de Fraisse-Cabardès est démoli.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Citou
+  '11092': { L: [
+    { y: 1183, s: 0, titre: 'Un château sur le rocher', recit: 'Un texte cite la place forte de Citou. Elle appartient à l\'abbaye de Caunes.', src: 'Ministère de la Culture, notice PA00102653', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102653' },
+    { y: 1236, s: 0, titre: 'La paroisse Saint-Jean', recit: 'L\'église Saint-Jean devient celle de la paroisse de Citou. Elle est bâtie tout près de l\'Argent-Double.', src: 'Ministère de la Culture, notice PA00102652', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102652' },
+    { y: 1854, s: 10, titre: 'Une église loin de l\'eau', recit: 'La rivière inonde trop souvent l\'église Saint-Jean. La paroisse de Citou s\'installe dans une nouvelle église. Les hameaux obtiennent de garder l\'ancienne.', src: 'Ministère de la Culture, notice PA00102652', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102652' },
+    { y: 2018, s: 5, titre: 'La crue d\'octobre', recit: 'Le 15 octobre, l\'Argent-Double déborde à Citou. L\'État relève la trace de l\'eau.', src: 'Repères de crues, site de l\'État', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/809960/site' },
+  ] },
+  // Greffeil
+  '11169': { L: [
+    { y: 1119, s: 0, titre: 'La première église', recit: 'Un texte cite une église à Greffeil. Il n\'en reste rien.', src: 'Ministère de la Culture, notice PA00102699', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102699' },
+    { y: 1724, s: 10, titre: 'On réclame un pont', recit: 'Le passage à gué du Lauquet est devenu dangereux. Chaque année, à partir de cette date, les habitants de Greffeil réclament un pont.', src: 'Ministère de la Culture, notice PA00102700', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102700' },
+    { y: 1769, s: 10, titre: 'Le pont sur le Lauquet', recit: 'Après plusieurs accidents graves, Greffeil a enfin son pont. Il a fallu attendre plus de quarante ans.', src: 'Ministère de la Culture, notice PA00102700', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102700' },
+  ] },
+  // Villarzel-du-Razès
+  '11417': { L: [
+    { y: 1212, s: 0, titre: 'Simon de Montfort donne Villarzel', recit: 'Simon de Montfort, chef de la croisade contre les cathares, donne le château et les terres de Villarzel à un de ses hommes, Philippe Golloinh.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1263, s: 0, titre: 'Un frère et une sœur en procès', recit: 'Guillaume Petri de Villarzel et sa sœur Gaillarde se disputent le château. Un accord met fin à la querelle.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+  ] },
+  // Rodome
+  '11317': { L: [
+    { y: 1573, s: 0, titre: 'Le château détruit', recit: 'Pendant les guerres de Religion, des protestants détruisent le château de Rodome.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1701, s: 10, titre: 'Il reste des murs', recit: 'Plus d\'un siècle après sa destruction, les murs du château de Rodome sont encore debout.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+  ] },
+  // La Serpent
+  '11376': { L: [
+    { y: 1319, s: 0, titre: 'Le premier château', recit: 'Un texte cite le château de La Serpent. Celui-là a disparu.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1577, s: 0, titre: 'Un seigneur en guerre', recit: 'Le seigneur de La Serpent est un des lieutenants du vicomte de Joyeuse. Il combat avec les catholiques.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1661, s: 0, titre: 'Le château d\'aujourd\'hui', recit: 'On commence à reconstruire le château de La Serpent. Pendant les guerres de Religion, l\'ancien avait servi de prison.', src: 'Ministère de la Culture, notice PA00102901', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102901' },
+  ] },
+  // Lafage
+  '11184': { L: [
+    { y: 960, s: 0, titre: 'Lafage apparaît', recit: 'Un texte cite les terres de Lafage.', src: 'Ministère de la Culture, notice PA00102709', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102709' },
+    { y: 1933, s: 6, titre: 'La tour garde l\'eau', recit: 'Il ne reste qu\'une tour du château de Lafage. La commune y installe un réservoir d\'eau.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+  ] },
+  // Rennes-le-Château
+  '11309': { L: [
+    { y: 1185, s: 0, titre: 'L\'église Sainte-Marie-Madeleine', recit: 'Un texte cite l\'église de Rennes-le-Château.', src: 'Ministère de la Culture, notice PA00132609', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00132609' },
+    { y: 1778, s: 10, titre: 'Le château aux quatre tours', recit: 'On décrit le château de Rennes : il a quatre tours, trois carrées et une ronde.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1887, s: 6, titre: 'Les travaux de l\'abbé Saunière', recit: 'Le curé, Bérenger Saunière, commence à refaire l\'église de Rennes-le-Château. Les travaux durent jusqu\'en 1897.', src: 'Diocèse de Carcassonne, Rennes-le-Château, rumeurs et vérités', url: 'https://www.aude.catholique.fr/paroisses/notre-dame-des-monts-de-la-haute-vallee/rennes-le-chateau-rumeurs-et-verites.pdf' },
+    { y: 1967, s: 6, titre: 'La légende du trésor', recit: 'Gérard de Sède publie L\'Or de Rennes. Ce livre rend célèbre la légende du trésor de l\'abbé Saunière.', src: 'Diocèse de Carcassonne, Rennes-le-Château, rumeurs et vérités', url: 'https://www.aude.catholique.fr/paroisses/notre-dame-des-monts-de-la-haute-vallee/rennes-le-chateau-rumeurs-et-verites.pdf' },
+  ] },
+  // Serres
+  '11377': { L: [
+    { y: 1940, s: 6, titre: 'La grande crue', recit: 'Le 17 octobre, la Rialsesse déborde à Serres. Une plaque sur le vieux pont marque la hauteur de l\'eau.', src: 'Repères de crues, site de l\'État', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624516/site' },
+    { y: 1947, s: 6, titre: 'Le château protégé', recit: 'L\'État protège le château de Serres et sa tour carrée de cinq étages.', src: 'Ministère de la Culture, notice PA00102902', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102902' },
+  ] },
+  // Labastide-en-Val
+  '11179': { L: [
+    { y: 1210, s: 0, titre: 'Les seigneurs chassés', recit: 'Pendant la croisade contre les cathares, les seigneurs de Labastide-en-Val perdent leurs terres. On les accuse d\'hérésie.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1777, s: 10, titre: 'Le vieux pont', recit: 'Une liste des ponts cite celui de Labastide-en-Val. Il est déjà noté comme « ancien ». Il sert à relier le village à son église.', src: 'Ministère de la Culture, notice PA00102705', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102705' },
+  ] },
+  // Montfort-sur-Boulzane
+  '11244': { L: [
+    { y: 1496, s: 0, titre: 'Le château détruit', recit: 'Pendant la guerre contre l\'Espagne, le château de Montfort-sur-Boulzane est détruit.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1594, s: 0, titre: 'Seize maisons', recit: 'Un texte décrit Montfort-sur-Boulzane : un château en ruine et seize maisons ou cabanes de bois.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+  ] },
+  // Arquettes-en-Val
+  '11016': { L: [
+    { y: 1110, s: 0, titre: 'Le vicomte et l\'abbé', recit: 'Bernard Aton, vicomte de Carcassonne, reconnaît qu\'il tient Arquettes-en-Val de l\'abbé de Lagrasse.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1300, s: 0, titre: 'Deux seigneurs à la fois', recit: 'Le roi et l\'abbaye de Lagrasse gouvernent ensemble Arquettes-en-Val.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Cubières-sur-Cinoble
+  '11112': { L: [
+    { y: 1215, s: 0, titre: 'Le château de Cubières', recit: 'Un texte cite le château de Cubières-sur-Cinoble, qui appartient à l\'archevêque de Narbonne. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1892, s: 6, titre: 'Une route dans la falaise', recit: 'La route des gorges de Galamus est finie. Des ouvriers suspendus à des cordes l\'ont creusée dans la roche, entre Cubières et Saint-Paul-de-Fenouillet.', src: 'Grand Sud Insolite, page sur les gorges de Galamus', url: 'https://www.grandsudinsolite.fr/2929--.html' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
