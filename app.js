@@ -2,7 +2,7 @@
 import { creerGravure } from './gravure.js?v=01011600';
 import { preparerPhoto } from './photo.js?v=12300555';
 import { connu, chargerNoms, duVillage, chercher, fiche as ficheDe, nomDe, age, compte, emmenes, net as netN } from './noms.js?v=12300555';
-import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=12300555';
+import { actif, BASE, ouvrirDepot, publies, montrerPublies } from './depot.js?v=01022071';
 import { REPERES, decorDe, sommet } from './reperes.js?v=01021990';
 import { charger, phrase, ouvrirFiche } from './commune.js?v=12300555';
 const $ = (i) => document.getElementById(i), nommerB = (b, t) => { if (b.querySelector('svg')) { b.setAttribute('aria-label', t); b.title = t; } else b.textContent = t; }, EPOQUES = [
@@ -78,6 +78,7 @@ function choisirEpoque(i, sec) { repere = null; $('evoc').textContent = mention(
   if (i === 4) tombee = setTimeout(() => { decor.aller(4); document.body.classList.add('nuit'); }, 8000); // 1944 : le jour, puis la nuit
   if (i === 2) { glas(); tombee = setTimeout(() => { decor.aller(2); $('recit').textContent = 'Les cheminées ne fument plus. Les hommes sont partis.'; }, 11000); } // 1914 : le départ, puis le village vidé
   $('epoque').textContent = `${EPOQUES[i][1]} (évocation)`; $('recit').textContent = plusIci()?.recit || EPOQUES[i][2]; document.body.classList.toggle('nuit', i === 0); marquer(); $('lire').hidden = !LUS[i]; $('lire').textContent = i === 5 ? 'Les autres guerres' : 'Lire les noms'; $('ph-ouvrir2').hidden = i !== 5; $('emmenes').hidden = i !== 4 || !connu(mere(ici)?.[4]); document.querySelectorAll('[data-v]').forEach((o) => o.setAttribute('aria-pressed', +o.dataset.v === +(i === 3 || i === 11))); faits(); regler(); taille(); }
+$('corriger').onclick = () => { const x = frise[rangT()]; ouvrirDepot({ code: ici[4], commune: ici[0], date: x && { y: x.y, titre: x.e == null ? x.titre : EPOQUES[x.e][1] } }, 'correction'); };
 $('dateP').onclick = () => ouvrirDepot({ code: ici[4], commune: ici[0] }, 'date');
 const jour = (n, sec) => { epoque = n ? 7 : 6; decor.aller(epoque, sec); document.body.classList.toggle('nuit', !!n); nommerB($('bascule'), n ? 'Revenir au jour' : 'Faire tomber la nuit'); soir = 1e9; regler(); };
 $('bascule').onclick = () => jour(epoque === 6);
