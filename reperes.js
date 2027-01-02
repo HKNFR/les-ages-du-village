@@ -1590,6 +1590,7 @@ export const REPERES = {
   '11174': { L: [
     { y: 1360, s: 0, titre: 'Le château des Ilhes', recit: 'Un texte cite le château des Ilhes. Il n\'existe plus.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
     { y: 1775, s: 10, titre: 'La maison du seigneur', recit: 'Vers cette date, M. Beynaguet de Pennautier, seigneur des Ilhes, a une belle maison dans le village.', src: 'Commune des Ilhes', url: 'https://mairielesilhescabardes.sitew.fr/' },
+    { y: 1944, s: 6, titre: 'La stèle de La Grave', recit: 'Le 8 août, l\'armée allemande attaque les résistants du maquis de Trassanel. Sept d\'entre eux sont exécutés aux Ilhes. Une stèle rappelle leur mort, au lieu-dit La Grave.', src: 'Archives de l\'Aude, exposition Résistances et clandestinité', url: 'https://pupille-orphelin.fr/wp-content/uploads/2020/08/resistance_et_clandestinite1.pdf' },
     { y: 1968, s: 6, titre: 'L\'ancienne manufacture brûle', recit: 'En mai, le feu détruit l\'ancienne manufacture de draps des Ilhes, qui servait encore à travailler la laine.', src: 'Commune des Ilhes', url: 'https://mairielesilhescabardes.sitew.fr/' },
   ] },
   // Labastide-Esparbairenque
@@ -1603,6 +1604,7 @@ export const REPERES = {
     { y: 1365, s: 0, titre: 'Le droit de faire du charbon', recit: 'Le 10 septembre, l\'abbé de Lagrasse permet aux habitants de Lairière de faire du charbon de bois.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
     { y: 1407, s: 0, titre: 'La tête du sanglier', recit: 'Un accord est signé : quand on prend un sanglier à Lairière, la tête et un quartier reviennent à l\'abbaye de Lagrasse.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
     { y: 1850, s: 10, titre: 'L\'église de Lairière', recit: 'On construit l\'église actuelle de Lairière.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1944, s: 6, titre: 'Le combat de Lairière', recit: 'Le 26 juillet, des résistants tombent sur une colonne allemande à l\'ouest de Lairière. Quatre d\'entre eux sont tués ou meurent de leurs blessures. Une stèle au bord de la route rappelle le combat.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
   ] },
   // Lanet
   '11187': { L: [
@@ -2459,6 +2461,7 @@ export const REPERES = {
     { y: 1260, s: 0, titre: 'Le seigneur de Trassanel', recit: 'Jordan de Cabaret est seigneur de Trassanel.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
     { y: 1661, s: 0, titre: 'L\'église Saint-Saturnin', recit: 'On construit l\'église Saint-Saturnin de Trassanel.', src: 'Communes du Cabardès, page sur Trassanel', url: 'http://communesducabardes.wifeo.com/trassanel.php' },
     { y: 1767, s: 10, titre: 'Le dernier seigneur', recit: 'Jean-Pierre de Rolland-Fourtou est seigneur de Trassanel. Il le reste jusqu\'à la Révolution.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
+    { y: 1944, s: 6, titre: 'La grotte du maquis', recit: 'Le 8 août, des résistants s\'arrêtent à la grotte de Trassanel. Peu après leur départ, l\'armée allemande les attaque. Une trentaine d\'hommes sont faits prisonniers, puis fusillés.', src: 'Archives de l\'Aude, exposition Résistances et clandestinité', url: 'https://pupille-orphelin.fr/wp-content/uploads/2020/08/resistance_et_clandestinite1.pdf' },
   ] },
   // Véraza
   '11406': { L: [
@@ -3170,6 +3173,11 @@ export const REPERES = {
     { y: 1220, s: 0, titre: 'Larmont aux Templiers', recit: 'Les terres de Larmont, au Castéra, sont données aux Templiers, des moines soldats.', src: 'Commune du Castéra, page Histoire et patrimoine', url: 'https://mairie-lecastera31.fr/fr/decouvrir-le-castera/histoire-et-patrimoine.html' },
     { y: 1466, s: 0, titre: 'Un capitaine au Castéra', recit: 'Le roi Louis XI garde Le Castéra. Un capitaine du roi en devient seigneur pour la vie.', src: 'Commune du Castéra, page Histoire et patrimoine', url: 'https://mairie-lecastera31.fr/fr/decouvrir-le-castera/histoire-et-patrimoine.html' },
     { y: 1525, s: 0, titre: 'Le président achète Le Castéra', recit: 'Jacques de Minut, premier président du parlement de Toulouse, achète la seigneurie du Castéra.', src: 'Commune du Castéra, page Histoire et patrimoine', url: 'https://mairie-lecastera31.fr/fr/decouvrir-le-castera/histoire-et-patrimoine.html' },
+  ] },
+  // Aunat
+  '11019': { L: [
+    { y: 1943, s: 6, titre: 'Un maquis à Aunat', recit: 'En mai, des Audois forment un groupe de résistants en montagne, le maquis du Roc Blanc. Plus tard, un autre naît dans la région : le maquis d\'Aunat.', src: 'Archives de l\'Aude, exposition Résistances et clandestinité', url: 'https://pupille-orphelin.fr/wp-content/uploads/2020/08/resistance_et_clandestinite1.pdf' },
+    { y: 1944, s: 6, titre: 'Des parachutes pour le maquis', recit: 'Les 6 et 13 août, des avions parachutent du matériel aux résistants, sur un terrain d\'Aunat. Le 17, ils partent aider à libérer l\'Aude.', src: 'BMGénéalogie, page sur le maquis d\'Aunat', url: 'https://bmgenealogie.com/maquis-daunat/' },
   ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
