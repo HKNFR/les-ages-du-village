@@ -1531,6 +1531,134 @@ export const REPERES = {
     { y: 1215, s: 0, titre: 'Le château de Cubières', recit: 'Un texte cite le château de Cubières-sur-Cinoble, qui appartient à l\'archevêque de Narbonne. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
     { y: 1892, s: 6, titre: 'Une route dans la falaise', recit: 'La route des gorges de Galamus est finie. Des ouvriers suspendus à des cordes l\'ont creusée dans la roche, entre Cubières et Saint-Paul-de-Fenouillet.', src: 'Grand Sud Insolite, page sur les gorges de Galamus', url: 'https://www.grandsudinsolite.fr/2929--.html' },
   ] },
+  // Belcastel-et-Buc
+  '11029': { L: [
+    { y: 1221, s: 0, titre: 'Le château de Belcastel', recit: 'Un texte cite le château de Belcastel.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1337, s: 0, titre: 'Les sœurs de Prouille', recit: 'Le monastère de Prouille achète une part de Belcastel. Ses religieuses en deviennent seigneurs, avec d\'autres.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Bessède-de-Sault
+  '11038': { L: [
+    { y: 1795, s: 10, titre: 'La forge de Gesse vendue', recit: 'Après la Révolution, la forge et les moulins de Gesse, à Bessède-de-Sault, sont vendus. La forge doit fournir du fer pour la guerre.', src: 'Ministère de la Culture, notice IA11001034', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001034' },
+    { y: 1857, s: 6, titre: 'La forge devient scierie', recit: 'À Gesse, on ne fabrique plus de fer. Le bâtiment de la forge devient une scierie.', src: 'Ministère de la Culture, notice IA11001034', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001034' },
+    { y: 1914, s: 6, titre: 'L\'usine électrique de Gesse', recit: 'L\'ingénieur Joachim Estrade et sa société construisent une usine à Gesse. L\'eau y fabrique de l\'électricité.', src: 'Ministère de la Culture, notice IA11001034', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11001034' },
+  ] },
+  // Bourigeole
+  '11046': { L: [
+    { y: 1130, s: 0, titre: 'Le château de Tournebouix', recit: 'Un texte cite le château de Tournebouix, un hameau de Bourigeole. Ses ruines se voient encore sur la colline.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1609, s: 0, titre: 'Le seigneur de Bourigeole', recit: 'Arnaud de Bellissens est seigneur de Bourigeole.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Camps-sur-l'Agly
+  '11065': { L: [
+    { y: 1241, s: 0, titre: 'Le seigneur se soumet au roi', recit: 'En mai, Pierre de Cucugnan se soumet au roi de France. Le château de Camps apparaît alors dans les textes.', src: 'Pays de la Vallée de l\'Agly, page sur Camps', url: 'https://spibeo.com/communes-communes-camps-sur-lagly/' },
+    { y: 1247, s: 0, titre: 'Le château rendu', recit: 'Le château de Camps est rendu à Pierre de Cucugnan.', src: 'Pays de la Vallée de l\'Agly, page sur Camps', url: 'https://spibeo.com/communes-communes-camps-sur-lagly/' },
+  ] },
+  // Cassaignes
+  '11073': { L: [
+    { y: 1080, s: 0, titre: 'Le village retourne aux moines', recit: 'Le monastère de Saint-Hilaire récupère Cassaignes, qui lui avait déjà appartenu.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1230, s: 0, titre: 'Un château sur le rocher blanc', recit: 'On dit que le château de Cassaignes date d\'environ cette année. Il en reste des ruines sur un rocher blanc, au sud du village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Caunettes-en-Val
+  '11083': { L: [
+    { y: 1260, s: 0, titre: 'Le village rendu à l\'abbaye', recit: 'Olivier de Termes rend Caunettes-en-Val à l\'abbaye de Lagrasse.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1324, s: 0, titre: 'Le château de Caunettes', recit: 'Un texte cite le château de Caunettes-en-Val. C\'est peut-être l\'ancien presbytère, la maison du curé.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1647, s: 0, titre: 'Le curé achète une part', recit: 'Les religieuses de Lézignan vendent leur part de Caunettes-en-Val au curé, Dominique Baudema. Il la revend ensuite.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Counozouls
+  '11104': { L: [
+    { y: 1894, s: 6, titre: 'La forêt change de mains', recit: 'Le 30 juillet, la forêt de Counozouls passe du baron de la Rochefoucauld à un certain Jodot. Il conteste les droits des habitants sur les bois et les pâturages.', src: 'Commune de Counozouls', url: 'https://www.counozouls.fr/histoire/' },
+    { y: 1903, s: 6, titre: 'Le village se révolte', recit: 'Le 17 juillet, les habitants de Counozouls chassent les experts envoyés à cause de la forêt. Ils achètent même des fusils.', src: 'Commune de Counozouls', url: 'https://www.counozouls.fr/histoire/' },
+    { y: 1904, s: 6, titre: 'La forêt aux habitants', recit: 'En mai, les habitants de Counozouls créent un syndicat pour la forêt. Le 4 juin, Jodot vend. Le syndicat possède la forêt aujourd\'hui.', src: 'Commune de Counozouls', url: 'https://www.counozouls.fr/histoire/' },
+  ] },
+  // Coustaussa
+  '11109': { L: [
+    { y: 1157, s: 0, titre: 'Le château reconstruit', recit: 'En juin, le vicomte Raymond Trencavel donne la terre de Coustaussa à Pierre de Villar, qui reconstruit le château.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1807, s: 10, titre: 'Le château vendu', recit: 'Le château de Coustaussa est vendu. Quelques années plus tard, on le démolit pour en tirer des matériaux.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Escouloubre
+  '11127': { L: [
+    { y: 1793, s: 10, titre: 'Les premiers bains', recit: 'M. Courrent, officier de santé, fait construire les premiers bâtiments près des sources chaudes d\'Escouloubre.', src: 'Ministère de la Culture, notice IA11000261', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11000261' },
+    { y: 1853, s: 10, titre: 'L\'église refaite', recit: 'L\'église d\'Escouloubre menace de tomber. L\'abbé Esperonnat, qui revient de Rome, la fait refaire en s\'inspirant des églises de là-bas.', src: 'Ministère de la Culture, notice PA00102678', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102678' },
+    { y: 1908, s: 6, titre: 'Les bains à la mode', recit: 'Cette année-là, 2 500 personnes viennent se soigner aux bains d\'Escouloubre.', src: 'Ministère de la Culture, notice IA11000261', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11000261' },
+    { y: 1984, s: 6, titre: 'La fin des bains', recit: 'Les bains d\'Escouloubre s\'arrêtent pour de bon.', src: 'Ministère de la Culture, notice IA11000261', url: 'https://pop.culture.gouv.fr/notice/merimee/IA11000261' },
+  ] },
+  // Fournes-Cabardès
+  '11154': { L: [
+    { y: 1260, s: 0, titre: 'Le château cédé au roi', recit: 'Jordan de Cabaret cède au roi de France le château de Fournes, qu\'il tenait de son père.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1644, s: 0, titre: 'Les habitants et le roi', recit: 'Les habitants de Fournes jurent fidélité au roi.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Les Ilhes
+  '11174': { L: [
+    { y: 1360, s: 0, titre: 'Le château des Ilhes', recit: 'Un texte cite le château des Ilhes. Il n\'existe plus.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
+    { y: 1775, s: 10, titre: 'La maison du seigneur', recit: 'Vers cette date, M. Beynaguet de Pennautier, seigneur des Ilhes, a une belle maison dans le village.', src: 'Commune des Ilhes', url: 'https://mairielesilhescabardes.sitew.fr/' },
+    { y: 1968, s: 6, titre: 'L\'ancienne manufacture brûle', recit: 'En mai, le feu détruit l\'ancienne manufacture de draps des Ilhes, qui servait encore à travailler la laine.', src: 'Commune des Ilhes', url: 'https://mairielesilhescabardes.sitew.fr/' },
+  ] },
+  // Labastide-Esparbairenque
+  '11180': { L: [
+    { y: 1260, s: 0, titre: 'Le château cédé', recit: 'Jordan de Cabaret cède le château du village, qu\'il tenait de son père. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1522, s: 0, titre: 'L\'église Saint-André', recit: 'Cette date est gravée dans l\'église Saint-André, à Labastide-Esparbairenque. C\'est l\'année de sa construction.', src: 'Ministère de la Culture, notice PA00102707', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102707' },
+    { y: 1699, s: 0, titre: 'Une chapelle dans le village', recit: 'Une chapelle est bâtie dans Labastide-Esparbairenque. L\'église Saint-André est peu à peu abandonnée.', src: 'Ministère de la Culture, notice PA00102707', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102707' },
+  ] },
+  // Lairière
+  '11186': { L: [
+    { y: 1365, s: 0, titre: 'Le droit de faire du charbon', recit: 'Le 10 septembre, l\'abbé de Lagrasse permet aux habitants de Lairière de faire du charbon de bois.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1407, s: 0, titre: 'La tête du sanglier', recit: 'Un accord est signé : quand on prend un sanglier à Lairière, la tête et un quartier reviennent à l\'abbaye de Lagrasse.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1850, s: 10, titre: 'L\'église de Lairière', recit: 'On construit l\'église actuelle de Lairière.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+  ] },
+  // Lanet
+  '11187': { L: [
+    { y: 1260, s: 0, titre: 'Lanet à vendre', recit: 'Olivier de Termes reçoit l\'autorisation de vendre le château de Lanet à Pierre de Voisins, seigneur d\'Arques.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1576, s: 0, titre: 'La famille de Grave', recit: 'Vers cette date, le château de Lanet quitte la famille d\'Arse et passe à la famille de Grave.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+  ] },
+  // Maisons
+  '11213': { L: [
+    { y: 1215, s: 0, titre: 'Un seigneur venu du Nord', recit: 'Le village de Maisons, qui était à l\'abbaye de Lagrasse, est donné à Alain de Roucy, seigneur de Termes.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1653, s: 0, titre: 'Une vieille porte', recit: 'Cette date est gravée sur une vieille maison du village. C\'était peut-être celle du seigneur.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1838, s: 10, titre: 'La mine du Canal', recit: 'La mine du Canal ouvre à Maisons. Le village a alors trois moulins et vingt-sept bergeries.', src: 'Montrouch Organic, page sur le passé de Maisons (en anglais)', url: 'https://montrouchorganic.com/decline-maisons-hautes-corbieres/' },
+  ] },
+  // Marquein
+  '11218': { L: [
+    { y: 1464, s: 0, titre: 'Une maison forte', recit: 'Rogier de Roquefort déclare ses biens. Il a une maison fortifiée à Marquein, et un pigeonnier posé sur quatre piliers.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1539, s: 0, titre: 'Le château de Dauphine', recit: 'Dauphine de Montbrun, veuve de Jean de Roquefort, fait construire un nouveau château à Marquein.', src: 'Ministère de la Culture, notice PA00102759', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102759' },
+    { y: 1579, s: 0, titre: 'Une reine en visite', recit: 'La reine Catherine de Médicis s\'arrête au château de Marquein. Henri de Navarre, le futur roi Henri IV, y vient aussi.', src: 'Ministère de la Culture, notice PA00102759', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102759' },
+  ] },
+  // Miraval-Cabardès
+  '11232': { L: [
+    { y: 1270, s: 0, titre: 'Le château de Miraval', recit: 'Un texte cite le château de Miraval-Cabardès. Un escalier taillé dans le rocher mène à ses ruines.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1975, s: 6, titre: 'L\'évêque de pierre', recit: 'La statue d\'un évêque, sculptée au XVIe siècle, est classée monument historique. On la voit dans l\'église de Miraval-Cabardès.', src: 'Communes du Cabardès, page sur Miraval', url: 'http://communesducabardes.wifeo.com/miraval-cabardes.php' },
+  ] },
+  // Rouffiac-des-Corbières
+  '11326': { L: [
+    { y: 1215, s: 0, titre: 'Rouffiac passe au roi', recit: 'Rouffiac-des-Corbières est réuni aux terres du roi de France.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1272, s: 0, titre: 'Le château de Rouffiac', recit: 'Un texte cite le château de Rouffiac-des-Corbières, à l\'entrée du village. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1924, s: 6, titre: 'La cave des vignerons', recit: 'Soixante vignerons créent la cave coopérative de Rouffiac-des-Corbières. Ses bâtiments ont été rasés depuis.', src: 'Caves coopératives, page sur Rouffiac', url: 'https://www.cavescooperatives.fr/article-rouffiac-des-corbieres-aude-67347890.html' },
+  ] },
+  // Saint-Amans
+  '11331': { L: [
+    { y: 1477, s: 0, titre: 'Un comté', recit: 'Le roi fait de Saint-Amans un comté.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1609, s: 0, titre: 'Le retour au roi', recit: 'Saint-Amans revient sous l\'autorité du roi.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+  ] },
+  // Saint-Just-et-le-Bézu
+  '11350': { L: [
+    { y: 1210, s: 0, titre: 'Le château est pris', recit: 'Pendant la croisade contre les cathares, le château du Bézu est pris.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1231, s: 0, titre: 'Un nom ancien', recit: 'Un texte appelle le château du Bézu « castrum de Abedum ». Le nom du village vient sans doute de là.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1573, s: 0, titre: 'Le manoir de Tripliés', recit: 'Pendant les guerres de Religion, des protestants détruisent une partie du manoir de Tripliés, à Saint-Just-et-le-Bézu.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+  ] },
+  // Saint-Louis-et-Parahou
+  '11352': { L: [
+    { y: 1300, s: 0, titre: 'Un bourg pour le roi', recit: 'Le roi et Guillaume de Castelpore s\'entendent pour créer un bourg. Il s\'appellera Saint-Louis.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1536, s: 0, titre: 'Le château brûle', recit: 'Les Espagnols brûlent le château de Saint-Louis. Rebâti ensuite, il est devenu une ferme.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+  ] },
+  // Salvezines
+  '11373': { L: [
+    { y: 954, s: 0, titre: 'L\'église du Caunil', recit: 'L\'église du Caunil, un hameau de Salvezines, appartient à l\'abbaye de Saint-Martin-Lys.', src: 'Pyrénées Audoises Tourisme, page sur Salvezines', url: 'https://www.pyreneesaudoises.com/nos-villages/salvezines/' },
+    { y: 1867, s: 6, titre: 'Salvezines devient une commune', recit: 'Le 24 juillet, Salvezines devient une commune. C\'était un hameau de Puilaurens.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+  ] },
+  // Termes
+  '11388': { L: [
+    { y: 1210, s: 0, titre: 'Quatre mois de siège', recit: 'Simon de Montfort, chef de la croisade contre les cathares, assiège le château de Termes de la fin juillet au 23 novembre, puis le prend.', src: 'Site du château de Termes', url: 'https://guide.chateau-termes.com/rappel-chronologique.html' },
+    { y: 1653, s: 0, titre: 'Le château démoli', recit: 'Le roi fait démolir la forteresse de Termes. Un maçon de Limoux s\'en charge.', src: 'Site du château de Termes', url: 'https://guide.chateau-termes.com/rappel-chronologique.html' },
+    { y: 1989, s: 6, titre: 'Un franc pour un château', recit: 'La commune de Termes achète les ruines du château pour un franc symbolique. Trois ans plus tard, elles ouvrent aux visiteurs.', src: 'Site du château de Termes', url: 'https://guide.chateau-termes.com/rappel-chronologique.html' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
