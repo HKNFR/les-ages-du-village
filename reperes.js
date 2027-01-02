@@ -1281,6 +1281,99 @@ export const REPERES = {
     { y: 1210, s: 0, titre: 'Le village résiste', recit: 'Simon de Montfort, chef de la croisade contre les cathares, prend Bellegarde après une forte résistance. Le village avait alors deux portes.', src: 'Communauté de communes Razès-Malepère, le tour du Razès', url: 'https://www.yumpu.com/fr/document/view/20123331/tour-razespdf-communaute-de-communes-razes-malepere' },
     { y: 1912, s: 6, titre: 'La mairie et l\'école', recit: 'C\'est l\'année de naissance du bâtiment qui réunit la mairie et l\'école de Bellegarde. La commune a annoncé la fête de ses cent ans pour 2012.', src: 'Bellegarde-du-Razès, mon village (blog local)', url: 'https://bellegardedurazes-monvillage.blogspot.com/2012/01/' },
   ] },
+  // Cucugnan
+  '11113': { L: [
+    { y: 1255, s: 0, titre: 'Quéribus passe au roi', recit: 'Le château de Quéribus, perché au-dessus de Cucugnan, passe au roi Saint Louis. Il y place vingt hommes d\'armes pour garder le col.', src: 'Ministère de la Culture, notice PA00102667', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102667' },
+    { y: 1692, s: 0, titre: 'Le moulin à vent', recit: 'C\'est la première trace écrite du moulin à vent de Cucugnan. Il appartient aux seigneurs du village jusqu\'à la Révolution.', src: 'Grand Sud Insolite, page sur Cucugnan', url: 'https://www.grandsudinsolite.fr/213-11-aude-cucugnan-bonjour-monsieur-le-cure.html' },
+    { y: 2003, s: 5, titre: 'Le moulin tourne à nouveau', recit: 'Le moulin de Cucugnan, longtemps en ruine, est réparé. Ses ailes de bois et de toile se remettent à tourner.', src: 'Grand Sud Insolite, page sur Cucugnan', url: 'https://www.grandsudinsolite.fr/213-11-aude-cucugnan-bonjour-monsieur-le-cure.html' },
+  ] },
+  // Duilhac-sous-Peyrepertuse
+  '11123': { L: [
+    { y: 842, s: 0, titre: 'La pierre percée', recit: 'Un texte cite Peyrepertuse pour la première fois. Son nom veut dire « la pierre percée ».', src: 'Site du château de Peyrepertuse', url: 'https://www.peyrepertuse.com/monument/' },
+    { y: 1240, s: 0, titre: 'Le seigneur se rend', recit: 'Guillaume de Peyrepertuse s\'était révolté contre le roi. Le 16 novembre, il se soumet, et sa forteresse, au-dessus de Duilhac, devient royale.', src: 'Site du château de Peyrepertuse', url: 'https://www.peyrepertuse.com/monument/' },
+    { y: 1242, s: 0, titre: 'L\'escalier de Saint Louis', recit: 'Le roi Louis IX fait tailler un escalier dans le rocher pour monter à la partie haute de Peyrepertuse.', src: 'Site du château de Peyrepertuse', url: 'https://www.peyrepertuse.com/monument/' },
+    { y: 1806, s: 10, titre: 'Le moulin emporté', recit: 'Vers cette date, une crue emporte le moulin de Ribaute, à Duilhac. François Cartade, le meunier, le reconstruit.', src: 'Site du château de Peyrepertuse, moulin de Ribaute', url: 'https://www.peyrepertuse.com/le-moulin-de-ribaute/' },
+  ] },
+  // Fontjoncouse
+  '11152': { L: [
+    { y: 793, s: 0, titre: 'Jean défriche la terre', recit: 'Jean, venu d\'Espagne, reçoit le droit de défricher ces terres sauvages et de les garder. Il construit une église : c\'est le début de Fontjoncouse.', src: 'Ministère de la Culture, notice PA00102695', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102695' },
+    { y: 1106, s: 0, titre: 'Un village fortifié', recit: 'Un texte parle pour la première fois de la place forte de Fontjoncouse. Une porte des remparts pourrait dater de ce siècle.', src: 'Ministère de la Culture, notice PA00102695', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102695' },
+    { y: 1992, s: 5, titre: 'L\'auberge du Vieux Puits', recit: 'En juin, Gilles et Marie-Christine Goujon ouvrent leur auberge à Fontjoncouse. Les clients sont rares au début. Elle deviendra une table célèbre.', src: 'Slate, portrait de Gilles Goujon', url: 'https://www.slate.fr/story/11493/gastronomie-chef-inconnu-gilles-goujon-fontjoncouse-aude' },
+  ] },
+  // Félines-Termenès
+  '11137': { L: [
+    { y: 1261, s: 0, titre: 'Félines et le roi', recit: 'Félines appartenait à Olivier de Termes. Le roi Louis IX l\'autorise à vendre le village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1285, s: 0, titre: 'L\'église Notre-Dame', recit: 'C\'est la plus ancienne mention de l\'église de Félines. Elle dépendait sans doute des chevaliers de Saint-Jean.', src: 'Ministère de la Culture, notice PA00102686', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102686' },
+  ] },
+  // Lespinassière
+  '11200': { L: [
+    { y: 1183, s: 0, titre: 'Le château sur le rocher', recit: 'Un texte cite le château de Lespinassière. Sa tour carrée domine toujours le village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1930, s: 6, titre: 'La rivière emporte l\'église', recit: 'En mars, l\'Argent-Double en crue emporte l\'église et le cimetière de Lespinassière.', src: 'Commune de Lespinassière', url: 'https://www.lespinassiere.com/pages/tourisme/a-decouvrir/les-eglises/ancienne-eglise.html' },
+    { y: 1935, s: 6, titre: 'Une église Art déco', recit: 'Une nouvelle église est construite à Lespinassière. Noël Garrigue peint ses grandes fresques.', src: 'Fondation du patrimoine', url: 'https://www.fondation-patrimoine.org/les-projets/eglise-notre-dame-de-la-nativite-lespinassiere/63383' },
+    { y: 1999, s: 5, titre: 'Les pierres reviennent', recit: 'En novembre, une nouvelle crue fait réapparaître des pierres de l\'église emportée en 1930. Des habitants les mettent à l\'abri.', src: 'Commune de Lespinassière', url: 'https://www.lespinassiere.com/pages/tourisme/a-decouvrir/les-eglises/ancienne-eglise.html' },
+  ] },
+  // Padern
+  '11270': { L: [
+    { y: 899, s: 0, titre: 'Un cadeau du roi', recit: 'Le roi Charles le Simple donne Padern à l\'abbaye de Lagrasse. Les moines le gardent près de 700 ans.', src: 'Châteaux forts et manoirs, page sur Padern', url: 'http://www.chateau-fort-manoir-chateau.eu/chateaux-aude-chateau-cathare-a-padern-chateau-de-padern.html' },
+    { y: 1285, s: 0, titre: 'Le château de Padern', recit: 'Un texte cite le château de Padern, sur son rocher au-dessus du village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3525' },
+    { y: 1579, s: 0, titre: 'La famille de Vic', recit: 'Jean-Pierre de Vic, venu de Gérone, en Catalogne, devient seigneur de Padern. Sa famille reconstruit le château.', src: 'Châteaux forts et manoirs, page sur Padern', url: 'http://www.chateau-fort-manoir-chateau.eu/chateaux-aude-chateau-cathare-a-padern-chateau-de-padern.html' },
+  ] },
+  // Laroque-de-Fa
+  '11191': { L: [
+    { y: 1167, s: 0, titre: 'Un seigneur au village', recit: 'Bernard de Balbonne est seigneur de Laroque-de-Fa.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1240, s: 0, titre: 'Olivier de Termes se réfugie', recit: 'Olivier de Termes a attaqué Carcassonne avec les ennemis du roi. L\'armée royale le poursuit jusqu\'à Laroque-de-Fa et prend le château.', src: 'Site du village de Laroque-de-Fa', url: 'http://laroquedefa.fr/village/histoire.htm' },
+    { y: 1905, s: 6, titre: 'Le petit train arrive', recit: 'Un tramway à vapeur relie Les Palais à Mouthoumet. À Laroque-de-Fa, la locomotive s\'arrête pour prendre de l\'eau.', src: 'Site du village de Laroque-de-Fa', url: 'http://laroquedefa.fr/village/histoire.htm' },
+  ] },
+  // Soulatgé
+  '11384': { L: [
+    { y: 1073, s: 0, titre: 'Soulatgé apparaît', recit: 'C\'est la première fois qu\'un texte cite Soulatgé.', src: 'Commune de Soulatgé', url: 'http://mairiesoulatge.blogspot.com/p/blog-page.html' },
+    { y: 1655, s: 0, titre: 'Naissance d\'un savant', recit: 'Le 16 janvier, Bernard de Montfaucon naît au château de Soulatgé. Ce moine sera un des pionniers de l\'archéologie.', src: 'Commune de Soulatgé', url: 'http://mairiesoulatge.blogspot.com/p/blog-page.html' },
+    { y: 1853, s: 10, titre: 'L\'orage frappe le clocher', recit: 'Un orage a abîmé le clocher de Soulatgé, qui menace de tomber. Il faut le reconstruire. Les travaux finissent en 1858.', src: 'Commune de Soulatgé', url: 'http://mairiesoulatge.blogspot.com/p/blog-page.html' },
+    { y: 1899, s: 6, titre: 'Un prix pour l\'eau des jardins', recit: 'En mai, les habitants qui arrosent ensemble leurs terres gagnent un diplôme et 200 francs à un concours agricole.', src: 'Commune de Soulatgé', url: 'http://mairiesoulatge.blogspot.com/p/blog-page.html' },
+  ] },
+  // Roquecourbe-Minervois
+  '11318': { L: [
+    { y: 1217, s: 0, titre: 'Le château de Roquecourbe', recit: 'Un texte cite le château de Roquecourbe. Celui d\'aujourd\'hui a été rebâti plus tard.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1298, s: 0, titre: 'Les seigneurs de Montbrun', recit: 'La famille de Montbrun devient maîtresse de Roquecourbe. Elle le reste jusqu\'en 1558.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1925, s: 6, titre: 'Un peintre dans la chapelle', recit: 'Le peintre Henri-Justin Marrey complète le décor de la chapelle du château de Roquecourbe.', src: 'Ministère de la Culture, notice PA11000031', url: 'https://pop.culture.gouv.fr/notice/merimee/PA11000031' },
+  ] },
+  // Plavilla
+  '11291': { L: [
+    { y: 1207, s: 0, titre: 'L\'église de l\'Espinoux', recit: 'Un texte cite cette église, près de Plavilla. Vendue à la Révolution, elle a perdu son toit. Il en reste des ruines.', src: 'Ministère de la Culture, notice PA00102862', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102862' },
+    { y: 1731, s: 10, titre: 'Le chœur réparé', recit: 'On répare le fond de l\'église de l\'Espinoux. La différence avec les murs d\'origine se voit encore.', src: 'Ministère de la Culture, notice PA00102862', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102862' },
+  ] },
+  // Gramazie
+  '11167': { L: [
+    { y: 932, s: 0, titre: 'Une église à Gramazie', recit: 'Un texte cite une église à Gramazie. C\'est sa plus ancienne mention.', src: 'Ministère de la Culture, notice PA00102698', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102698' },
+    { y: 1609, s: 0, titre: 'Le clocher s\'écroule', recit: 'Le clocher de Gramazie tombe et abîme une partie de l\'église. Elle est ensuite reconstruite, sans doute plus large.', src: 'Ministère de la Culture, notice PA00102698', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102698' },
+  ] },
+  // Molleville
+  '11238': { L: [
+    { y: 1531, s: 0, titre: 'Les Molleville au château', recit: 'La famille de Molleville s\'installe au château. Elle y vit plus de trois siècles, jusqu\'en 1875.', src: 'Ministère de la Culture, notice PA00102772', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102772' },
+    { y: 1757, s: 10, titre: 'Le château refait', recit: 'Le château de Molleville est refait. La plupart de ses portes et fenêtres datent de cette année.', src: 'Châteaux forts et manoirs, page sur Molleville', url: 'http://www.chateau-fort-manoir-chateau.eu/chateaux-aude-chateau-a-molleville-chateau-de-molleville.html' },
+  ] },
+  // Hounoux
+  '11173': { L: [
+    { y: 1213, s: 0, titre: 'Deux frères seigneurs', recit: 'Les frères Pierre et Guillaume Honoso sont seigneurs d\'Hounoux. Leur ancien château sert aujourd\'hui de mairie.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
+    { y: 1522, s: 0, titre: 'Un archer pour le roi', recit: 'Quand le roi appelle son armée, le seigneur d\'Hounoux doit servir comme archer.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
+  ] },
+  // Villanière
+  '11411': { L: [
+    { y: 1360, s: 0, titre: 'Le château de Villanière', recit: 'Un texte cite le château de Villanière. Il a été très transformé, et partagé entre plusieurs propriétaires.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1793, s: 10, titre: 'Les terres du seigneur vendues', recit: 'Louis-Ambroise de Ferluc, seigneur de Villanière, meurt en août. Ses terres sont vendues en petits morceaux.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1912, s: 6, titre: 'L\'usine de la mine', recit: 'La Société des mines de l\'Aude met en route son usine de Villanière.', src: 'Salsigne, mines et mémoire', url: 'https://www.salsigneminesetmemoire.fr/historique/' },
+    { y: 2004, s: 5, titre: 'La mine ferme', recit: 'En décembre, la mine d\'or de Salsigne et Villanière ferme pour de bon. La tour du puits Castan a été gardée.', src: 'Salsigne, mines et mémoire', url: 'https://www.salsigneminesetmemoire.fr/historique/' },
+  ] },
+  // Villebazy
+  '11420': { L: [
+    { y: 1034, s: 0, titre: 'Villebazy aux moines', recit: 'Villebazy, qui était aux comtes de Carcassonne, passe à l\'abbaye de Saint-Hilaire.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1748, s: 10, titre: 'Les moines s\'en vont', recit: 'Après sept siècles, l\'abbaye de Saint-Hilaire n\'est plus maîtresse de Villebazy.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+  ] },
+  // Villefloure
+  '11423': { L: [
+    { y: 1300, s: 0, titre: 'Un chevalier à Gougounet', recit: 'Le chevalier Guillaume-Pierre de Saint-Félix est seigneur de Gougounet, un domaine de Villefloure.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1348, s: 0, titre: 'Un château disparu', recit: 'Un texte cite le château de Gougounet, à Villefloure. Il n\'en reste aucune trace.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
