@@ -1292,7 +1292,7 @@ export const REPERES = {
     { y: 842, s: 0, titre: 'La pierre percée', recit: 'Un texte cite Peyrepertuse pour la première fois. Son nom veut dire « la pierre percée ».', src: 'Site du château de Peyrepertuse', url: 'https://www.peyrepertuse.com/monument/' },
     { y: 1240, s: 0, titre: 'Le seigneur se rend', recit: 'Guillaume de Peyrepertuse s\'était révolté contre le roi. Le 16 novembre, il se soumet, et sa forteresse, au-dessus de Duilhac, devient royale.', src: 'Site du château de Peyrepertuse', url: 'https://www.peyrepertuse.com/monument/' },
     { y: 1242, s: 0, titre: 'L\'escalier de Saint Louis', recit: 'Le roi Louis IX fait tailler un escalier dans le rocher pour monter à la partie haute de Peyrepertuse.', src: 'Site du château de Peyrepertuse', url: 'https://www.peyrepertuse.com/monument/' },
-    { y: 1806, s: 10, titre: 'Le moulin emporté', recit: 'Vers cette date, une crue emporte le moulin de Ribaute, à Duilhac. François Cartade, le meunier, le reconstruit.', src: 'Site du château de Peyrepertuse, moulin de Ribaute', url: 'https://www.peyrepertuse.com/le-moulin-de-ribaute/' },
+    { y: 1806, s: 10, titre: 'Le moulin reconstruit', recit: 'Une crue a emporté le moulin de Ribaute, à Duilhac. Vers cette date, il est reconstruit en planches. François Cartade l'avait bâti et le fait tourner jusqu'en 1826.', src: 'Site du château de Peyrepertuse, moulin de Ribaute', url: 'https://www.peyrepertuse.com/le-moulin-de-ribaute/' },
   ] },
   // Fontjoncouse
   '11152': { L: [
@@ -1345,7 +1345,7 @@ export const REPERES = {
   // Gramazie
   '11167': { L: [
     { y: 932, s: 0, titre: 'Une église à Gramazie', recit: 'Un texte cite une église à Gramazie. C\'est sa plus ancienne mention.', src: 'Ministère de la Culture, notice PA00102698', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102698' },
-    { y: 1609, s: 0, titre: 'Le clocher s\'écroule', recit: 'Le clocher de Gramazie tombe et abîme une partie de l\'église. Elle est ensuite reconstruite, sans doute plus large.', src: 'Ministère de la Culture, notice PA00102698', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102698' },
+    { y: 1609, s: 0, titre: 'Le clocher s\'écroule', recit: 'Le clocher de Gramazie tombe et abîme une partie de l\'église. Cette partie est ensuite reconstruite, sans doute plus large.', src: 'Ministère de la Culture, notice PA00102698', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102698' },
   ] },
   // Molleville
   '11238': { L: [
