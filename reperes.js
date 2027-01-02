@@ -3611,6 +3611,357 @@ export const REPERES = {
     { y: 1943, s: 6, titre: 'Un maquis à Aunat', recit: 'En mai, des Audois forment un groupe de résistants en montagne, le maquis du Roc Blanc. Plus tard, un autre naît dans la région : le maquis d\'Aunat.', src: 'Archives de l\'Aude, exposition Résistances et clandestinité', url: 'https://pupille-orphelin.fr/wp-content/uploads/2020/08/resistance_et_clandestinite1.pdf' },
     { y: 1944, s: 6, titre: 'Des parachutes pour le maquis', recit: 'Les 6 et 13 août, des avions parachutent du matériel aux résistants, sur un terrain d\'Aunat. Le 17, ils partent aider à libérer l\'Aude.', src: 'BMGénéalogie, page sur le maquis d\'Aunat', url: 'https://bmgenealogie.com/maquis-daunat/' },
   ] },
+  // Haute-Garonne, lot 4
+  // Brignemont
+  '31090': { L: [
+    { y: 1740, s: 10, titre: 'Le moulin à vent', recit: 'On construit le moulin à vent de Brignemont.', src: 'Fédération des moulins de France, article sur Brignemont', url: 'https://fdmf.fr/brignemont-haute-garonne-il-y-a-20-ans-le-moulin-de-brignemont-etait-restaure/' },
+    { y: 1991, s: 5, titre: 'Le moulin protégé', recit: 'Le moulin de Brignemont est classé monument historique.', src: 'Fédération des moulins de France, article sur Brignemont', url: 'https://fdmf.fr/brignemont-haute-garonne-il-y-a-20-ans-le-moulin-de-brignemont-etait-restaure/' },
+    { y: 1996, s: 5, titre: 'Le moulin restauré', recit: 'Gilles Korczyk, son propriétaire, fait restaurer le moulin de Brignemont. Les Compagnons du Devoir l\'aident.', src: 'Fédération des moulins de France, article sur Brignemont', url: 'https://fdmf.fr/brignemont-haute-garonne-il-y-a-20-ans-le-moulin-de-brignemont-etait-restaure/' },
+  ] },
+  // Saint-Marcet
+  '31502': { L: [
+    { y: 1939, s: 6, titre: 'Le premier gaz de France', recit: 'On découvre du gaz à Latoue, à Saint-Marcet et à Aulon. C\'est le premier gisement français.', src: 'Journées du patrimoine, page sur le village d\'Aulon', url: 'https://www.journees-du-patrimoine.com/SITE/village-aulon--aulon-382890.htm' },
+    { y: 1956, s: 6, titre: 'L\'année record', recit: 'La crise de Suez prive la France de pétrole. Le gaz de Saint-Marcet atteint sa plus forte production.', src: 'Commune de Latoue, page Historique', url: 'https://mairie-latoue.fr/historique/' },
+  ] },
+  // Juzet-de-Luchon
+  '31244': { L: [
+    { y: 1540, s: 0, titre: 'La crue emporte l\'église', recit: 'Une crue emporte l\'église Saint-Blaise de Juzet.', src: 'Commune de Juzet-de-Luchon, page Patrimoine', url: 'http://www.juzet-de-luchon.fr/fr/information/50466/patrimoine' },
+    { y: 1711, s: 10, titre: 'Le village mis à sac', recit: 'Les Miquelets, des soldats venus d\'Espagne, pillent Juzet.', src: 'Commune de Juzet-de-Luchon, page Patrimoine', url: 'http://www.juzet-de-luchon.fr/fr/information/50466/patrimoine' },
+    { y: 1860, s: 6, titre: 'L\'église rebâtie', recit: 'On reconstruit l\'église de Juzet. Achille Fould, ministre de Napoléon III, aide le village.', src: 'Commune de Juzet-de-Luchon, page Patrimoine', url: 'http://www.juzet-de-luchon.fr/fr/information/50466/patrimoine' },
+  ] },
+  // Aulon
+  '31023': { L: [
+    { y: 1566, s: 0, titre: 'La porte de l\'église', recit: 'Cette date se lit sur la porte de l\'église d\'Aulon.', src: 'Ministère de la Culture, notice sur l\'église d\'Aulon', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094263' },
+    { y: 1842, s: 10, titre: 'La fontaine', recit: 'Un sculpteur du village décore la fontaine d\'Aulon. Il y représente Napoléon.', src: 'Journées du patrimoine, page sur le village d\'Aulon', url: 'https://www.journees-du-patrimoine.com/SITE/village-aulon--aulon-382890.htm' },
+    { y: 1939, s: 6, titre: 'Le gaz', recit: 'On découvre du gaz à Latoue, à Saint-Marcet et à Aulon. C\'est le premier gisement français.', src: 'Journées du patrimoine, page sur le village d\'Aulon', url: 'https://www.journees-du-patrimoine.com/SITE/village-aulon--aulon-382890.htm' },
+    { y: 2019, s: 5, titre: 'Un arbre remarquable', recit: 'Le chêne du Caubéron, à Aulon, reçoit le titre d\'« Arbre remarquable de France ».', src: 'Journées du patrimoine, page sur le village d\'Aulon', url: 'https://www.journees-du-patrimoine.com/SITE/village-aulon--aulon-382890.htm' },
+  ] },
+  // Lux
+  '31310': { L: [
+    { y: 1792, s: 10, titre: 'Le premier maire', recit: 'Guillaume Sansus, un cultivateur, est le premier maire de Lux.', src: 'Geneawiki, page sur Lux', url: 'https://fr.geneawiki.com/wiki/31310_-_Lux' },
+    { y: 1872, s: 6, titre: 'L\'autel venu de Toulouse', recit: 'L\'église de Lux achète un autel à Notre-Dame du Taur, à Toulouse. Il vient de la chapelle des Pénitents gris.', src: 'Ministère de la Culture, notice sur l\'autel de Lux', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002437' },
+  ] },
+  // Labruyère-Dorsa
+  '31256': { L: [
+    { y: 1700, s: 10, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église de Labruyère-Dorsa.', src: 'Ministère de la Culture, notice sur la cloche de Labruyère-Dorsa', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000303' },
+    { y: 1952, s: 6, titre: 'Le projet de halle', recit: 'Le 29 juin, la mairie de Labruyère-Dorsa décide de construire une halle. Elle est finie un ou deux ans plus tard.', src: 'Commune de Labruyère-Dorsa, page Patrimoine', url: 'https://mairie-labruyeredorsa.fr/fr/territoire/patrimoine.html' },
+  ] },
+  // Vieillevigne
+  '31576': { L: [
+    { y: 1640, s: 0, titre: 'La famille Garaud', recit: 'Le château de Vieillevigne et ses terres appartiennent à la famille Garaud. Elle les garde environ 80 ans.', src: 'Commune de Vieillevigne, page Le château', url: 'https://mairie-vieillevigne-31.fr/le-chateau/' },
+    { y: 1720, s: 10, titre: 'Les terres vendues', recit: 'Après cette année-là, on vend les terres de Vieillevigne. Il ne reste au château qu\'une dizaine d\'hectares.', src: 'Commune de Vieillevigne, page Le château', url: 'https://mairie-vieillevigne-31.fr/le-chateau/' },
+  ] },
+  // Layrac-sur-Tarn
+  '31288': { L: [
+    { y: 1271, s: 0, titre: 'La bastide', recit: 'Vers cette année-là, Alphonse de Poitiers, frère du roi Saint Louis, fait de Layrac une bastide, une ville neuve.', src: 'Commune de Layrac-sur-Tarn, page d\'histoire', url: 'https://layracsurtarn.fr/fr/la-commune/histoire-1/histoire.html' },
+    { y: 1568, s: 0, titre: 'Layrac prise par les protestants', recit: 'Pendant les guerres de Religion, les huguenots, c\'est-à-dire les protestants, s\'emparent de Layrac.', src: 'Commune de Layrac-sur-Tarn, page d\'histoire', url: 'https://layracsurtarn.fr/fr/la-commune/histoire-1/histoire.html' },
+    { y: 1849, s: 10, titre: 'L\'église rebâtie', recit: 'On commence à reconstruire l\'église Saint-Blaise de Layrac. Les travaux durent cinq ans.', src: 'Commune de Layrac-sur-Tarn, page d\'histoire', url: 'https://layracsurtarn.fr/fr/la-commune/histoire-1/histoire.html' },
+    { y: 1930, s: 6, titre: 'Le pont emporté', recit: 'Le Tarn en crue emporte le premier pont de Layrac.', src: 'Commune de Layrac-sur-Tarn, page d\'histoire', url: 'https://layracsurtarn.fr/fr/la-commune/histoire-1/histoire.html' },
+  ] },
+  // Aurin
+  '31029': { L: [
+    { y: 1950, s: 6, titre: 'Les peintures de l\'église', recit: 'François Bernadi peint les murs de l\'église d\'Aurin. Le jeune Carlos Pradal l\'aide. On y voit les paysages du Lauragais.', src: 'Ministère de la Culture, notice sur l\'église d\'Aurin', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA31000045' },
+    { y: 1996, s: 5, titre: 'Bernadi revient', recit: 'François Bernadi restaure ses peintures de l\'église d\'Aurin. Il en ajoute dans la nef et sous le porche.', src: 'Ministère de la Culture, notice sur l\'église d\'Aurin', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA31000045' },
+  ] },
+  // Saleich
+  '31521': { L: [
+    { y: 1569, s: 0, titre: 'Le passage de Montgomery', recit: 'Fin juillet, les soldats protestants de Montgomery passent par Saleich. Ils brûlent et pillent.', src: 'Commune de Saleich, Histoire du village', url: 'https://www.saleich.fr/fr/education-jeunesse-1/restauration-scolaire.html' },
+    { y: 1794, s: 10, titre: 'La chapelle mise à sac', recit: 'Pendant la Terreur, des agents venus de Saint-Gaudens mettent à sac la chapelle de Vallatès, à Saleich.', src: 'Commune de Saleich, Histoire du village', url: 'https://www.saleich.fr/fr/education-jeunesse-1/restauration-scolaire.html' },
+    { y: 1854, s: 10, titre: 'Le choléra', recit: 'En octobre et novembre, le choléra frappe Saleich. Un journal de Saint-Gaudens compte 75 décès.', src: 'Commune de Saleich, Histoire du village', url: 'https://www.saleich.fr/fr/education-jeunesse-1/restauration-scolaire.html' },
+    { y: 1922, s: 6, titre: 'L\'électricité', recit: 'L\'électricité arrive à Saleich.', src: 'Commune de Saleich, Histoire du village', url: 'https://www.saleich.fr/fr/education-jeunesse-1/restauration-scolaire.html' },
+  ] },
+  // Latoue
+  '31278': { L: [
+    { y: 1581, s: 0, titre: 'La tourelle du château', recit: 'Vers cette année-là, Simon de Latour fait bâtir une tourelle au château de Latoue. Un incendie l\'avait abîmé vers 1500.', src: 'Commune de Latoue, page Historique', url: 'https://mairie-latoue.fr/historique/' },
+    { y: 1939, s: 6, titre: 'Le gaz jaillit', recit: 'Le 23 mai, un forage trouve du gaz à Latoue, au lieu-dit Pinat. C\'est le gisement dit de Saint-Marcet.', src: 'Commune de Latoue, page Historique', url: 'https://mairie-latoue.fr/historique/' },
+    { y: 1972, s: 6, titre: 'La tour à péage démolie', recit: 'On démolit à Latoue une tour du treizième siècle. On y payait le péage, puis elle a servi de prison.', src: 'Commune de Latoue, page Historique', url: 'https://mairie-latoue.fr/historique/' },
+  ] },
+  // Sabonnères
+  '31464': { L: [
+    { y: 1027, s: 0, titre: 'L\'église donnée aux moines', recit: 'L\'église de Sabonnères est donnée à l\'abbaye de Lézat. C\'est la plus ancienne trace connue du village.', src: 'Commune de Sabonnères, page Histoire', url: 'https://www.sabonneres.fr/fr/le-village/histoire.html' },
+    { y: 1240, s: 0, titre: 'La bastide et le château', recit: 'On construit la bastide et le château de Sabonnères.', src: 'Commune de Sabonnères, page Histoire', url: 'https://www.sabonneres.fr/fr/le-village/histoire.html' },
+    { y: 1814, s: 10, titre: 'Wellington au Tardan', recit: 'Selon la tradition, le général anglais Wellington loge en mars au Tardan, à Sabonnères. C\'est peu avant la bataille de Toulouse.', src: 'Commune de Sabonnères, page Histoire', url: 'https://www.sabonneres.fr/fr/le-village/histoire.html' },
+    { y: 1937, s: 6, titre: 'Le château retrouvé', recit: 'Des travaux font réapparaître les fondations du château de Sabonnères.', src: 'Commune de Sabonnères, page Histoire', url: 'https://www.sabonneres.fr/fr/le-village/histoire.html' },
+  ] },
+  // Esperce
+  '31173': { L: [
+    { y: 1591, s: 0, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église d\'Esperce.', src: 'Ministère de la Culture, notice sur la cloche d\'Esperce', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000185' },
+    { y: 1850, s: 10, titre: 'Le village des potiers', recit: 'Esperce compte trois ateliers de tuiles et de poteries, et 806 habitants.', src: 'Commune d\'Esperce, page de présentation', url: 'https://www.mairie-esperce.fr/esperce/' },
+  ] },
+  // Vaux
+  '31570': { L: [
+    { y: 1530, s: 0, titre: 'Une chapelle', recit: 'Une plaque gravée rappelle la construction d\'une chapelle dans l\'église de Vaux. Elle est aujourd\'hui dans l\'entrée de la mairie.', src: 'Ministère de la Culture, notice sur la plaque de l\'église de Vaux', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001024' },
+    { y: 1953, s: 6, titre: 'La nef rebâtie', recit: 'On détruit la nef de l\'église de Vaux, puis on la reconstruit.', src: 'Ministère de la Culture, notice sur la plaque de l\'église de Vaux', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001024' },
+  ] },
+  // Izaut-de-l'Hôtel
+  '31241': { L: [
+    { y: 1640, s: 0, titre: 'Le village épargné par la peste', recit: 'Vers cette année-là, la peste ravage la région, mais pas Izaut. On bâtit alors une chapelle à saint Roch.', src: 'Monographie d\'Izaut-de-l\'Hôtel, par l\'instituteur J.-B. Moura, 1885', url: 'https://chateauizautdelhotel.fr/wp-content/uploads/2020/10/MONOGRAPHIE-Izaut-1885.pdf' },
+    { y: 1836, s: 10, titre: 'L\'école des garçons', recit: 'Izaut ouvre son école communale de garçons. Celle des filles suit en 1881.', src: 'Monographie d\'Izaut-de-l\'Hôtel, par l\'instituteur J.-B. Moura, 1885', url: 'https://chateauizautdelhotel.fr/wp-content/uploads/2020/10/MONOGRAPHIE-Izaut-1885.pdf' },
+    { y: 1875, s: 6, titre: 'Le Job déborde', recit: 'La rivière du Job déborde et inonde Izaut. La même année, on construit la mairie.', src: 'Monographie d\'Izaut-de-l\'Hôtel, par l\'instituteur J.-B. Moura, 1885', url: 'https://chateauizautdelhotel.fr/wp-content/uploads/2020/10/MONOGRAPHIE-Izaut-1885.pdf' },
+    { y: 1885, s: 6, titre: 'L\'instituteur raconte', recit: 'Le 1er avril, l\'instituteur J.-B. Moura écrit l\'histoire d\'Izaut à la demande de l\'État.', src: 'Monographie d\'Izaut-de-l\'Hôtel, par l\'instituteur J.-B. Moura, 1885', url: 'https://chateauizautdelhotel.fr/wp-content/uploads/2020/10/MONOGRAPHIE-Izaut-1885.pdf' },
+  ] },
+  // Mervilla
+  '31340': { L: [
+    { y: 1577, s: 0, titre: 'Les Fieubet arrivent', recit: 'La famille Fieubet s\'installe à Mervilla. Elle achète la seigneurie.', src: 'Commune de Mervilla, page Histoire', url: 'https://mervilla.fr/fr/notre-village/histoire.html' },
+    { y: 1603, s: 0, titre: 'La pierre des Fieubet', recit: 'C\'est la date de la pierre tombale d\'Arnaud de Fieubet et de sa femme, dans l\'église de Mervilla.', src: 'Ministère de la Culture, notice sur la dalle des Fieubet', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000376' },
+  ] },
+  // Figarol
+  '31183': { L: [
+    { y: 1251, s: 0, titre: 'Aux Templiers', recit: 'En décembre, Arnaud de Villeneuve et sa femme cèdent leurs droits sur Figarol aux Templiers de Montsaunès.', src: 'Hospitaliers de Saint-Jean, pages sur la Haute-Garonne', url: 'https://www.hospitaliers-saint-jean.com/departements/index.php?page=31' },
+    { y: 1337, s: 0, titre: 'Les droits des habitants', recit: 'Le 20 octobre, Guillaume de la Tour accorde une charte aux consuls de Figarol. Les habitants peuvent se servir des bois du Vernet.', src: 'Hospitaliers de Saint-Jean, pages sur la Haute-Garonne', url: 'https://www.hospitaliers-saint-jean.com/departements/index.php?page=31' },
+  ] },
+  // Empeaux
+  '31166': { L: [
+    { y: 1607, s: 0, titre: 'Un nouveau seigneur', recit: 'François Cathala est seigneur d\'Empeaux et de Lamasquère.', src: 'Commune d\'Empeaux, L\'histoire de notre village', url: 'http://www.mairie-empeaux.fr/pages/le-village/l-histoire-de-notre-village.html' },
+    { y: 1851, s: 10, titre: 'Le calvaire', recit: 'On dresse le calvaire d\'Empeaux.', src: 'Commune d\'Empeaux, L\'histoire de notre village', url: 'http://www.mairie-empeaux.fr/pages/le-village/l-histoire-de-notre-village.html' },
+    { y: 1860, s: 6, titre: 'Le puits du village', recit: 'Vers cette année-là, on creuse le puits communal d\'Empeaux.', src: 'Commune d\'Empeaux, L\'histoire de notre village', url: 'http://www.mairie-empeaux.fr/pages/le-village/l-histoire-de-notre-village.html' },
+  ] },
+  // Montastruc-de-Salies
+  '31357': { L: [
+    { y: 1387, s: 0, titre: 'L\'église dans un vieux livre', recit: 'L\'église de Montastruc est citée dans une liste des paroisses.', src: 'Commune de Montastruc-de-Salies, page Patrimoine', url: 'https://www.mairie-montastruc-de-salies.fr/fr/mon-village-2/patrimoine-de-mon-village.html' },
+    { y: 1768, s: 10, titre: 'La cloche', recit: 'C\'est la date de la cloche d\'une chapelle de Montastruc-de-Salies.', src: 'Ministère de la Culture, notice sur la cloche de Montastruc-de-Salies', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000398' },
+    { y: 1996, s: 5, titre: 'Une amphore géante', recit: 'Une poterie de Montastruc fabrique une amphore de 1 200 kilos. Elle entre dans le livre Guinness des Records.', src: 'Commune de Montastruc-de-Salies, page Patrimoine', url: 'https://www.mairie-montastruc-de-salies.fr/fr/mon-village-2/patrimoine-de-mon-village.html' },
+  ] },
+  // Alan
+  '31005': { L: [
+    { y: 1270, s: 0, titre: 'La bastide', recit: 'Vers cette année-là, l\'évêque de Comminges et le sénéchal de Toulouse, qui représente le roi, créent la bastide d\'Alan, une ville neuve.', src: 'Volvestre Patrimoine, page sur Alan', url: 'https://volvestre-patrimoine.info/56-alan-le-village-et-le-chateau/' },
+    { y: 1501, s: 0, titre: 'La mort de l\'évêque Jean de Foix', recit: 'Jean de Foix meurt cette année-là. Il avait fait de sa maison d\'Alan un palais de la Renaissance.', src: 'Volvestre Patrimoine, page sur Alan', url: 'https://volvestre-patrimoine.info/56-alan-le-village-et-le-chateau/' },
+    { y: 1792, s: 10, titre: 'La halle', recit: 'On élève à Alan une grande halle. Elle prend la place du fossé du sud.', src: 'Volvestre Patrimoine, page sur Alan', url: 'https://volvestre-patrimoine.info/56-alan-le-village-et-le-chateau/' },
+    { y: 1794, s: 10, titre: 'L\'hôpital de Lorette', recit: 'C\'est la date de l\'hôpital Notre-Dame de Lorette, à Alan, d\'après sa fiche. Des frères hospitaliers s\'y occupaient des malades.', src: 'Ministère de la Culture, notice sur l\'hôpital d\'Alan', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094261' },
+  ] },
+  // Espanès
+  '31171': { L: [
+    { y: 1560, s: 0, titre: 'Le château', recit: 'Vers cette année-là, Pierre Delpech commence le château d\'Espanès. Le village se forme autour.', src: 'Commune d\'Espanès, page Histoire et blason', url: 'https://espanes.fr/vivre-a-espanes/histoire-et-blason/' },
+    { y: 1589, s: 0, titre: 'La cloche du château', recit: 'C\'est la date de la cloche du château d\'Espanès, faite par Louison, de Toulouse.', src: 'Commune d\'Espanès, page Histoire et blason', url: 'https://espanes.fr/vivre-a-espanes/histoire-et-blason/' },
+    { y: 1639, s: 0, titre: 'Le moulin à vent', recit: 'Un texte signale un moulin à vent à Espanès. Les habitants devaient y moudre leur grain. Sa tour est encore là.', src: 'Ministère de la Culture, notice sur le château d\'Espanès', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094328' },
+    { y: 1936, s: 6, titre: 'Le pigeonnier s\'écroule', recit: 'Le toit du pigeonnier du château d\'Espanès tombe.', src: 'Ministère de la Culture, notice sur le château d\'Espanès', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094328' },
+  ] },
+  // Arbas
+  '31011': { L: [
+    { y: 1247, s: 0, titre: 'Les droits des habitants', recit: 'Les religieuses de Longages donnent aux habitants d\'Arbas une charte. Ce texte fixe leurs droits.', src: 'Commune d\'Arbas, page Histoire et patrimoine', url: 'https://arbas.fr/?page_id=120' },
+    { y: 1608, s: 0, titre: 'Le manoir', recit: 'On fonde le manoir d\'Arbas, la maison de la famille Maylin.', src: 'Commune d\'Arbas, page Histoire et patrimoine', url: 'https://arbas.fr/?page_id=120' },
+    { y: 1772, s: 10, titre: 'Deux villages s\'en vont', recit: 'Fougaron et Herran se détachent d\'Arbas.', src: 'Commune d\'Arbas, page Histoire et patrimoine', url: 'https://arbas.fr/?page_id=120' },
+    { y: 1908, s: 6, titre: 'Le nouveau clocher', recit: 'Un clocher en forme de tour remplace l\'ancien clocher-mur de l\'église d\'Arbas.', src: 'Commune d\'Arbas, page Histoire et patrimoine', url: 'https://arbas.fr/?page_id=120' },
+    { y: 1921, s: 6, titre: 'Le monument aux morts', recit: 'Albert Ferran et Jean Money, deux Américains originaires d\'Arbas, font le monument aux morts de l\'église.', src: 'Ministère de la Culture, notice sur le monument aux morts d\'Arbas', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002196' },
+  ] },
+  // Ganties
+  '31208': { L: [
+    { y: 1829, s: 10, titre: 'Les premiers bains', recit: 'Le sieur Chaton ouvre un établissement de bains à Ganties, avec l\'accord du ministère.', src: 'Inventaire du patrimoine d\'Occitanie, dossier sur les bains de Couret et Ganties', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA31005882' },
+    { y: 1900, s: 6, titre: 'Ganties-les-Bains', recit: 'Le propriétaire des bains de Ganties rachète ceux de Couret. Les deux ne font plus qu\'une station.', src: 'Inventaire du patrimoine d\'Occitanie, dossier sur les bains de Couret et Ganties', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA31005882' },
+    { y: 1911, s: 6, titre: 'Mille cent curistes', recit: 'La station de Ganties-les-Bains reçoit 1 100 personnes venues se soigner. Elle ferme au début de la Grande Guerre.', src: 'Inventaire du patrimoine d\'Occitanie, dossier sur les bains de Couret et Ganties', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA31005882' },
+  ] },
+  // Cier-de-Rivière
+  '31143': { L: [
+    { y: 1825, s: 10, titre: 'La pierre d\'Andostein', recit: 'Une plaque de marbre antique trouvée à Cier entre au musée Saint-Raymond de Toulouse. Elle porte le nom d\'Andostein.', src: 'Village de Cier-de-Rivière, page Patrimoine', url: 'https://cierderiviere.jimdofree.com/le-village/patrimoine/' },
+    { y: 1857, s: 10, titre: 'La chapelle de Germaine', recit: 'Après une épidémie de choléra, l\'abbé Omer Bernadet fait bâtir à Cier une chapelle pour Germaine, la bergère de Pibrac.', src: 'Village de Cier-de-Rivière, page Patrimoine', url: 'https://cierderiviere.jimdofree.com/le-village/patrimoine/' },
+    { y: 1879, s: 6, titre: 'Le lavoir', recit: 'On construit le lavoir de Cier. C\'est le maire, M. Cazaux, qui l\'a voulu.', src: 'Village de Cier-de-Rivière, page Patrimoine', url: 'https://cierderiviere.jimdofree.com/le-village/patrimoine/' },
+  ] },
+  // Saint-Bertrand-de-Comminges
+  '31472': { L: [
+    { y: 585, s: 0, titre: 'La ville assiégée', recit: 'Gondovald veut devenir roi. L\'armée du roi Gontran l\'assiège dans la ville. Gondovald est trahi et tué.', src: 'Escòla Gaston Febus, article sur Saint-Bertrand-de-Comminges', url: 'https://escolagastonfebus.com/histoire/de-lugdunum-convenarum-a-saint-bertrand/' },
+    { y: 1083, s: 0, titre: 'L\'évêque Bertrand', recit: 'Bertrand de l\'Isle devient évêque. Il fait bâtir la cathédrale. La ville porte aujourd\'hui son nom.', src: 'Comité du tourisme de la Haute-Garonne, brochure sur Saint-Bertrand-de-Comminges', url: 'https://cdt31.media.tourinsoft.eu/upload/SAINT-BERTRAND-DE-COMMINGES-web-2.pdf' },
+    { y: 1222, s: 0, titre: 'Un nouveau nom', recit: 'La ville prend le nom de Saint-Bertrand-de-Comminges. L\'évêque Bertrand était devenu saint quatre ans plus tôt.', src: 'Escòla Gaston Febus, article sur Saint-Bertrand-de-Comminges', url: 'https://escolagastonfebus.com/histoire/de-lugdunum-convenarum-a-saint-bertrand/' },
+    { y: 1305, s: 0, titre: 'Un évêque devient pape', recit: 'Bertrand de Got, ancien évêque de Comminges, devient le pape Clément V. Il a lancé la grande église gothique.', src: 'Escòla Gaston Febus, article sur Saint-Bertrand-de-Comminges', url: 'https://escolagastonfebus.com/histoire/de-lugdunum-convenarum-a-saint-bertrand/' },
+    { y: 1535, s: 0, titre: 'Les stalles en bois sculpté', recit: 'On finit les stalles de la cathédrale, les sièges sculptés du chœur. L\'évêque Jean de Mauléon les avait demandées.', src: 'Comité du tourisme de la Haute-Garonne, brochure sur Saint-Bertrand-de-Comminges', url: 'https://cdt31.media.tourinsoft.eu/upload/SAINT-BERTRAND-DE-COMMINGES-web-2.pdf' },
+    { y: 1586, s: 0, titre: 'La ville prise', recit: 'Pendant les guerres de Religion, les huguenots, c\'est-à-dire les protestants, occupent Saint-Bertrand pendant sept semaines.', src: 'Escòla Gaston Febus, article sur Saint-Bertrand-de-Comminges', url: 'https://escolagastonfebus.com/histoire/de-lugdunum-convenarum-a-saint-bertrand/' },
+    { y: 1790, s: 10, titre: 'La fin de l\'évêché', recit: 'L\'évêché de Comminges est supprimé.', src: 'Escòla Gaston Febus, article sur Saint-Bertrand-de-Comminges', url: 'https://escolagastonfebus.com/histoire/de-lugdunum-convenarum-a-saint-bertrand/' },
+    { y: 1926, s: 6, titre: 'Le trésor des Romains', recit: 'Les fouilles menées par l\'instituteur Bertrand Sapène font réapparaître un trophée du temps de l\'empereur Auguste.', src: 'Escòla Gaston Febus, article sur Saint-Bertrand-de-Comminges', url: 'https://escolagastonfebus.com/histoire/de-lugdunum-convenarum-a-saint-bertrand/' },
+    { y: 1975, s: 6, titre: 'Le festival', recit: 'Le festival du Comminges est créé à Saint-Bertrand.', src: 'Comité du tourisme de la Haute-Garonne, brochure sur Saint-Bertrand-de-Comminges', url: 'https://cdt31.media.tourinsoft.eu/upload/SAINT-BERTRAND-DE-COMMINGES-web-2.pdf' },
+  ] },
+  // Vendine
+  '31571': { L: [
+    { y: 1942, s: 6, titre: 'Une maison refuge', recit: 'En juin, des sœurs prêtent leur maison de Vendine au réseau de l\'archevêque Saliège. Une quarantaine d\'enfants espagnols et juifs sortis des camps y vivent à l\'abri.', src: 'Haute-Garonne Tourisme, page sur la Maison de Vendine', url: 'https://www.hautegaronnetourisme.com/activites/maison-de-vendine/' },
+    { y: 1943, s: 6, titre: 'La maison ferme', recit: 'En octobre, la Gestapo menace. La maison de Vendine ferme. Les enfants sont placés ailleurs pour être protégés.', src: 'Haute-Garonne Tourisme, page sur la Maison de Vendine', url: 'https://www.hautegaronnetourisme.com/activites/maison-de-vendine/' },
+    { y: 2024, s: 5, titre: 'La plaque', recit: 'Le 2 juin, on pose une plaque sur la mairie de Vendine. Elle rappelle la maison refuge.', src: 'Haute-Garonne Tourisme, page sur la Maison de Vendine', url: 'https://www.hautegaronnetourisme.com/activites/maison-de-vendine/' },
+  ] },
+  // Varennes
+  '31568': { L: [
+    { y: 1398, s: 0, titre: 'Un nouveau seigneur', recit: 'Le roi Charles VI a confisqué les terres de Varennes. Pierre-Raimond de Puybusque les reçoit.', src: 'Commune des Varennes, page La commune', url: 'https://varennes31450.fr/la-commune/' },
+    { y: 1596, s: 0, titre: 'Le château', recit: 'Claude de Saint-Félix fait construire le château de Varennes. Une autre source dit 1582.', src: 'Commune des Varennes, page La commune', url: 'https://varennes31450.fr/la-commune/' },
+    { y: 1778, s: 10, titre: 'La porte de l\'église', recit: 'Cette date se lit sur l\'entrée de l\'église de Varennes. Le reste a été rebâti en 1856.', src: 'Commune des Varennes, page La commune', url: 'https://varennes31450.fr/la-commune/' },
+    { y: 1793, s: 10, titre: 'Les tours à abattre', recit: 'Pendant la Révolution, Malarmé, envoyé en Haute-Garonne, ordonne d\'abattre les tours du château de Varennes.', src: 'Commune des Varennes, page La commune', url: 'https://varennes31450.fr/la-commune/' },
+  ] },
+  // Mauvaisin
+  '31332': { L: [
+    { y: 1783, s: 10, titre: 'Un calice', recit: 'C\'est la date du calice de l\'église de Mauvaisin, une coupe pour la messe. Jean-Baptiste Arthaud l\'a fait à Toulouse.', src: 'Ministère de la Culture, notice sur le calice de Mauvaisin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002443' },
+    { y: 1790, s: 10, titre: 'Jean Albert, maire', recit: 'Pendant la Révolution, Jean Albert est maire de Mauvaisin.', src: 'Geneawiki, page sur Mauvaisin', url: 'https://fr.geneawiki.com/wiki/31332_-_Mauvaisin' },
+  ] },
+  // Sainte-Livrade
+  '31496': { L: [
+    { y: 1604, s: 0, titre: 'Le curé donne aux pauvres', recit: 'Le curé de Sainte-Livrade laisse aux pauvres son château, son pigeonnier et ses terres. Ses héritiers font un long procès.', src: 'Commune de Sainte-Livrade, page d\'histoire', url: 'https://sainte-livrade31.fr/?art=37&page=5' },
+    { y: 1801, s: 10, titre: 'Pas de pont sur la Save', recit: 'Sainte-Livrade demande à changer de canton. Les habitants n\'ont pas de pont pour passer la Save.', src: 'Commune de Sainte-Livrade, De l\'Empire à nos jours', url: 'https://www.sainte-livrade31.fr/?page=5&art=36' },
+  ] },
+  // Fos
+  '31190': { L: [
+    { y: 1772, s: 10, titre: 'L\'inondation', recit: 'Une inondation abîme l\'ancienne église de Fos.', src: 'Ministère de la Culture, notice sur l\'église de Fos', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094332' },
+    { y: 1777, s: 10, titre: 'La nouvelle église', recit: 'On construit une nouvelle église à Fos, au même endroit que l\'ancienne.', src: 'Ministère de la Culture, notice sur l\'église de Fos', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094332' },
+    { y: 1907, s: 6, titre: 'L\'église change', recit: 'On transforme l\'église de Fos. Elle perd son bas-côté nord.', src: 'Ministère de la Culture, notice sur l\'église de Fos', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094332' },
+  ] },
+  // Roumens
+  '31463': { L: [
+    { y: 1249, s: 0, titre: 'Les premiers consuls', recit: 'Roumens obtient ses propres consuls, des habitants qui gèrent le village.', src: 'Commune de Roumens, page Histoire', url: 'https://www.mairie-roumens.fr/decouvrir-roumens/roumens-en-bref/histoire-de-roumens/' },
+    { y: 1387, s: 0, titre: 'Le village acheté', recit: 'Guilhem de la Baille achète la seigneurie de Roumens.', src: 'Commune de Roumens, page Histoire', url: 'https://www.mairie-roumens.fr/decouvrir-roumens/roumens-en-bref/histoire-de-roumens/' },
+    { y: 1694, s: 0, titre: 'Les travaux de l\'église', recit: 'On fait de grands travaux à l\'église de Roumens. Une cloche est dédiée à saint Roch.', src: 'Commune de Roumens, page Histoire', url: 'https://www.mairie-roumens.fr/decouvrir-roumens/roumens-en-bref/histoire-de-roumens/' },
+    { y: 1782, s: 10, titre: 'À la place du château', recit: 'Louis de Falguerolles cède l\'emplacement du château de Roumens à Pierre Ramond, le forgeron.', src: 'Commune de Roumens, page Histoire', url: 'https://www.mairie-roumens.fr/decouvrir-roumens/roumens-en-bref/histoire-de-roumens/' },
+    { y: 1910, s: 6, titre: 'Une nouvelle cloche', recit: 'Une nouvelle cloche est posée à Roumens. Une autre la rejoint en 1911. Elles viennent des frères Vinel, de Toulouse.', src: 'Commune de Roumens, page Histoire', url: 'https://www.mairie-roumens.fr/decouvrir-roumens/roumens-en-bref/histoire-de-roumens/' },
+  ] },
+  // Cambiac
+  '31102': { L: [
+    { y: 1669, s: 0, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église de Cambiac.', src: 'Ministère de la Culture, notice sur la cloche de Cambiac', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000080' },
+    { y: 1691, s: 0, titre: 'Le moulin à vent', recit: 'On construit le moulin à vent de Cambiac.', src: 'Journées du patrimoine, page sur le village de Cambiac', url: 'https://www.journees-du-patrimoine.com/SITE/village-cambiac--cambiac-342866.htm' },
+    { y: 1960, s: 6, titre: 'Le moulin s\'arrête', recit: 'Le moulin à vent de Cambiac cesse de tourner.', src: 'Journées du patrimoine, page sur le village de Cambiac', url: 'https://www.journees-du-patrimoine.com/SITE/village-cambiac--cambiac-342866.htm' },
+  ] },
+  // Aignes
+  '31002': { L: [
+    { y: 1230, s: 0, titre: 'Les terres données', recit: 'En août, Raymond de Baulan et sa femme Sausse donnent leurs droits aux chevaliers de Saint-Jean.', src: 'Village d\'Aignes, page d\'histoire', url: 'https://aignes.org/histoire-de-notre-village/' },
+    { y: 1242, s: 0, titre: 'Les droits des habitants', recit: 'En mai, Guillaume de Barèges, prieur de Toulouse, accorde à Aignes une charte. Ce texte donne des droits aux habitants.', src: 'Village d\'Aignes, page d\'histoire', url: 'https://aignes.org/histoire-de-notre-village/' },
+    { y: 1523, s: 0, titre: 'L\'église à rebâtir', recit: 'Le parlement de Toulouse condamne le commandeur Gérard de Massas à reconstruire l\'église d\'Aignes.', src: 'Village d\'Aignes, page d\'histoire', url: 'https://aignes.org/histoire-de-notre-village/' },
+    { y: 1688, s: 0, titre: 'Le peintre du Capitole', recit: 'Guillaume Cammas naît cette année-là. C\'est lui qui dessine plus tard la façade du Capitole de Toulouse.', src: 'Village d\'Aignes, page d\'histoire', url: 'https://aignes.org/histoire-de-notre-village/' },
+    { y: 1882, s: 6, titre: 'Aignes redevient commune', recit: 'En juillet, Aignes redevient une commune, avec Lapeyre.', src: 'Village d\'Aignes, page d\'histoire', url: 'https://aignes.org/histoire-de-notre-village/' },
+  ] },
+  // Sengouagnet
+  '31544': { L: [
+    { y: 1835, s: 10, titre: 'Sengouagnet devient commune', recit: 'Vers cette année-là, Sengouagnet se sépare d\'Aspet et devient une commune.', src: 'Geneawiki, page sur Sengouagnet', url: 'https://fr.geneawiki.com/index.php/31544_-_Sengouagnet' },
+    { y: 1945, s: 6, titre: 'L\'oratoire', recit: 'On bâtit à Sengouagnet l\'oratoire de Notre-Dame d\'Esplas, un petit lieu de prière.', src: 'Communauté de communes Cagire Garonne Salat, page sur Sengouagnet', url: 'https://cagiregaronnesalat.fr/communes/sengouagnet/' },
+  ] },
+  // Boutx
+  '31085': { L: [
+    { y: 1965, s: 6, titre: 'Le Mourtis', recit: 'La station de ski du Mourtis est créée à Boutx, à l\'initiative des communes locales.', src: 'Alti-Mag, page sur la station du Mourtis', url: 'https://www.alti-mag.com/stations/le-mourtis' },
+    { y: 1974, s: 6, titre: 'Couledoux rejoint Boutx', recit: 'La commune de Couledoux est réunie à Boutx.', src: 'Insee, fiche de la commune de Couledoux', url: 'https://www.insee.fr/fr/metadonnees/cog/commune/COM31154-couledoux' },
+  ] },
+  // Couret
+  '31155': { L: [
+    { y: 1523, s: 0, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église Saint-Jean-Baptiste de Couret.', src: 'Ministère de la Culture, notice sur la cloche de Couret', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002345' },
+    { y: 1836, s: 10, titre: 'Les bains de Couret', recit: 'Le sieur Ribet ouvre des bains à Couret, à côté de ceux de Ganties.', src: 'Inventaire du patrimoine d\'Occitanie, dossier sur les bains de Couret et Ganties', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA31005882' },
+    { y: 1843, s: 10, titre: 'La chapelle des bains', recit: 'Ribet fait construire une chapelle près des bains de Couret. Elle est finie en 1846.', src: 'Inventaire du patrimoine d\'Occitanie, dossier sur les bains de Couret et Ganties', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA31005882' },
+    { y: 1869, s: 6, titre: 'L\'hôtel et les bains rebâtis', recit: 'On reconstruit les bains de Couret et leur hôtel.', src: 'Inventaire du patrimoine d\'Occitanie, dossier sur les bains de Couret et Ganties', url: 'https://inventaire.patrimoines.laregion.fr/dossier/IA31005882' },
+  ] },
+  // Caragoudes
+  '31105': { L: [
+    { y: 1598, s: 0, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église de Caragoudes.', src: 'Ministère de la Culture, notice sur la cloche de Caragoudes', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000082' },
+    { y: 1769, s: 10, titre: 'Le moulin de la Paillasse', recit: 'La famille Jonquières devient propriétaire du moulin à vent de Caragoudes. Elle le garde jusqu\'en 1963.', src: 'Ministère de la Culture, notice sur le moulin de Caragoudes', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094302' },
+    { y: 1796, s: 10, titre: 'Une date dans le moulin', recit: 'Cette date se lit sur une pièce du mécanisme du moulin de la Paillasse, à Caragoudes.', src: 'Ministère de la Culture, notice sur le moulin de Caragoudes', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094302' },
+    { y: 1993, s: 5, titre: 'Le moulin consolidé', recit: 'On consolide la tour du moulin de la Paillasse, à Caragoudes.', src: 'Ministère de la Culture, notice sur le moulin de Caragoudes', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094302' },
+  ] },
+  // Touille
+  '31554': { L: [
+    { y: 1865, s: 6, titre: 'Les pierres de Bonnefont', recit: 'Touille achète une partie de la façade de l\'abbaye de Bonnefont, en ruine. Il faut 88 voyages pour apporter les pierres. Elles ornent l\'église.', src: 'Ô Pyrénées, page sur l\'église de Touille', url: 'https://opyrenees.fr/eglise-saint-fereol-touille/' },
+    { y: 1926, s: 6, titre: 'L\'église protégée', recit: 'Le 9 novembre, l\'église de Touille est protégée comme monument historique.', src: 'Ministère de la Culture, notice sur l\'église de Touille', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094493' },
+  ] },
+  // Castelnau-Picampeau
+  '31119': { L: [
+    { y: 1254, s: 0, titre: 'L\'église des Hospitaliers', recit: 'Le 4 mai, l\'église de Sainte-Barbe, près de Castelnau, passe aux Hospitaliers, des moines soldats.', src: 'Castelnau-Picampeau, son histoire', url: 'http://castelnau.picampeau.pagesperso-orange.fr/Commune/historique.html' },
+    { y: 1567, s: 0, titre: 'L\'église', recit: 'On décide de construire l\'église de Castelnau-Picampeau.', src: 'Castelnau-Picampeau, son histoire', url: 'http://castelnau.picampeau.pagesperso-orange.fr/Commune/historique.html' },
+    { y: 1788, s: 10, titre: 'Les derniers consuls', recit: 'Le seigneur de Siregand fait élire quatre consuls pour gérer le village. Deux ans après, Jean Cassaigne devient le premier maire.', src: 'Castelnau-Picampeau, son histoire', url: 'http://castelnau.picampeau.pagesperso-orange.fr/Commune/historique.html' },
+    { y: 1831, s: 10, titre: 'L\'instituteur', recit: 'Un instituteur s\'installe à Castelnau-Picampeau.', src: 'Castelnau-Picampeau, son histoire', url: 'http://castelnau.picampeau.pagesperso-orange.fr/Commune/historique.html' },
+  ] },
+  // Saint-Christaud
+  '31474': { L: [
+    { y: 1500, s: 0, titre: 'La deuxième église', recit: 'Vers cette année-là, on construit une nouvelle église à Saint-Christaud. Il en reste le clocher-mur et la crypte.', src: 'Volvestre Patrimoine, L\'église de Saint-Christaud', url: 'http://volvestre-patrimoine.info/03leglise-de-saint-christaud/' },
+    { y: 1880, s: 6, titre: 'L\'église plus haute', recit: 'Vers cette année-là, on rehausse l\'église de Saint-Christaud. On lui donne une voûte en briques.', src: 'Volvestre Patrimoine, L\'église de Saint-Christaud', url: 'http://volvestre-patrimoine.info/03leglise-de-saint-christaud/' },
+    { y: 2005, s: 5, titre: 'L\'église restaurée', recit: 'De grands travaux changent la voûte de l\'église de Saint-Christaud.', src: 'Volvestre Patrimoine, L\'église de Saint-Christaud', url: 'http://volvestre-patrimoine.info/03leglise-de-saint-christaud/' },
+  ] },
+  // Auzas
+  '31034': { L: [
+    { y: 1545, s: 0, titre: 'Les bois du village', recit: 'L\'abbaye de Bonnefont donne à Auzas les bois communaux.', src: 'Commune d\'Auzas, Histoire d\'Auzas', url: 'https://auzas.fr/_attachment/histoire-article/histoire%20d\'auzas.pdf?download=true' },
+    { y: 1745, s: 10, titre: 'La deuxième église', recit: 'Le 5 décembre, on bénit la deuxième église d\'Auzas.', src: 'Commune d\'Auzas, Histoire d\'Auzas', url: 'https://auzas.fr/_attachment/histoire-article/histoire%20d\'auzas.pdf?download=true' },
+    { y: 1836, s: 10, titre: 'Partir en Amérique', recit: 'À partir de cette année-là, 27 enfants d\'Auzas partent vivre en Amérique, jusqu\'en 1859.', src: 'Commune d\'Auzas, Histoire d\'Auzas', url: 'https://auzas.fr/_attachment/histoire-article/histoire%20d\'auzas.pdf?download=true' },
+    { y: 1902, s: 6, titre: 'L\'église rebâtie', recit: 'On reconstruit l\'église d\'Auzas. L\'archevêque Mgr Germain vient la consacrer le 27 mai.', src: 'Commune d\'Auzas, Histoire d\'Auzas', url: 'https://auzas.fr/_attachment/histoire-article/histoire%20d\'auzas.pdf?download=true' },
+    { y: 2011, s: 5, titre: 'Des amis en Mongolie', recit: 'En octobre, Auzas se jumelle avec Bulgan, en Mongolie.', src: 'Commune d\'Auzas, Histoire d\'Auzas', url: 'https://auzas.fr/_attachment/histoire-article/histoire%20d\'auzas.pdf?download=true' },
+  ] },
+  // Sepx
+  '31545': { L: [
+    { y: 1136, s: 0, titre: 'L\'abbaye de Bonnefont', recit: 'Des moines fondent l\'abbaye de Bonnefont. Ses restes sont sur les communes de Sepx et de Proupiary.', src: 'Commune de Sepx, page sur l\'abbaye de Bonnefont', url: 'https://www.sepx.fr/2113-l-abbaye-de-bonnefont.html' },
+    { y: 1877, s: 6, titre: 'L\'église agrandie', recit: 'On commence de longs travaux à l\'église de Sepx. On l\'agrandit et on refait sa voûte.', src: 'Ministère de la Culture, notice sur l\'église de Sepx', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094491' },
+    { y: 1890, s: 6, titre: 'La porte de l\'église', recit: 'On perce le portail de l\'église de Sepx.', src: 'Ministère de la Culture, notice sur l\'église de Sepx', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094491' },
+  ] },
+  // Arnaud-Guilhem
+  '31018': { L: [
+    { y: 1136, s: 0, titre: 'Le village des moines', recit: 'On fonde l\'abbaye de Bonnefont. Arnaud-Guilhem en dépend jusqu\'en 1790.', src: 'Commune d\'Arnaud-Guilhem, page Un peu d\'histoire', url: 'https://www.arnaud-guilhem.fr/mairie-darnaud-guilhem/histoire-dag/' },
+    { y: 1793, s: 10, titre: 'Mont-Raisin', recit: 'Pendant la Révolution, le village change de nom. Arnaud-Guilhem devient Mont-Raisin. Il reprend son nom en décembre 1794.', src: 'Commune d\'Arnaud-Guilhem, page Un peu d\'histoire', url: 'https://www.arnaud-guilhem.fr/mairie-darnaud-guilhem/histoire-dag/' },
+    { y: 1859, s: 10, titre: 'Picheloup', recit: 'Le 23 juin, quatre jeunes paysannes disent voir la Vierge à Picheloup. L\'archevêque de Toulouse n\'y croit pas.', src: 'Commune d\'Arnaud-Guilhem, page Un peu d\'histoire', url: 'https://www.arnaud-guilhem.fr/mairie-darnaud-guilhem/histoire-dag/' },
+    { y: 1885, s: 6, titre: 'L\'école', recit: 'On commence à construire l\'école d\'Arnaud-Guilhem.', src: 'Commune d\'Arnaud-Guilhem, page Un peu d\'histoire', url: 'https://www.arnaud-guilhem.fr/mairie-darnaud-guilhem/histoire-dag/' },
+  ] },
+  // Albiac
+  '31006': { L: [
+    { y: 1271, s: 0, titre: 'Les seigneurs d\'Albiac', recit: 'Des textes citent deux seigneurs du lieu, Armaldus Guillelmi et Atho d\'Albiac.', src: 'Commune d\'Albiac, L\'histoire d\'Albiac', url: 'https://mairie-albiac31.fr/lhistoire-dalbiac/' },
+    { y: 1306, s: 0, titre: 'Albiac change de maître', recit: 'Albiac appartenait au roi. Le village passe aux vicomtes de Caraman.', src: 'Commune d\'Albiac, L\'histoire d\'Albiac', url: 'https://mairie-albiac31.fr/lhistoire-dalbiac/' },
+    { y: 1418, s: 0, titre: 'Amiel de Villèle', recit: 'Amiel de Villèle est le seigneur d\'Albiac.', src: 'Commune d\'Albiac, L\'histoire d\'Albiac', url: 'https://mairie-albiac31.fr/lhistoire-dalbiac/' },
+  ] },
+  // Mondouzil
+  '31352': { L: [
+    { y: 1570, s: 0, titre: 'L\'église abîmée', recit: 'Pendant les guerres de Religion, des soldats protestants abîment l\'église de Mondouzil.', src: 'Commune de Mondouzil, L\'histoire de notre village', url: 'https://www.mairie-mondouzil.fr/l-histoire-de-notre-village' },
+    { y: 1869, s: 6, titre: 'La paroisse s\'en va', recit: 'L\'église de Mondouzil perd sa place. La paroisse passe à Beaupuy, où l\'on bâtit une église neuve.', src: 'Commune de Mondouzil, L\'histoire de notre village', url: 'https://www.mairie-mondouzil.fr/l-histoire-de-notre-village' },
+    { y: 1922, s: 6, titre: 'L\'église rouvre', recit: 'L\'église de Mondouzil rouvre. On y dit de nouveau la messe.', src: 'Commune de Mondouzil, L\'histoire de notre village', url: 'https://www.mairie-mondouzil.fr/l-histoire-de-notre-village' },
+  ] },
+  // Boussan
+  '31083': { L: [
+    { y: 1757, s: 10, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église de Boussan.', src: 'Ministère de la Culture, notice sur la cloche de Boussan', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002232' },
+    { y: 1818, s: 10, titre: 'Le château vendu', recit: 'Cyrus de Timbrune vend le château de la Nine, à Boussan. Jean-Dominique Laudet, un négociant de Mirande, l\'achète.', src: 'Ministère de la Culture, notice sur le château de la Nine', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA31000128' },
+    { y: 1861, s: 6, titre: 'Un maire au conseil général', recit: 'Julien Laudet, maire de Boussan, devient conseiller général du canton d\'Aurignac.', src: 'Ministère de la Culture, notice sur le château de la Nine', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA31000128' },
+  ] },
+  // Castelbiague
+  '31114': { L: [
+    { y: 1613, s: 0, titre: 'Le moulin de Sarrieu', recit: 'Jean de Sarrieu fonde le moulin qui porte son nom, à Castelbiague.', src: 'Communauté de communes Cagire Garonne Salat, page sur Castelbiague', url: 'https://cagiregaronnesalat.fr/communes/castelbiague/' },
+    { y: 1849, s: 10, titre: 'La chapelle', recit: 'On finit la chapelle Notre-Dame de Pitié, à Castelbiague. Elle sert aujourd\'hui aux mariages et aux élections.', src: 'Communauté de communes Cagire Garonne Salat, page sur Castelbiague', url: 'https://cagiregaronnesalat.fr/communes/castelbiague/' },
+    { y: 1873, s: 6, titre: 'Le pont des Murrets', recit: 'Un pont remplace la vieille passerelle en bois de Castelbiague.', src: 'Communauté de communes Cagire Garonne Salat, page sur Castelbiague', url: 'https://cagiregaronnesalat.fr/communes/castelbiague/' },
+    { y: 1887, s: 6, titre: 'L\'église neuve', recit: 'On inaugure l\'église Notre-Dame de l\'Assomption, à Castelbiague.', src: 'Communauté de communes Cagire Garonne Salat, page sur Castelbiague', url: 'https://cagiregaronnesalat.fr/communes/castelbiague/' },
+    { y: 1910, s: 6, titre: 'La fontaine des Gaouats', recit: 'C\'est la date de cette fontaine de pierre, à Castelbiague.', src: 'Communauté de communes Cagire Garonne Salat, page sur Castelbiague', url: 'https://cagiregaronnesalat.fr/communes/castelbiague/' },
+  ] },
+  // Drudas
+  '31164': { L: [
+    { y: 1584, s: 0, titre: 'La cloche', recit: 'C\'est la date de la plus ancienne des deux cloches classées de l\'église de Drudas. L\'autre est de 1653.', src: 'Ministère de la Culture, notice sur les cloches de Drudas', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000177' },
+    { y: 1771, s: 10, titre: 'L\'église neuve', recit: 'On construit l\'église de Drudas. Son architecte a aussi dessiné le château.', src: 'Communauté de communes des Hauts Tolosans, page sur Drudas', url: 'https://www.hautstolosans.fr/nous-connaitre/territoire/29-communes/drudas/' },
+    { y: 1774, s: 10, titre: 'Le château', recit: 'Le château de Drudas est terminé. Il appartient à la famille de Rességuier. D\'autres sources le datent un peu plus tard.', src: 'Haute-Garonne Tourisme, page sur le château de Drudas', url: 'https://www.hautegaronnetourisme.com/activites/chateau-de-drudas/' },
+  ] },
+  // Maurens
+  '31329': { L: [
+    { y: 1521, s: 0, titre: 'Le porche de l\'église', recit: 'C\'est la date du porche de l\'église de Maurens.', src: 'Ministère de la Culture, notice sur l\'église de Maurens', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094378' },
+    { y: 1845, s: 10, titre: 'Le clocher et les voûtes', recit: 'On refait le clocher et les voûtes de l\'église de Maurens. Elle avait souffert des guerres de Religion.', src: 'Ministère de la Culture, notice sur l\'église de Maurens', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094378' },
+  ] },
+  // Seilhan
+  '31542': { L: [
+    { y: 1768, s: 10, titre: 'La route du roi', recit: 'On commence la route royale du Bazert à Valentine. Des opposants gênent les travaux.', src: 'Commune de Seilhan, page Histoire', url: 'https://mairie-seilhan31.fr/fr/la-commune/histoire.html' },
+    { y: 1773, s: 10, titre: 'Le pèlerin arrêté', recit: 'Benoît-Joseph Labre va à Compostelle. Il aide un blessé. On le met pourtant en prison, puis on le libère. Il devient saint en 1881.', src: 'Commune de Seilhan, page Histoire', url: 'https://mairie-seilhan31.fr/fr/la-commune/histoire.html' },
+    { y: 1848, s: 10, titre: 'L\'église', recit: 'On construit l\'église de Seilhan, avec l\'aide du baron de Lassus.', src: 'Commune de Seilhan, page Histoire', url: 'https://mairie-seilhan31.fr/fr/la-commune/histoire.html' },
+    { y: 1896, s: 6, titre: 'Seilhan devient commune', recit: 'Le 27 novembre, une loi fait de Seilhan une commune.', src: 'Commune de Seilhan, page Histoire', url: 'https://mairie-seilhan31.fr/fr/la-commune/histoire.html' },
+  ] },
+  // Cabanac-Séguenville
+  '31096': { L: [
+    { y: 1818, s: 10, titre: 'Lamotte-Cabanne rejoint Cabanac', recit: 'La petite commune de Lamotte-Cabanne est réunie à Cabanac.', src: 'Geneawiki, page sur Cabanac-Séguenville', url: 'https://fr.geneawiki.com/wiki/31096_-_Cabanac-S%C3%A9guenville' },
+    { y: 1833, s: 10, titre: 'Séguenville rejoint Cabanac', recit: 'La commune de Séguenville est réunie à son tour à Cabanac.', src: 'Geneawiki, page sur Cabanac-Séguenville', url: 'https://fr.geneawiki.com/wiki/31096_-_Cabanac-S%C3%A9guenville' },
+    { y: 1929, s: 6, titre: 'Le nom d\'aujourd\'hui', recit: 'Cabanac prend le nom de Cabanac-Séguenville.', src: 'Geneawiki, page sur Cabanac-Séguenville', url: 'https://fr.geneawiki.com/wiki/31096_-_Cabanac-S%C3%A9guenville' },
+  ] },
+  // Bellegarde-Sainte-Marie
+  '31061': { L: [
+    { y: 1117, s: 0, titre: 'Marie Desclassan', recit: 'Marie Desclassan meurt cette année-là. Selon la tradition, elle vivait seule dans le vallon. Des pèlerins y viennent ensuite.', src: 'Comptoir des Abbayes, page sur Sainte-Marie du Désert', url: 'https://comptoir-des-abbayes.fr/abbaye-de-le-desert/' },
+    { y: 1819, s: 10, titre: 'La chapelle', recit: 'En avril, l\'abbé Lasserre commence à rebâtir la chapelle du Désert.', src: 'Comptoir des Abbayes, page sur Sainte-Marie du Désert', url: 'https://comptoir-des-abbayes.fr/abbaye-de-le-desert/' },
+    { y: 1852, s: 10, titre: 'L\'arrivée des moines', recit: 'Le 21 décembre, le père Bernard et quatre frères arrivent de l\'abbaye d\'Aiguebelle. Ils s\'installent à Sainte-Marie du Désert.', src: 'Comptoir des Abbayes, page sur Sainte-Marie du Désert', url: 'https://comptoir-des-abbayes.fr/abbaye-de-le-desert/' },
+    { y: 1861, s: 6, titre: 'L\'abbaye', recit: 'Le 15 février, la maison des moines devient une abbaye.', src: 'Comptoir des Abbayes, page sur Sainte-Marie du Désert', url: 'https://comptoir-des-abbayes.fr/abbaye-de-le-desert/' },
+    { y: 2020, s: 5, titre: 'Le départ des moines', recit: 'Le 4 octobre, les huit moines quittent l\'abbaye. Ils la confient au Village de François.', src: 'Comptoir des Abbayes, page sur Sainte-Marie du Désert', url: 'https://comptoir-des-abbayes.fr/abbaye-de-le-desert/' },
+  ] },
+  // Saint-Frajou
+  '31482': { L: [
+    { y: 1701, s: 10, titre: 'Un chirurgien célèbre', recit: 'Jacques Daran naît à Saint-Frajou. Il devient chirurgien, et il est anobli en 1755.', src: 'Escòla Gaston Febus, article sur Saint-Frajou', url: 'https://escolagastonfebus.com/histoire/saint-frajou-petit-village-grands-personnages/' },
+    { y: 1762, s: 10, titre: 'À la tête des chirurgiens', recit: 'Gilles-Bertrand de Pibrac, originaire de Saint-Frajou, dirige l\'Académie royale de chirurgie.', src: 'Escòla Gaston Febus, article sur Saint-Frajou', url: 'https://escolagastonfebus.com/histoire/saint-frajou-petit-village-grands-personnages/' },
+    { y: 1803, s: 10, titre: 'Un soldat devenu colonel', recit: 'Jean Saint-Raymond, parti comme simple soldat, devient colonel. Deux ans après, il se bat à Austerlitz.', src: 'Escòla Gaston Febus, article sur Saint-Frajou', url: 'https://escolagastonfebus.com/histoire/saint-frajou-petit-village-grands-personnages/' },
+    { y: 2010, s: 5, titre: 'Le musée de peinture', recit: 'Le musée de Saint-Frajou ouvre, grâce aux tableaux donnés par la peintre Ksenia Milicevic.', src: 'Escòla Gaston Febus, article sur Saint-Frajou', url: 'https://escolagastonfebus.com/histoire/saint-frajou-petit-village-grands-personnages/' },
+  ] },
+  // Marignac-Laspeyres
+  '31318': { L: [
+    { y: 1737, s: 10, titre: 'La première faïencerie', recit: 'La faïencerie Lafue ouvre à Marignac. C\'est la première du Comminges. La faïence est une terre cuite émaillée.', src: 'Cœur de Garonne Tourisme, page sur Marignac-Laspeyres', url: 'https://tourismecoeurdegaronne.com/communes/marignac-laspeyres/' },
+    { y: 1989, s: 5, titre: 'Des milliers de morceaux', recit: 'Des fouilles à Marignac-Laspeyres font sortir de terre des milliers de morceaux de vaisselle.', src: 'Cœur de Garonne Tourisme, page sur Marignac-Laspeyres', url: 'https://tourismecoeurdegaronne.com/communes/marignac-laspeyres/' },
+  ] },
+  // Auribail
+  '31027': { L: [
+    { y: 1518, s: 0, titre: 'Les seigneurs condamnés', recit: 'Les habitants d\'Auribail portent plainte contre leurs seigneurs, Jean et Pierre de La Fite. Le 13 août, à Toulouse, on les condamne à mort.', src: 'Commune d\'Auribail, Patrimoine et histoire du terroir', url: 'https://mairie-auribail.fr/fr/auribail/patrimoine.html' },
+    { y: 1862, s: 6, titre: 'Le presbytère', recit: 'On construit le presbytère d\'Auribail, la maison du curé.', src: 'Commune d\'Auribail, Histoire du village', url: 'https://mairie-auribail.fr/fr/auribail/histoire-du-village.html' },
+  ] },
+  // Milhas
+  '31342': { L: [
+    { y: 1835, s: 10, titre: 'Milhas devient commune', recit: 'Vers cette année-là, Milhas se sépare d\'Aspet et devient une commune. Le hameau de Razecueillé en fait partie.', src: 'Geneawiki, page sur Milhas', url: 'https://fr.geneawiki.com/wiki/31342_-_Milhas' },
+    { y: 1870, s: 6, titre: 'Razecueillé s\'en va', recit: 'Milhas perd le hameau de Razecueillé.', src: 'Geneawiki, page sur Milhas', url: 'https://fr.geneawiki.com/wiki/31342_-_Milhas' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
