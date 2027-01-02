@@ -1,5 +1,5 @@
 // La fiche d'une commune : population et monuments, département par département.
-const $ = (i) => document.getElementById(i), DEPS = ['11'], charges = {}, nb = (n) => n.toLocaleString('fr-FR');
+const $ = (i) => document.getElementById(i), DEPS = ['11', '31'], charges = {}, nb = (n) => n.toLocaleString('fr-FR');
 const el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; };
 export const charger = (code) => { const d = (code || '').slice(0, 2); return DEPS.includes(d) ? (charges[d] ??= fetch(`./dep-${d}.json`).then((r) => { if (!r.ok) throw 0; return r.json(); }).catch(() => { charges[d] = null; return {}; })).then((j) => j[code] || null) : Promise.resolve(null); };
 const en = (f, a) => f.p.find((q) => q[0] === a)?.[1], hab = (n) => `${nb(n)} habitant${n > 1 ? 's' : ''}`;
