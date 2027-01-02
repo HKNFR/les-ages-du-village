@@ -1659,6 +1659,341 @@ export const REPERES = {
     { y: 1653, s: 0, titre: 'Le château démoli', recit: 'Le roi fait démolir la forteresse de Termes. Un maçon de Limoux s\'en charge.', src: 'Site du château de Termes', url: 'https://guide.chateau-termes.com/rappel-chronologique.html' },
     { y: 1989, s: 6, titre: 'Un franc pour un château', recit: 'La commune de Termes achète les ruines du château pour un franc symbolique. Trois ans plus tard, elles ouvrent aux visiteurs.', src: 'Site du château de Termes', url: 'https://guide.chateau-termes.com/rappel-chronologique.html' },
   ] },
+  // Auriac
+  '11020': { L: [
+    { y: 1028, s: 0, titre: 'Le château d\'Auriac', recit: 'Un texte cite le château d\'Auriac. Il appartient alors aux terres des comtes de Carcassonne.', src: 'Ministère de la Culture, notice PA00102545', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102545' },
+    { y: 1227, s: 0, titre: 'Le château rendu', recit: 'Simon de Montfort, chef de la croisade contre les cathares, avait pris le château d\'Auriac. Il est rendu à l\'archevêque de Narbonne.', src: 'Ministère de la Culture, notice PA00102545', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102545' },
+    { y: 1776, s: 10, titre: 'Une forge', recit: 'Un texte parle d\'une forge à Auriac, un peu au-dessus de Lanet. On y fabrique du fer.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1907, s: 6, titre: 'Des pipes d\'Auriac', recit: 'Un habitant d\'Auriac fabrique des pipes.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+  ] },
+  // Belfort-sur-Rebenty
+  '11031': { L: [
+    { y: 994, s: 0, titre: 'Le château de Belfort', recit: 'Le seigneur Bernard Odon donne à sa femme plusieurs châteaux de la région, dont celui de Belfort.', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+    { y: 1473, s: 0, titre: 'Le château détruit', recit: 'Des troupes espagnoles entrent dans le pays. Elles détruisent le château de Belfort-sur-Rebenty.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1809, s: 10, titre: 'Les moulins à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Belfort-sur-Rebenty, l\'enquête trouve trois moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1986, s: 6, titre: 'La scierie change d\'énergie', recit: 'À Belfort-sur-Rebenty, la scierie marchait avec la force de la rivière. Cette année-là, elle arrête sa turbine à eau.', src: 'Étude Natura 2000 sur la vallée du Rébenty', url: 'https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/Etude_socio-eco_cle2ca878.pdf' },
+  ] },
+  // La Bezole
+  '11039': { L: [
+    { y: 1119, s: 0, titre: 'Le pape cite La Bezole', recit: 'Le pape Calixte II confirme que la place forte de La Bezole appartient au monastère d\'Alet.', src: 'Christine Belcikowski, article sur La Bezole', url: 'http://belcikowski.org/publications2/coup-doeil-sur-la-seigneurie-de-la-bezole-dans-laude/' },
+    { y: 1684, s: 0, titre: 'Un nouveau seigneur', recit: 'Charles de Du de Lissac, seigneur de La Bezole, meurt. Jean de Nogaret hérite de la seigneurie.', src: 'Christine Belcikowski, article sur La Bezole', url: 'http://belcikowski.org/publications2/coup-doeil-sur-la-seigneurie-de-la-bezole-dans-laude/' },
+  ] },
+  // Le Bousquet
+  '11047': { L: [
+    { y: 1371, s: 0, titre: 'Le village change de seigneur', recit: 'Le Bousquet appartenait directement au roi. Il dépend désormais du seigneur d\'Escouloubre.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1735, s: 10, titre: 'Les contrebandiers du sel', recit: 'Le 17 décembre, des gardes arrêtent un homme qui passe du sel en cachette. Cinq hommes armés de haches et de bâtons les attaquent. Les contrebandiers s\'enfuient.', src: 'Université de Caen, base HiSCoD sur les révoltes', url: 'https://www.unicaen.fr/hiscod/fr/france/conflits_sociaux75.xml/ead/HISCOD_04217fr.pdf' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. Au Bousquet, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Cahuzac
+  '11057': { L: [
+    { y: 1755, s: 10, titre: 'Un bourgeois achète Cahuzac', recit: 'Justin d\'Acher, secrétaire du roi Louis XV, achète les terres et les droits du seigneur de Cahuzac.', src: 'Ministère de la Culture, notice PA00102930', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102930' },
+    { y: 1776, s: 10, titre: 'Le château est fini', recit: 'Le château de Cahuzac est terminé. Justin d\'Acher l\'a fait bâtir à la place d\'une ferme noble.', src: 'Ministère de la Culture, notice PA00102930', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102930' },
+  ] },
+  // Campagna-de-Sault
+  '11062': { L: [
+    { y: 850, s: 0, titre: 'Un cadeau à l\'abbaye', recit: 'Vers cette année-là, un chevalier nommé Myron donne Campagna et son église à l\'abbaye de Joucou.', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Campagna-de-Sault, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Clermont-sur-Lauquet
+  '11094': { L: [
+    { y: 1110, s: 0, titre: 'Le château de Clermont', recit: 'Un texte cite le château de Clermont-sur-Lauquet. Il aurait été détruit au siècle suivant. Sa grosse tour est encore debout.', src: 'Ministère de la Culture, notice PA00102654', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102654' },
+    { y: 1304, s: 0, titre: 'L\'église du village', recit: 'Un texte cite l\'église Saint-Loup de Clermont-sur-Lauquet parmi les paroisses du diocèse de Carcassonne.', src: 'Ministère de la Culture, notice PA00102655', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102655' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Clermont-sur-Lauquet, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Comus
+  '11096': { L: [
+    { y: 1594, s: 0, titre: 'Trente maisons', recit: 'Une enquête compte trente maisons à Comus.', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+    { y: 1718, s: 10, titre: 'Le roi vend Comus', recit: 'Comus appartenait au roi. Il est vendu à la famille d\'Usson de Bonrepos.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1809, s: 10, titre: 'Les moulins à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Comus, l\'enquête trouve deux moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1813, s: 10, titre: 'Ils refusent la guerre', recit: 'Le 27 mai, on vient arrêter à Comus des hommes qui refusent de partir soldats pour Napoléon. L\'affaire tourne à la dispute : quatorze personnes y prennent part.', src: 'Université de Caen, base HiSCoD sur les révoltes', url: 'https://www.unicaen.fr/hiscod/fr/france/conflits_sociaux75.xml/ead/HISCOD_12532fr.pdf' },
+  ] },
+  // Corbières
+  '11100': { L: [
+    { y: 1214, s: 0, titre: 'L\'église Saint-André', recit: 'Un texte cite l\'église Saint-André de Corbières.', src: 'Robert Faure, page sur Corbières', url: 'http://robert.faure.pagesperso-orange.fr/CHERCORB/Corbieres.htm' },
+    { y: 1653, s: 0, titre: 'Deux communautés, une paroisse', recit: 'La paroisse de Corbières réunit les habitants de Corbières et ceux du hameau de Balaguier.', src: 'Robert Faure, page sur Corbières', url: 'http://robert.faure.pagesperso-orange.fr/CHERCORB/Corbieres.htm' },
+    { y: 1834, s: 10, titre: 'La cloche', recit: 'Un fondeur installé à Limoux, Vincenzo Baguetini, fabrique la cloche de l\'église de Corbières. Son nom est gravé dessus.', src: 'Robert Faure, page sur Corbières', url: 'http://robert.faure.pagesperso-orange.fr/CHERCORB/Corbieres.htm' },
+    { y: 1984, s: 6, titre: 'L\'église réparée', recit: 'L\'église de Corbières est restaurée.', src: 'Robert Faure, page sur Corbières', url: 'http://robert.faure.pagesperso-orange.fr/CHERCORB/Corbieres.htm' },
+  ] },
+  // Cumiès
+  '11114': { L: [
+    { y: 1292, s: 0, titre: 'L\'église de Cumiès', recit: 'Un texte cite l\'église de Cumiès. Elle porte alors le nom de Saint-Pierre.', src: 'Commune de Cumiès', url: 'https://www.cumies.fr/vivre-a-cumies/histoire-du-village/' },
+    { y: 1827, s: 10, titre: 'Le château transformé', recit: 'Cette année est gravée au-dessus de deux portes du château de Cumiès, avec le nom du tailleur de pierre, Berquière.', src: 'Commune de Cumiès', url: 'https://www.cumies.fr/vivre-a-cumies/histoire-du-village/' },
+    { y: 1953, s: 6, titre: 'Le château brûle', recit: 'Un incendie touche le château de Cumiès. De grands travaux suivent vers 1968.', src: 'Commune de Cumiès', url: 'https://www.cumies.fr/vivre-a-cumies/histoire-du-village/' },
+  ] },
+  // Dernacueillette
+  '11118': { L: [
+    { y: 1355, s: 0, titre: 'Un seigneur maître des forêts', recit: 'Hugues d\'Arse est seigneur d\'« Arnecueillède », sans doute Dernacueillette. Il s\'occupe aussi des eaux et des forêts du roi.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1794, s: 10, titre: 'Le moulin à eau', recit: 'Pendant la Révolution, l\'État fait compter les moulins de France. À Dernacueillette, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // La Fajolle
+  '11135': { L: [
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À La Fajolle, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1867, s: 6, titre: 'La route passe enfin', recit: 'La route de la vallée du Rébenty est terminée. Elle traverse La Fajolle et monte jusqu\'à Ax, en Ariège. On l\'attendait depuis 1838.', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+    { y: 1940, s: 6, titre: 'La grande crue', recit: 'Le 17 octobre, le Rébenty déborde à La Fajolle.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624660/site' },
+  ] },
+  // Fontanès-de-Sault
+  '11147': { L: [
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Fontanès-de-Sault, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1987, s: 6, titre: 'Une grotte protégée', recit: 'Le 17 août, l\'État crée une réserve naturelle sous la terre, à Fontanès-de-Sault, pour protéger la grotte TM 71.', src: 'Décret du 17 août 1987', url: 'https://aida.ineris.fr/reglementation/decret-ndeg-87-685-170887-portant-creation-reserve-naturelle-grotte-tm-71-aude' },
+  ] },
+  // Galinagues
+  '11160': { L: [
+    { y: 1307, s: 0, titre: 'Une terre donnée à l\'église', recit: 'Des terres de Galinagues sont données à l\'église Saint-Jean de Niort.', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+    { y: 1718, s: 10, titre: 'Le roi vend Galinagues', recit: 'Le 12 avril, Galinagues est vendu à la famille d\'Usson de Bonrepos.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Galinagues, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Gincla
+  '11163': { L: [
+    { y: 1263, s: 0, titre: 'Gincla passe au roi', recit: 'Gincla appartenait aux moines de Saint-Michel de Cuxa. Le village passe au roi de France.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
+    { y: 1767, s: 10, titre: 'La famille des forges', recit: 'Le 14 septembre, Jacques Antoine de Rivals achète la seigneurie de Gincla. Il achète ensuite les forges du village et deux moulins.', src: 'Fenouillèdes, article sur les Rivals', url: 'https://fenouilledes.fr/tag/michel-adanson/' },
+    { y: 1963, s: 6, titre: 'La Boulzane déborde', recit: 'Le 13 septembre, la rivière Boulzane déborde à Gincla. Une plaque sur le pont montre jusqu\'où l\'eau est montée.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/752095/repere' },
+  ] },
+  // Joucou
+  '11177': { L: [
+    { y: 873, s: 0, titre: 'L\'abbaye de Joucou', recit: 'Des textes parlent pour la première fois de l\'abbaye de Joucou. Elle dirige la vie du village pendant des siècles.', src: 'Site sur l\'histoire de Joucou', url: 'https://joucou.pagesperso-orange.fr/page2.htm' },
+    { y: 1459, s: 0, titre: 'La fin de l\'abbaye', recit: 'Les moines sont sans doute peu nombreux. L\'abbaye de Joucou est rattachée à l\'église Saint-Paul de Fenouillet.', src: 'Site sur l\'histoire de Joucou', url: 'https://joucou.pagesperso-orange.fr/page2.htm' },
+    { y: 1947, s: 6, titre: 'Les gorges protégées', recit: 'Le 4 avril, l\'État protège les gorges de Joucou, creusées par le Rébenty.', src: 'Étude Natura 2000 sur la vallée du Rébenty', url: 'https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/Etude_socio-eco_cle2ca878.pdf' },
+    { y: 2020, s: 5, titre: 'L\'eau dans le village', recit: 'Le 22 janvier, le Rébenty déborde à Joucou. Il y a 44 centimètres d\'eau place du Cordonnier.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/888968/site' },
+  ] },
+  // Lignairolles
+  '11204': { L: [
+    { y: 1265, s: 0, titre: 'Le nom du village', recit: 'Un texte cite Lignairolles.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Commune-dont-le-nom-commence-par-L' },
+    { y: 1809, s: 10, titre: 'Le moulin à vent', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Lignairolles, l\'enquête trouve un moulin à vent.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Marsa
+  '11219': { L: [
+    { y: 1208, s: 0, titre: 'L\'église Saint-Loup', recit: 'Un texte cite l\'église Saint-Loup de Marsa. Elle dépend de l\'abbaye de Joucou.', src: 'Ministère de la Culture, notice PA00102761', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102761' },
+    { y: 1496, s: 0, titre: 'Le château de Castelport', recit: 'Les Espagnols détruisent le château de Castelport, à Marsa. Il n\'en reste que des ruines.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Marsa, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1940, s: 6, titre: 'La grande crue', recit: 'Le 17 octobre, le Rébenty déborde à Marsa.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624657/site' },
+  ] },
+  // Mas-des-Cours
+  '11223': { L: [
+    { y: 1777, s: 10, titre: 'Le vieux pont', recit: 'Une liste des ponts cite celui de Mas-des-Cours, sur la Lauquette. On le dit déjà ancien.', src: 'Ministère de la Culture, notice PA00102764', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102764' },
+    { y: 1940, s: 6, titre: 'La Lauquette déborde', recit: 'Le 18 octobre, la Lauquette monte très haut à Mas-des-Cours. Un repère est posé sur le vieux pont.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/634341/repere' },
+    { y: 1999, s: 5, titre: 'Encore plus haut', recit: 'Le 13 novembre, la Lauquette déborde de nouveau à Mas-des-Cours. L\'eau passe 5 centimètres au-dessus du niveau de 1940.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/1224063/repere' },
+  ] },
+  // Massac
+  '11224': { L: [
+    { y: 1215, s: 0, titre: 'Massac change de mains', recit: 'Alain de Roucy, un chevalier de la croisade contre les cathares, reçoit Massac de l\'abbaye de Lagrasse.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1772, s: 10, titre: 'Une épidémie', recit: 'Une maladie appelée la suette touche Massac. Le curé du village, Pautard, en a laissé le récit.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1821, s: 10, titre: 'L\'église perd son curé', recit: 'L\'église de Massac est rattachée à la paroisse de Dernacueillette.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+  ] },
+  // Mayronnes
+  '11227': { L: [
+    { y: 1993, s: 5, titre: 'Des sculptures dehors', recit: 'L\'artiste Bozo expose des sculptures en plein air à Mayronnes. L\'année suivante, on décide d\'en faire un sentier permanent.', src: 'Le Journal toulousain', url: 'https://www.lejournaltoulousain.fr/occitanie/aude/aude-actualites/visites-insolites-sentier-sculpturel-mayronnes-galerie-art-ciel-ouvert-occitanie-256730/' },
+    { y: 2018, s: 5, titre: 'Trente œuvres sur le sentier', recit: 'Le sentier des sculptures de Mayronnes ouvre sa vingt-quatrième exposition. Trente œuvres y restent toute l\'année, entre vignes et garrigue.', src: 'Association Hérésies, programme de 2018', url: 'https://cdt11.media.tourinsoft.eu/Upload/sentier-2018.pdf' },
+  ] },
+  // Mazuby
+  '11229': { L: [
+    { y: 1016, s: 0, titre: 'Le nom du village', recit: 'Un texte cite Mazuby. Le village appartient aux moines de Saint-Michel de Cuxa, et son nom voudrait dire « maison de l\'abbé ».', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+    { y: 1594, s: 0, titre: 'Soixante maisons', recit: 'Une enquête compte soixante maisons à Mazuby.', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+  ] },
+  // Mérial
+  '11230': { L: [
+    { y: 1275, s: 0, titre: 'L\'archevêque devient seigneur', recit: 'Le village de Gébets passe aux archevêques de Narbonne. Gébets a disparu depuis, et Mérial l\'a remplacé.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Mérial, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1940, s: 6, titre: 'La grande crue', recit: 'Le 17 octobre, le Rébenty déborde à Mérial, au pont de Laval.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://formation-reperesdecrues.developpement-durable.gouv.fr/export/624418/site' },
+  ] },
+  // Montgaillard
+  '11245': { L: [
+    { y: 1794, s: 10, titre: 'Le moulin à eau', recit: 'Pendant la Révolution, l\'État fait compter les moulins de France. À Montgaillard, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1957, s: 6, titre: 'La mine reprend', recit: 'La mine de Montgaillard rouvre. On en sort de la baryte, une pierre blanche très lourde.', src: 'Mines en Corbières, étude de 2004', url: 'https://www.minesencorbieres.fr/assets/medias/pdfs/projet-mines-des-corbieres-pat-2004.pdf' },
+    { y: 1966, s: 6, titre: 'La mine s\'arrête', recit: 'On arrête de sortir de la baryte à Montgaillard.', src: 'Mines en Corbières, étude de 2004', url: 'https://www.minesencorbieres.fr/assets/medias/pdfs/projet-mines-des-corbieres-pat-2004.pdf' },
+  ] },
+  // Monthaut
+  '11247': { L: [
+    { y: 1130, s: 0, titre: 'Le château de Monthaut', recit: 'Un texte cite le château de Monthaut. Il en reste quelques ruines.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1245, s: 0, titre: 'Deux maîtres', recit: 'Le château de Monthaut appartient à la fois à Guy de Lévis, maréchal de Mirepoix, et au roi de France.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1809, s: 10, titre: 'Le moulin à vent', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Monthaut, l\'enquête trouve un moulin à vent.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Montjoi
+  '11250': { L: [
+    { y: 1232, s: 0, titre: 'Le château de Montjoi', recit: 'Un texte cite le château de Montjoi. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1663, s: 0, titre: 'Un mariage', recit: 'Par un mariage, Montjoi passe à la famille de Saint-Jean.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1794, s: 10, titre: 'Les moulins à eau', recit: 'Pendant la Révolution, l\'État fait compter les moulins de France. À Montjoi, l\'enquête trouve deux moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Niort-de-Sault
+  '11265': { L: [
+    { y: 1573, s: 0, titre: 'Le château brûle', recit: 'Pendant les guerres de Religion, des protestants prennent le château de Niort-de-Sault et le brûlent.', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+    { y: 1735, s: 10, titre: 'Dispute avec le curé', recit: 'Le curé prend une part des récoltes : c\'est la dîme. Le 20 septembre, les habitants se rassemblent sous sa fenêtre. Un laboureur l\'accuse de choisir les plus grosses gerbes.', src: 'Université de Caen, base HiSCoD sur les révoltes', url: 'https://www.unicaen.fr/hiscod/hiscod/fr/france/conflits_sociaux75.xml/ead/HISCOD_01165fr.pdf' },
+    { y: 1809, s: 10, titre: 'Les moulins à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Niort-de-Sault, l\'enquête trouve deux moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1940, s: 6, titre: 'La grande crue', recit: 'Le 17 octobre, le Rébenty déborde à Niort-de-Sault.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624700/site' },
+  ] },
+  // Palairac
+  '11271': { L: [
+    { y: 1191, s: 0, titre: 'La mine d\'argent', recit: 'Un texte parle d\'une mine d\'argent à Palairac. C\'est la plus ancienne que l\'on connaisse par écrit dans les Corbières.', src: 'Mines en Corbières, étude de 2004', url: 'https://www.minesencorbieres.fr/assets/medias/pdfs/projet-mines-des-corbieres-pat-2004.pdf' },
+    { y: 1283, s: 0, titre: 'Deux rois à Palairac', recit: 'Le 18 août, le roi de France et le roi de Majorque signent un accord à Palairac.', src: 'Routes touristiques de France, Les mines des Corbières', url: 'https://www.routes-touristiques.com/actualite-touristique/decouvrir/les-mines-des-corbieres-aude-11.html' },
+    { y: 1655, s: 0, titre: 'Les soldats pillent', recit: 'Deux régiments, ceux de Candale et de Pilloy, ravagent Palairac.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1660, s: 0, titre: 'La mine rouvre', recit: 'Colbert, ministre de Louis XIV, fait chercher du métal dans les Corbières. César d\'Arçons rouvre la mine d\'argent de La Canal, à Palairac.', src: 'Mines en Corbières, étude de 2004', url: 'https://www.minesencorbieres.fr/assets/medias/pdfs/projet-mines-des-corbieres-pat-2004.pdf' },
+  ] },
+  // Sainte-Colombe-sur-Guette
+  '11335': { L: [
+    { y: 959, s: 0, titre: 'La paroisse', recit: 'Un texte cite la paroisse de Sainte-Colombe-sur-Guette pour la première fois.', src: 'Commune de Sainte-Colombe-sur-Guette', url: 'https://sainte-colombe-sur-guette.fr/le-village/histoire-situation/' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Sainte-Colombe-sur-Guette, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1860, s: 6, titre: 'La fin de la forge', recit: 'La forge de Sainte-Colombe-sur-Guette travaille encore dans les années 1860, puis elle s\'arrête. On en voit les restes.', src: 'Commune de Sainte-Colombe-sur-Guette', url: 'https://sainte-colombe-sur-guette.fr/le-village/histoire-situation/' },
+  ] },
+  // Saint-Martin-Lys
+  '11358': { L: [
+    { y: 1775, s: 10, titre: 'Un curé bâtisseur', recit: 'Félix Armand devient curé de Saint-Martin-Lys. Les gorges de la Pierre-Lys isolent le village. Il veut y ouvrir un chemin avec ses habitants.', src: 'Éric Teulière, page sur Félix Armand', url: 'https://teuliere.github.io/perso-felix-armand/perso-felix-armand.html' },
+    { y: 1781, s: 10, titre: 'Le trou du curé', recit: 'En mai, Félix Armand et les habitants de Saint-Martin-Lys percent le rocher qui barre les gorges. On l\'appelle encore le « trou du curé ».', src: 'Limoux, biographie de Félix Armand', url: 'https://limoux.pagesperso-orange.fr/bioArmand.htm' },
+    { y: 1814, s: 10, titre: 'La route est finie', recit: 'À la Toussaint, on fête la fin de la route au trou du curé, à Saint-Martin-Lys.', src: 'Éric Teulière, histoire de la route de la Pierre-Lys', url: 'https://teuliere.github.io/pierre-lys-historique/pierre-lys-historique.html' },
+    { y: 1963, s: 6, titre: 'L\'Aude déborde', recit: 'Le 13 septembre, l\'Aude déborde à Saint-Martin-Lys, près de la rencontre avec le Rébenty.', src: 'Ministère de la Transition écologique, repères de crues', url: 'https://www.reperesdecrues.developpement-durable.gouv.fr/export/624493/site' },
+  ] },
+  // Saint-Sernin
+  '11365': { L: [
+    { y: 1352, s: 0, titre: 'Appel contre les Anglais', recit: 'En février, Jean de Lévis réunit ses nobles pour se battre contre les Anglais. Robert de Rivière, seigneur de Saint-Sernin, en fait partie.', src: 'Christine Belcikowski, article sur Saint-Sernin', url: 'http://belcikowski.org/publications3/a-saint-sernin-dans-laude-une-eglise-champetre-un-reste-de-chateau/' },
+    { y: 1603, s: 0, titre: 'Un mariage', recit: 'Le 2 juillet, la dame de Saint-Sernin, Françoise de Nogerolles, épouse Gaspard de Villeneuve. Sa famille garde le village jusqu\'en 1732.', src: 'Christine Belcikowski, article sur Saint-Sernin', url: 'http://belcikowski.org/publications3/a-saint-sernin-dans-laude-une-eglise-champetre-un-reste-de-chateau/' },
+    { y: 1687, s: 0, titre: 'Une maison pour le curé', recit: 'Le curé Bernard Douanes va en justice pour avoir une maison. Le juge ordonne d\'en bâtir une à Saint-Sernin en six mois.', src: 'Christine Belcikowski, article sur Saint-Sernin', url: 'http://belcikowski.org/publications3/a-saint-sernin-dans-laude-une-eglise-champetre-un-reste-de-chateau/' },
+    { y: 1790, s: 10, titre: 'Les papiers du seigneur', recit: 'Le 12 octobre, la commune de Saint-Sernin a le droit de réclamer ses papiers à l\'ancien seigneur, Louis Cazemajou.', src: 'Christine Belcikowski, article sur Saint-Sernin', url: 'http://belcikowski.org/publications3/a-saint-sernin-dans-laude-une-eglise-champetre-un-reste-de-chateau/' },
+  ] },
+  // Salza
+  '11374': { L: [
+    { y: 1260, s: 0, titre: 'Vendu au roi', recit: 'Olivier de Termes vend au roi ses droits sur Salza.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1767, s: 10, titre: 'L\'église réparée', recit: 'On fait des réparations à l\'église de Salza.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+    { y: 1807, s: 10, titre: 'Un curé pour deux villages', recit: 'La paroisse de Salza est réunie à celle de Lanet.', src: 'Stéphane Guizard, Le canton de Mouthoumet', url: 'http://stephane-guizard.chez-alice.fr/lecantondemoutho/index.html' },
+  ] },
+  // La Tourette-Cabardès
+  '11391': { L: [
+    { y: 1594, s: 0, titre: 'La cloche', recit: 'On fabrique la cloche de La Tourette-Cabardès. Elle est dédiée à sainte Anne.', src: 'La Sauvegarde de l\'art français', url: 'https://www.sauvegardeartfrancais.fr/wp/wp-content/uploads/la-tourette-cabardes-aude.pdf' },
+    { y: 1660, s: 0, titre: 'Une paroisse à soi', recit: 'La Tourette-Cabardès partageait une église avec Miraval. Le village devient une paroisse séparée.', src: 'La Sauvegarde de l\'art français', url: 'https://www.sauvegardeartfrancais.fr/wp/wp-content/uploads/la-tourette-cabardes-aude.pdf' },
+    { y: 2016, s: 5, titre: 'Le clocher réparé', recit: 'On refait les toits et le clocher de l\'église Sainte-Anne, à La Tourette-Cabardès.', src: 'La Sauvegarde de l\'art français', url: 'https://www.sauvegardeartfrancais.fr/wp/wp-content/uploads/la-tourette-cabardes-aude.pdf' },
+  ] },
+  // Trassanel
+  '11395': { L: [
+    { y: 1260, s: 0, titre: 'Le seigneur de Trassanel', recit: 'Jordan de Cabaret est seigneur de Trassanel.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
+    { y: 1661, s: 0, titre: 'L\'église Saint-Saturnin', recit: 'On construit l\'église Saint-Saturnin de Trassanel.', src: 'Communes du Cabardès, page sur Trassanel', url: 'http://communesducabardes.wifeo.com/trassanel.php' },
+    { y: 1767, s: 10, titre: 'Le dernier seigneur', recit: 'Jean-Pierre de Rolland-Fourtou est seigneur de Trassanel. Il le reste jusqu\'à la Révolution.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3528' },
+  ] },
+  // Véraza
+  '11406': { L: [
+    { y: 1283, s: 0, titre: 'Le château de Véraza', recit: 'Un texte cite le château de Véraza. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1963, s: 6, titre: 'Des fouilles célèbres', recit: 'On fouille des grottes de Véraza, à La Valette. Les objets trouvés sont si importants qu\'une période de la Préhistoire porte le nom du village.', src: 'Bibliothèque nationale de France, Véraza et le Vérazien', url: 'https://catalogue.bnf.fr/ark:/12148/cb47409843s' },
+  ] },
+  // Villar-en-Val
+  '11414': { L: [
+    { y: 1272, s: 0, titre: 'Un nouveau seigneur', recit: 'Le roi Philippe le Hardi donne Villar-en-Val à Raymond d\'Aban. Saint Louis l\'avait pris au chevalier Pierre de Clermont.', src: 'Ministère de la Culture, notice PA00102916', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102916' },
+    { y: 1569, s: 0, titre: 'Le château attaqué', recit: 'Pendant les guerres de Religion, des protestants s\'abritent au château de Villar-en-Val. Une armée venue du diocèse de Carcassonne s\'en empare.', src: 'Ministère de la Culture, notice PA00102916', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00102916' },
+    { y: 1894, s: 6, titre: 'Naissance d\'un écrivain', recit: 'Le 20 avril, Joseph Delteil naît dans la forêt de Villar-en-Val, où son père fait du charbon de bois. Il deviendra écrivain et gagnera le prix Femina en 1925.', src: 'Tourisme Occitanie, Le sentier en poésie', url: 'https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/le-sentier-en-poesie-villar-en-val_TFOPCULAR011V509MEY/' },
+    { y: 1994, s: 5, titre: 'Le sentier en poésie', recit: 'Un sentier s\'ouvre dans la forêt de Villar-en-Val. On y marche avec les mots de Joseph Delteil.', src: 'Tourisme Occitanie, Le sentier en poésie', url: 'https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/le-sentier-en-poesie-villar-en-val_TFOPCULAR011V509MEY/' },
+  ] },
+  // Villetritouls
+  '11440': { L: [
+    { y: 1361, s: 0, titre: 'Le château de Villetritouls', recit: 'Un texte cite le château de Villetritouls. Il en reste une vieille tour en ruine.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1775, s: 10, titre: 'La famille de Nègre', recit: 'La famille de Nègre est à la tête de Villetritouls.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1889, s: 6, titre: 'L\'église réparée', recit: 'L\'église Saint-Jacques de Villetritouls était en très mauvais état. Elle est restaurée.', src: 'Diocèse de Carcassonne, page sur l\'église', url: 'https://www.aude.catholique.fr/paroisses/sainte-trinite-en-alaric/pdf/eglise-de-villetritouls-1.pdf' },
+  ] },
+  // Belvèze-du-Razès
+  '11034': { L: [
+    { y: 1809, s: 10, titre: 'Les deux moulins', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Belvèze-du-Razès, l\'enquête trouve un moulin à eau et un moulin à vent.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1921, s: 6, titre: 'Le monument aux morts', recit: 'Belvèze-du-Razès élève un monument à ses soldats morts pendant la Grande Guerre. C\'est une œuvre du sculpteur Évariste Jonchère.', src: 'Inventaire général, Région Occitanie', url: 'http://ressourcespatrimoines.laregion.fr/ark:/46855/inventaire_IM11000149' },
+  ] },
+  // Peyrefitte-du-Razès
+  '11282': { L: [
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Peyrefitte-du-Razès, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1907, s: 6, titre: 'Le monument de la République', recit: 'Un monument à la République est installé à Peyrefitte-du-Razès. Il sort des fonderies de Tusey, dans la Meuse.', src: 'Inventaire général, Région Occitanie', url: 'http://ressourcespatrimoines.laregion.fr/ark:/46855/inventaire_IM11000142' },
+  ] },
+  // Albas
+  '11006': { L: [
+    { y: 1221, s: 0, titre: 'Le château d\'Albas', recit: 'Un texte cite le château d\'Albas. Il reste des morceaux de ses murs et de ses portes.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1794, s: 10, titre: 'Le moulin à eau', recit: 'Pendant la Révolution, l\'État fait compter les moulins de France. À Albas, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Brézilhac
+  '11051': { L: [
+    { y: 1391, s: 0, titre: 'Le château de Brézilhac', recit: 'Un texte cite le château de Brézilhac. Il reste des traces des murs et des fossés qui entouraient le village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1809, s: 10, titre: 'Le moulin à vent', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Brézilhac, l\'enquête trouve un moulin à vent.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Cailla
+  '11060': { L: [
+    { y: 1150, s: 0, titre: 'Le château de Cailla', recit: 'Un texte cite le château de Cailla. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Cailla, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Camurac
+  '11066': { L: [
+    { y: 1594, s: 0, titre: 'Soixante maisons', recit: 'Une enquête compte environ soixante maisons à Camurac.', src: 'Mathieu Mir, Histoire du pays de Sault', url: 'https://docplayer.fr/27771245-Mathieu-mir-histoire-du-pays-de-sault.html' },
+    { y: 1718, s: 10, titre: 'Le roi vend Camurac', recit: 'Camurac appartenait au roi. Il est vendu à la famille d\'Usson de Bonrepos.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1809, s: 10, titre: 'Les moulins à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Camurac, l\'enquête trouve deux moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Caudebronde
+  '11079': { L: [
+    { y: 1318, s: 0, titre: 'Le château de Caudebronde', recit: 'Un texte cite le château de Caudebronde. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1794, s: 10, titre: 'Les moulins à eau', recit: 'Pendant la Révolution, l\'État fait compter les moulins de France. À Caudebronde, l\'enquête trouve trois moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Courtauly
+  '11107': { L: [
+    { y: 1320, s: 0, titre: 'Le nom du village', recit: 'Un texte cite Courtauly.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Courtauly, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Escueillens-et-Saint-Just-de-Bélengard
+  '11128': { L: [
+    { y: 1276, s: 0, titre: 'Un échange de villages', recit: 'La famille de Lévis reçoit Escueillens. En échange, elle donne deux autres villages.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1809, s: 10, titre: 'Le moulin à vent', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Escueillens-et-Saint-Just-de-Bélengard, l\'enquête trouve un moulin à vent.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Ferran
+  '11141': { L: [
+    { y: 1809, s: 10, titre: 'Les deux moulins', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Ferran, l\'enquête trouve un moulin à eau et un moulin à vent.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+    { y: 1882, s: 6, titre: 'Le château agrandi', recit: 'Vers cette année-là, le vieux château de Ferran est agrandi et restauré. Il est toujours habité.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+  ] },
+  // Fourtou
+  '11155': { L: [
+    { y: 1639, s: 0, titre: 'Le Castellas', recit: 'Un texte cite le château de Fourtou, appelé « Le Castellas ». Bâti sur le rocher, il gardait la vallée de l\'Orbieu.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/IMG/pdf/Boyer-chateauxl.pdf' },
+    { y: 1809, s: 10, titre: 'Les moulins à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Fourtou, l\'enquête trouve deux moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Gaja-la-Selve
+  '11159': { L: [
+    { y: 1672, s: 0, titre: 'Le seigneur de Gaja', recit: 'Raymond de Marion est seigneur de Gaja-la-Selve.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Gaja-la-Selve, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Gardie
+  '11161': { L: [
+    { y: 1790, s: 10, titre: 'La fin des moines seigneurs', recit: 'Jusqu\'à cette année, Gardie appartient à l\'abbaye de Saint-Hilaire. La Révolution y met fin.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
+    { y: 1809, s: 10, titre: 'Les deux moulins', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Gardie, l\'enquête trouve un moulin à eau et un moulin à vent.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Granès
+  '11168': { L: [
+    { y: 782, s: 0, titre: 'Un jugement', recit: 'Le 3 juin, un jugement donne Granès à l\'archevêque de Narbonne.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3521' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Granès, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Missègre
+  '11235': { L: [
+    { y: 1200, s: 0, titre: 'Le château de Moncournié', recit: 'Un texte cite le château de Moncournié, à Missègre. À sa place, il y a une bergerie.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3524' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Missègre, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Quintillan
+  '11305': { L: [
+    { y: 1119, s: 0, titre: 'Le château de Quintillan', recit: 'Un texte cite le château de Quintillan. Il en reste une petite tour de guet, à l\'angle de deux rues.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1794, s: 10, titre: 'Les moulins à eau', recit: 'Pendant la Révolution, l\'État fait compter les moulins de France. À Quintillan, l\'enquête trouve deux moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Roquefort-de-Sault
+  '11321': { L: [
+    { y: 1572, s: 0, titre: 'Le château incendié', recit: 'Pendant les guerres de Religion, des protestants brûlent le château de Roquefort-de-Sault. Il est rebâti au siècle suivant.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1809, s: 10, titre: 'Les moulins à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Roquefort-de-Sault, l\'enquête trouve quatre moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Routier
+  '11328': { L: [
+    { y: 1130, s: 0, titre: 'Le château de Routier', recit: 'Un texte cite le château de Routier. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3526' },
+    { y: 1809, s: 10, titre: 'Le moulin à vent', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Routier, l\'enquête trouve un moulin à vent.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Saint-Jean-de-Paracol
+  '11346': { L: [
+    { y: 1320, s: 0, titre: 'Le château du village', recit: 'Un texte cite le château de Saint-Jean-de-Paracol. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1809, s: 10, titre: 'Les moulins à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Saint-Jean-de-Paracol, l\'enquête trouve deux moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Saint-Julia-de-Bec
+  '11347': { L: [
+    { y: 1290, s: 0, titre: 'Le château du village', recit: 'Un texte cite le château de Saint-Julia-de-Bec. Il n\'en reste rien.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1809, s: 10, titre: 'Les moulins à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Saint-Julia-de-Bec, l\'enquête trouve deux moulins à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Saint-Pierre-des-Champs
+  '11363': { L: [
+    { y: 1237, s: 0, titre: 'Le château du village', recit: 'Un texte cite le château de Saint-Pierre-des-Champs. Des maisons ont été faites dans ses ruines, au-dessus du village.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Communes-dont-le-nom-commence-par,3527' },
+    { y: 1794, s: 10, titre: 'Le moulin à eau', recit: 'Pendant la Révolution, l\'État fait compter les moulins de France. À Saint-Pierre-des-Champs, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
+  // Villefort
+  '11424': { L: [
+    { y: 1152, s: 0, titre: 'Le château de Villefort', recit: 'Un texte cite le château de Villefort. Il en reste un petit morceau de mur sur la colline. Le village s\'est installé plus bas, au bord du Blau.', src: 'Société d\'études scientifiques de l\'Aude, étude sur les châteaux', url: 'http://www.sesa-aude.fr/Les-communes-dont-le-nom-commence,3529' },
+    { y: 1809, s: 10, titre: 'Le moulin à eau', recit: 'Au temps de Napoléon, l\'État fait compter les moulins de France. À Villefort, l\'enquête trouve un moulin à eau.', src: 'Archives nationales, enquête sur les moulins', url: 'https://www.data.gouv.fr/datasets/enquetes-sur-les-moulins-de-1794-a-1809' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
