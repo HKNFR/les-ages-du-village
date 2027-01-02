@@ -4219,6 +4219,215 @@ export const REPERES = {
     { y: 1579, s: 0, titre: 'La vieille cloche', recit: 'C\'est la date de la plus ancienne cloche de Castillon.', src: 'Ministère de la Culture, notice sur la cloche de 1579', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000101' },
     { y: 1789, s: 10, titre: 'Une autre cloche', recit: 'Le fondeur Solano fait une autre cloche pour l\'église de Castillon.', src: 'Ministère de la Culture, notice sur la cloche de 1789', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000102' },
   ] },
+  // Haute-Garonne, lot 6
+  // Bouzin
+  '31086': { L: [
+    { y: 1728, s: 10, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église Saint-Jean-Baptiste.', src: 'Ministère de la Culture, notice sur la cloche de Bouzin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002694' },
+    { y: 1844, s: 10, titre: 'L\'église rebâtie', recit: 'On commence à reconstruire l\'église de Bouzin.', src: 'Ministère de la Culture, notice sur la cloche de Bouzin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002694' },
+  ] },
+  // Juzes
+  '31243': { L: [
+    { y: 1230, s: 0, titre: 'Juzes apparaît', recit: 'On connaît le nom du village par un procès. Guillaume Rogas, de Juzes, est jugé pour hérésie.', src: 'Lauragais Patrimoine, page sur Juzes', url: 'http://www.lauragais-patrimoine.fr/PATRIMOINE/WINTER/JUZES.HTM' },
+    { y: 1384, s: 0, titre: 'Trois consuls', recit: 'Trois consuls, c\'est-à-dire des élus, dirigent le village.', src: 'Lauragais Patrimoine, page sur Juzes', url: 'http://www.lauragais-patrimoine.fr/PATRIMOINE/WINTER/JUZES.HTM' },
+    { y: 1569, s: 0, titre: 'L\'église brûlée', recit: 'Pendant les guerres de Religion, les protestants pillent et brûlent l\'église. Cela recommence en 1570.', src: 'Lauragais Patrimoine, page sur Juzes', url: 'http://www.lauragais-patrimoine.fr/PATRIMOINE/WINTER/JUZES.HTM' },
+    { y: 1879, s: 6, titre: 'L\'église refaite', recit: 'Les travaux de l\'église se terminent. Elle est plus haute, avec une voûte et un toit neufs.', src: 'Lauragais Patrimoine, page sur Juzes', url: 'http://www.lauragais-patrimoine.fr/PATRIMOINE/WINTER/JUZES.HTM' },
+  ] },
+  // Coueilles
+  '31152': { L: [
+    { y: 1864, s: 6, titre: 'La première cloche', recit: 'C\'est la date d\'une des deux cloches de l\'église Saint-André.', src: 'Ministère de la Culture, notice sur les cloches de Coueilles', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001677' },
+    { y: 1869, s: 6, titre: 'La deuxième cloche', recit: 'Cinq ans plus tard, l\'église de Coueilles reçoit sa deuxième cloche.', src: 'Ministère de la Culture, notice sur les cloches de Coueilles', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001677' },
+  ] },
+  // Poubeau
+  '31434': { L: [
+    { y: 1710, s: 10, titre: 'Un vase d\'argent', recit: 'Jean Lacère, orfèvre à Toulouse, fait un ciboire, un vase pour la messe. Il est pour l\'église de Poubeau.', src: 'Ministère de la Culture, notice sur le ciboire de Poubeau', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000502' },
+    { y: 1871, s: 6, titre: 'Une croix sur la pierre', recit: 'Le curé fait fixer une croix sur la grosse pierre d\'Arriba Pardin. Il veut arrêter les vieilles coutumes qui s\'y déroulent.', src: 'T4T35, page sur le Cailhaou d\'Arriba Pardin', url: 'https://www.t4t35.fr/Megalithes/AfficheSite.aspx?NumSite=28137' },
+  ] },
+  // Arguenos
+  '31014': { L: [
+    { y: 1707, s: 10, titre: 'Les jésuites, seigneurs', recit: 'La famille d\'Ustou n\'a pas d\'enfants. Elle laisse aux jésuites la seigneurie dont dépend Arguenos.', src: 'Site d\'Arguenos, page d\'histoire', url: 'https://www.arguenos.fr/france/fr-historique.htm' },
+    { y: 1823, s: 10, titre: 'L\'église rebâtie', recit: 'On reconstruit l\'église d\'Arguenos. Elle sera agrandie trente ans plus tard.', src: 'Site d\'Arguenos, page Patrimoine', url: 'https://www.arguenos.fr/france/fr-patrimoine.htm' },
+    { y: 1838, s: 10, titre: 'Non à la fusion', recit: 'Arguenos refuse d\'être réuni à Moncaup, le village voisin.', src: 'Commune de Moncaup, page sur la mairie et la population', url: 'https://mairie-moncaup.fr/fr/histoire-patrimoine/moncaup-sa-mairie-et-sa-population.html' },
+    { y: 1850, s: 10, titre: 'Un village peuplé', recit: 'Arguenos compte 650 habitants.', src: 'Site d\'Arguenos, page d\'histoire', url: 'https://www.arguenos.fr/france/fr-historique.htm' },
+    { y: 1891, s: 6, titre: 'L\'église d\'aujourd\'hui', recit: 'L\'architecte Castex, d\'Aulon, rend l\'église plus haute. Elle prend la forme qu\'on lui connaît.', src: 'Site d\'Arguenos, page Patrimoine', url: 'https://www.arguenos.fr/france/fr-patrimoine.htm' },
+    { y: 1908, s: 6, titre: 'Le lavoir', recit: 'On construit le lavoir d\'Arguenos. Son eau vient du Goueil de Gros.', src: 'Site d\'Arguenos, page Patrimoine', url: 'https://www.arguenos.fr/france/fr-patrimoine.htm' },
+  ] },
+  // Herran
+  '31236': { L: [
+    { y: 1772, s: 10, titre: 'Séparés d\'Arbas', recit: 'Herran et Fougaron ne dépendent plus d\'Arbas.', src: 'Commune de Fougaron, page Village et patrimoine', url: 'https://fougaron.fr/village-et-patrimoine/' },
+    { y: 1871, s: 6, titre: 'Herran tout seul', recit: 'Herran se sépare à son tour de Fougaron, le village voisin.', src: 'Commune de Fougaron, page Village et patrimoine', url: 'https://fougaron.fr/village-et-patrimoine/' },
+    { y: 1943, s: 6, titre: 'Le gouffre résiste', recit: 'Des explorateurs descendent dans le gouffre de la Henne Morte, près de Herran. Ils doivent renoncer avant le fond.', src: 'Pyrénées magazine, article sur le réseau Trombe', url: 'https://cdt31.media.tourinsoft.eu/upload/Pyrenees-Mag-PYRN0185-056-062-SPELEO.pdf' },
+    { y: 1947, s: 6, titre: 'Au fond de la Henne Morte', recit: 'En août, une grande expédition part explorer le gouffre, avec Félix Trombe et Norbert Casteret. On atteint le fond, un record à l\'époque.', src: 'Pyrénées magazine, article sur le réseau Trombe', url: 'https://cdt31.media.tourinsoft.eu/upload/Pyrenees-Mag-PYRN0185-056-062-SPELEO.pdf' },
+  ] },
+  // Escoulis
+  '31591': { L: [
+    { y: 1921, s: 6, titre: 'Belbèze-Escoulis', recit: 'La commune de Belbèze, dont Escoulis fait partie, prend le nom de Belbèze-Escoulis.', src: 'Geneawiki, page sur Belbèze-en-Comminges', url: 'https://fr.geneawiki.com/wiki/31059_-_Belb%C3%A8ze-en-Comminges' },
+    { y: 1952, s: 6, titre: 'Escoulis devient une commune', recit: 'Escoulis se sépare de Belbèze et devient un village à part.', src: 'Geneawiki, page sur Escoulis', url: 'https://fr.geneawiki.com/wiki/31591_-_Escoulis' },
+  ] },
+  // Lespugue
+  '31295': { L: [
+    { y: 1911, s: 6, titre: 'Les premières fouilles', recit: 'René et Suzanne de Saint-Périer commencent à fouiller les grottes de Lespugue. Ils y travaillent jusqu\'en 1937.', src: 'Musée d\'Archéologie nationale, panneau Les grottes de Lespugue', url: 'https://musee-archeologienationale.fr/sites/archeonat/files/documents/ODM-2020-10-Panneau_BD.pdf' },
+    { y: 1922, s: 6, titre: 'La Vénus de Lespugue', recit: 'Le 9 août, dans la grotte des Rideaux, on découvre une petite statue de femme en ivoire de mammouth. Elle a environ 25 000 ans.', src: 'Muséum national d\'Histoire naturelle, page sur la Vénus de Lespugue', url: 'https://www.mnhn.fr/fr/venus-de-lespugue' },
+    { y: 1923, s: 6, titre: 'L\'os aux serpents', recit: 'Dans la même grotte, les Saint-Périer trouvent une côte d\'animal où sont gravés deux serpents.', src: 'Musée d\'Archéologie nationale, panneau Les grottes de Lespugue', url: 'https://musee-archeologienationale.fr/sites/archeonat/files/documents/ODM-2020-10-Panneau_BD.pdf' },
+  ] },
+  // Saint-Aventin
+  '31470': { L: [
+    { y: 1467, s: 0, titre: 'La cloche', recit: 'C\'est la date d\'une cloche de l\'église de Saint-Aventin.', src: 'Ministère de la Culture, notice sur la cloche de Saint-Aventin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000563' },
+    { y: 1840, s: 10, titre: 'Un des premiers monuments', recit: 'L\'église romane de Saint-Aventin est classée monument historique. Elle fait partie de la toute première liste de France.', src: 'Ministère de la Culture, notice sur l\'église de Saint-Aventin', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094445' },
+    { y: 1880, s: 6, titre: 'La pompe à incendie', recit: 'Vers cette année-là, la maison Thirion fabrique la pompe à bras du village, avec son réservoir en cuivre.', src: 'Ministère de la Culture, notice sur la pompe à incendie de Saint-Aventin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002548' },
+    { y: 1912, s: 6, titre: 'Le train de Superbagnères', recit: 'En été, un petit train à crémaillère commence à monter de Luchon jusqu\'au plateau de Superbagnères.', src: 'Commune de Saint-Aventin, page sur Superbagnères', url: 'https://www.saint-aventin.fr/superbagneres/' },
+    { y: 1922, s: 6, titre: 'Le Grand Hôtel', recit: 'Le Grand Hôtel de Superbagnères ouvre ses portes. On avait posé la première pierre en 1913.', src: 'Commune de Saint-Aventin, page sur Superbagnères', url: 'https://www.saint-aventin.fr/superbagneres/' },
+    { y: 1965, s: 6, titre: 'La fin du petit train', recit: 'Une route mène à Superbagnères depuis 1962. Le petit train s\'arrête pour toujours à la fin de l\'été.', src: 'Commune de Saint-Aventin, page sur Superbagnères', url: 'https://www.saint-aventin.fr/superbagneres/' },
+  ] },
+  // Cazaunous
+  '31131': { L: [
+    { y: 1214, s: 0, titre: 'Un don aux moines', recit: 'Le seigneur Pierre de Malvezie donne un terrain aux moines de l\'abbaye de la Casedieu.', src: 'Commune de Cazaunous, page Patrimoine', url: 'https://www.cazaunous.fr/decouvrir/patrimoine/' },
+    { y: 1240, s: 0, titre: 'Le prieuré de Sainte-Anne', recit: 'C\'est la date donnée par les archives pour la fondation de ce petit monastère.', src: 'Commune de Cazaunous, page Patrimoine', url: 'https://www.cazaunous.fr/decouvrir/patrimoine/' },
+    { y: 1774, s: 10, titre: 'La chapelle rebâtie', recit: 'On reconstruit la chapelle Sainte-Anne. Elle sera encore refaite en 1870.', src: 'Commune de Cazaunous, page Patrimoine', url: 'https://www.cazaunous.fr/decouvrir/patrimoine/' },
+    { y: 1869, s: 6, titre: 'Une église trop petite', recit: 'L\'église Sainte-Marguerite ne peut plus accueillir tout le monde. On la reconstruit presque entièrement.', src: 'Commune de Cazaunous, page Patrimoine', url: 'https://www.cazaunous.fr/decouvrir/patrimoine/' },
+    { y: 1930, s: 6, titre: 'Huit cloches', recit: 'On demande aux habitants de participer à un carillon. L\'église reçoit huit cloches.', src: 'Commune de Cazaunous, page Patrimoine', url: 'https://www.cazaunous.fr/decouvrir/patrimoine/' },
+    { y: 1972, s: 6, titre: 'Le départ des sœurs', recit: 'Les dernières religieuses quittent le prieuré de Sainte-Anne.', src: 'Commune de Cazaunous, page Patrimoine', url: 'https://www.cazaunous.fr/decouvrir/patrimoine/' },
+  ] },
+  // Mourvilles-Basses
+  '31392': { L: [
+    { y: 1700, s: 10, titre: 'Le château agrandi', recit: 'Vers cette année-là, on agrandit le château. La première maison datait des années 1580.', src: 'Ministère de la Culture, notice sur le château de Mourvilles-Basses', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA31000051' },
+    { y: 1822, s: 10, titre: 'Un ministre au château', recit: 'Joseph de Villèle, qui a habité ce château, devient chef du gouvernement du roi Louis XVIII.', src: 'Lauragais Tourisme, page sur le château de Mourvilles', url: 'https://www.lauragais-tourisme.fr/en/patrimoine-culturel/chateau-de-mourvilles/' },
+  ] },
+  // Castelgaillard
+  '31115': { L: [
+    { y: 1368, s: 0, titre: 'Une charte signée ici', recit: 'Le 22 février, depuis Castelgaillard, le comte de Comminges donne des droits aux habitants de Castillon.', src: 'Commune de Castelgaillard, page Le château', url: 'https://mairie-castelgaillard31.fr/fr/patrimoine/le-chateau.html' },
+    { y: 1743, s: 10, titre: 'Les ruines du château', recit: 'Dominique Pagan, un bourgeois de L\'Isle-en-Dodon, achète les ruines du château des comtes.', src: 'Commune de Castelgaillard, page Le château', url: 'https://mairie-castelgaillard31.fr/fr/patrimoine/le-chateau.html' },
+    { y: 1851, s: 10, titre: 'Le premier instituteur', recit: 'Le 31 mai, Castelgaillard reçoit son premier instituteur.', src: 'Commune de Castelgaillard, rapport de l\'instituteur (1885)', url: 'https://mairie-castelgaillard31.fr/fr/histoire1/castelgaillard-en-1885.html' },
+    { y: 1861, s: 6, titre: 'La maison d\'école', recit: 'On construit la maison d\'école de Castelgaillard.', src: 'Commune de Castelgaillard, rapport de l\'instituteur (1885)', url: 'https://mairie-castelgaillard31.fr/fr/histoire1/castelgaillard-en-1885.html' },
+  ] },
+  // Portet-d'Aspet
+  '31431': { L: [
+    { y: 1910, s: 6, titre: 'Le Tour de France passe', recit: 'Le Tour de France monte pour la première fois dans les Pyrénées. Octave Lapize passe en tête au col de Portet-d\'Aspet.', src: 'À l\'encre violette, article sur les cols de Menté et de Portet-d\'Aspet', url: 'http://encreviolette.unblog.fr/2008/04/03/les-cols-buissonniers-en-pyrenees-le-mente-et-le-portet-daspet/' },
+    { y: 1973, s: 6, titre: 'Poulidor dans le ravin', recit: 'Pendant le Tour de France, Raymond Poulidor tombe dans un ravin en descendant le col.', src: 'À l\'encre violette, article sur les cols de Menté et de Portet-d\'Aspet', url: 'http://encreviolette.unblog.fr/2008/04/03/les-cols-buissonniers-en-pyrenees-le-mente-et-le-portet-daspet/' },
+    { y: 1995, s: 5, titre: 'L\'accident de Casartelli', recit: 'Le 18 juillet, le coureur italien Fabio Casartelli tombe dans la descente du col. Il meurt quelques heures plus tard. Un monument de marbre rappelle son souvenir.', src: 'Haute-Garonne Tourisme, page sur Portet-d\'Aspet et son patrimoine', url: 'https://www.hautegaronnetourisme.com/activites/portet-daspet-et-son-patrimoine/' },
+  ] },
+  // Canens
+  '31103': { L: [
+    { y: 1668, s: 0, titre: 'Un calice d\'argent', recit: 'Pierre Desnos, orfèvre à Toulouse, fait un calice, le vase du vin de messe, pour l\'église de Canens. Il a été volé depuis.', src: 'Ministère de la Culture, notice sur le calice de Canens', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002602' },
+    { y: 1841, s: 10, titre: 'La Nogarède s\'en va', recit: 'Canens cède la Nogarède à Sieuras, un village de l\'Ariège.', src: 'Geneawiki, page sur Canens', url: 'https://fr.geneawiki.com/wiki/31103_-_Canens' },
+  ] },
+  // Proupiary
+  '31440': { L: [
+    { y: 1136, s: 0, titre: 'L\'abbaye de Bonnefont', recit: 'Des moines venus de Morimond, en Champagne, fondent l\'abbaye de Bonnefont, à Proupiary.', src: 'Hadès Archéologie, page sur l\'abbaye de Bonnefont', url: 'https://www.hades-archeologie.com/operation/abbaye-de-bonnefont/' },
+    { y: 1246, s: 0, titre: 'La grange des moines', recit: 'Un texte cite la grange de la Peyrère, une ferme de l\'abbaye.', src: 'Ministère de la Culture, notice sur la grange de Proupiary', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00135703' },
+    { y: 1791, s: 10, titre: 'L\'abbaye vendue', recit: 'Pendant la Révolution, les bâtiments de l\'abbaye sont vendus.', src: 'Hadès Archéologie, page sur l\'abbaye de Bonnefont', url: 'https://www.hades-archeologie.com/operation/abbaye-de-bonnefont/' },
+    { y: 1833, s: 10, titre: 'Les pierres s\'en vont', recit: 'À partir de cette année-là surtout, on démonte l\'abbaye et on vend ses pierres.', src: 'Hadès Archéologie, page sur l\'abbaye de Bonnefont', url: 'https://www.hades-archeologie.com/operation/abbaye-de-bonnefont/' },
+    { y: 1983, s: 5, titre: 'Sauver Bonnefont', recit: 'Une association pour la sauvegarde de l\'abbaye et la Société des études du Comminges rachètent le site.', src: 'Hadès Archéologie, page sur l\'abbaye de Bonnefont', url: 'https://www.hades-archeologie.com/operation/abbaye-de-bonnefont/' },
+  ] },
+  // Saint-Rome
+  '31514': { L: [
+    { y: 1837, s: 10, titre: 'Un grand domaine', recit: 'Alexandre-César de la Panouse commence à former le domaine de Saint-Rome.', src: 'Grand Sud insolite, page sur Saint-Rome', url: 'https://www.grandsudinsolite.fr/1426-31-haute-garonne-saint-rome--village-extraordinaire.html' },
+    { y: 1874, s: 6, titre: 'Un village de fantaisie', recit: 'Un aristocrate parisien commence un étonnant village autour du château. On y voit des maisons suisses, des bains turcs et des beffrois flamands.', src: 'Ministère de la Culture, notice sur le domaine de Saint-Rome', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094673' },
+    { y: 1893, s: 6, titre: 'Le village terminé', recit: 'Les travaux du domaine de Saint-Rome s\'achèvent, après presque vingt ans.', src: 'Ministère de la Culture, notice sur le domaine de Saint-Rome', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094673' },
+  ] },
+  // Saint-Ferréol-de-Comminges
+  '31479': { L: [
+    { y: 1319, s: 0, titre: 'La cuve de baptême', recit: 'C\'est la date des fonts baptismaux, la cuve de l\'église qui sert aux baptêmes.', src: 'Ministère de la Culture, notice sur les fonts baptismaux de Saint-Ferréol', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000638' },
+    { y: 1533, s: 0, titre: 'La croix de procession', recit: 'C\'est la date d\'une croix que l\'on portait en procession à Saint-Ferréol.', src: 'Ministère de la Culture, notice sur la croix de Saint-Ferréol', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000639' },
+    { y: 2003, s: 5, titre: 'Un nom plus long', recit: 'Le 1er août, Saint-Ferréol devient Saint-Ferréol-de-Comminges.', src: 'Geneawiki, page sur Saint-Ferréol-de-Comminges', url: 'https://fr.geneawiki.com/wiki/31479_-_Saint-Ferr%C3%A9ol-de-Comminges' },
+  ] },
+  // Cazaux-Layrisse
+  '31132': { L: [
+    { y: 1369, s: 0, titre: 'L\'église apparaît', recit: 'Un texte parle pour la première fois de l\'église Saint-Étienne.', src: 'Commune de Cazaux-Layrisse, dossier d\'Alain Chevalier (2024)', url: 'https://mairie-cazaux-layrisse.fr/_resource/Sa%20pr%C3%A9sentation/Dossier_CazauxLayrisse_alain_chevalier_janv24.pdf?download=true' },
+    { y: 1763, s: 10, titre: 'La route de la vallée', recit: 'On construit la route qui passe dans la vallée.', src: 'Commune de Cazaux-Layrisse, dossier d\'Alain Chevalier (2024)', url: 'https://mairie-cazaux-layrisse.fr/_resource/Sa%20pr%C3%A9sentation/Dossier_CazauxLayrisse_alain_chevalier_janv24.pdf?download=true' },
+    { y: 1881, s: 6, titre: 'La maison d\'école', recit: 'Cazaux-Layrisse a maintenant une belle maison d\'école.', src: 'Commune de Cazaux-Layrisse, dossier d\'Alain Chevalier (2024)', url: 'https://mairie-cazaux-layrisse.fr/_resource/Sa%20pr%C3%A9sentation/Dossier_CazauxLayrisse_alain_chevalier_janv24.pdf?download=true' },
+    { y: 1897, s: 6, titre: 'La crue de juillet', recit: 'Le 3 juillet, la rivière monte d\'un coup. L\'eau envahit le pont de Cazaux et l\'école.', src: 'Commune de Cazaux-Layrisse, dossier d\'Alain Chevalier (2024)', url: 'https://mairie-cazaux-layrisse.fr/_resource/Sa%20pr%C3%A9sentation/Dossier_CazauxLayrisse_alain_chevalier_janv24.pdf?download=true' },
+    { y: 1925, s: 6, titre: 'Le pont emporté', recit: 'Le 22 juillet, une nouvelle crue emporte le pont de Cazaux-Layrisse.', src: 'Commune de Cazaux-Layrisse, dossier d\'Alain Chevalier (2024)', url: 'https://mairie-cazaux-layrisse.fr/_resource/Sa%20pr%C3%A9sentation/Dossier_CazauxLayrisse_alain_chevalier_janv24.pdf?download=true' },
+    { y: 1974, s: 6, titre: 'La Vierge volée', recit: 'Le 10 août, on vole la statue de la Vierge de l\'oratoire. Elle est rendue au village en 2012.', src: 'Commune de Cazaux-Layrisse, dossier d\'Alain Chevalier (2024)', url: 'https://mairie-cazaux-layrisse.fr/_resource/Sa%20pr%C3%A9sentation/Dossier_CazauxLayrisse_alain_chevalier_janv24.pdf?download=true' },
+  ] },
+  // Bezins-Garraux
+  '31067': { L: [
+    { y: 1140, s: 0, titre: 'L\'église de Bezins', recit: 'L\'église est rattachée au prieuré de Saint-Béat, un petit monastère de la vallée.', src: 'Ministère de la Culture, notice sur l\'église de Bezins-Garraux', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094290' },
+    { y: 1756, s: 10, titre: 'Un vase d\'argent', recit: 'Jean Lacère, orfèvre à Toulouse, fait un ciboire pour la messe. L\'église de Bezins le garde encore.', src: 'Ministère de la Culture, notice sur le ciboire de Bezins-Garraux', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001948' },
+    { y: 1823, s: 10, titre: 'La porte de marbre', recit: 'C\'est la date de la porte en marbre de l\'église.', src: 'Ministère de la Culture, notice sur l\'église de Bezins-Garraux', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094290' },
+    { y: 1840, s: 10, titre: 'Bezins et Garraux réunis', recit: 'Les deux villages deviennent une seule commune : Bezins-Garraux.', src: 'Geneawiki, page sur Bezins-Garraux', url: 'https://fr.geneawiki.com/wiki/31067_-_Bezins-Garraux' },
+  ] },
+  // Saint-Paul-d'Oueil
+  '31508': { L: [
+    { y: 1545, s: 0, titre: 'La plus vieille cloche', recit: 'C\'est la date d\'une cloche de l\'église de Saint-Paul.', src: 'Ministère de la Culture, notice sur une cloche de Saint-Paul-d\'Oueil', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000674' },
+    { y: 1625, s: 0, titre: 'Une deuxième cloche', recit: 'C\'est la date d\'une autre cloche de Saint-Paul.', src: 'Ministère de la Culture, notice sur une cloche de Saint-Paul-d\'Oueil', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000675' },
+  ] },
+  // Binos
+  '31590': { L: [
+    { y: 1840, s: 10, titre: 'Binos et Bachos réunis', recit: 'Binos perd sa mairie : le village est réuni à Bachos.', src: 'Geneawiki, page sur Bachos', url: 'https://fr.geneawiki.com/wiki/31040_-_Bachos' },
+    { y: 1948, s: 6, titre: 'Binos retrouve sa liberté', recit: 'Binos se sépare de Bachos et redevient une commune.', src: 'Geneawiki, page sur Bachos', url: 'https://fr.geneawiki.com/wiki/31040_-_Bachos' },
+  ] },
+  // Moncaup
+  '31348': { L: [
+    { y: 1672, s: 0, titre: 'Le premier registre', recit: 'Le 4 février, on note un mariage. C\'est le plus ancien acte connu des registres de Moncaup.', src: 'Commune de Moncaup, page sur la mairie et la population', url: 'https://mairie-moncaup.fr/fr/histoire-patrimoine/moncaup-sa-mairie-et-sa-population.html' },
+    { y: 1838, s: 10, titre: 'La fusion manquée', recit: 'Moncaup ne sera pas réuni à Arguenos : le village voisin refuse.', src: 'Commune de Moncaup, page sur la mairie et la population', url: 'https://mairie-moncaup.fr/fr/histoire-patrimoine/moncaup-sa-mairie-et-sa-population.html' },
+    { y: 1855, s: 10, titre: 'Le cimetière déménage', recit: 'On installe le cimetière sur les hauteurs du village, au pied du Calem.', src: 'Commune de Moncaup, page sur l\'église et le cimetière', url: 'https://mairie-moncaup.fr/fr/histoire-patrimoine/moncaup-son-eglise-son-monument-aux-morts-et-son-cimetiere.html' },
+    { y: 1903, s: 6, titre: 'L\'église interdite', recit: 'L\'église de Moncaup est devenue dangereuse. On n\'a plus le droit d\'y dire la messe.', src: 'Commune de Moncaup, page sur l\'église et le cimetière', url: 'https://mairie-moncaup.fr/fr/histoire-patrimoine/moncaup-son-eglise-son-monument-aux-morts-et-son-cimetiere.html' },
+    { y: 1922, s: 6, titre: 'L\'église réparée', recit: 'La commune paie 15 000 francs pour refaire le plancher et la voûte de l\'église.', src: 'Commune de Moncaup, page sur l\'église et le cimetière', url: 'https://mairie-moncaup.fr/fr/histoire-patrimoine/moncaup-son-eglise-son-monument-aux-morts-et-son-cimetiere.html' },
+    { y: 1982, s: 5, titre: 'La nouvelle mairie', recit: 'Moncaup inaugure sa mairie. C\'était une vieille grange, achetée en 1977.', src: 'Commune de Moncaup, page sur la mairie et la population', url: 'https://mairie-moncaup.fr/fr/histoire-patrimoine/moncaup-sa-mairie-et-sa-population.html' },
+  ] },
+  // Signac
+  '31548': { L: [
+    { y: 1973, s: 6, titre: 'Réunis à Cierp-Gaud', recit: 'Signac n\'est plus une commune à part : le village est réuni à Cierp-Gaud.', src: 'Geneawiki, page sur Signac', url: 'https://fr.geneawiki.com/wiki/31548_-_Signac' },
+    { y: 1983, s: 5, titre: 'Signac revient', recit: 'Dix ans plus tard, Signac se sépare de Cierp-Gaud et redevient une commune.', src: 'Geneawiki, page sur Signac', url: 'https://fr.geneawiki.com/wiki/31548_-_Signac' },
+  ] },
+  // Gouaux-de-Larboust
+  '31221': { L: [
+    { y: 1509, s: 0, titre: 'La cloche', recit: 'C\'est la date d\'une cloche de l\'église de Gouaux.', src: 'Ministère de la Culture, notice sur la cloche de Gouaux-de-Larboust', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000259' },
+    { y: 1793, s: 10, titre: 'Une horloge venue d\'Espagne', recit: 'Juan Péré Claveria, horloger à Vielha, dans le Val d\'Aran, fait l\'horloge de l\'église.', src: 'Ministère de la Culture, notice sur l\'horloge de Gouaux-de-Larboust', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002514' },
+    { y: 1960, s: 6, titre: 'L\'avalanche', recit: 'Le 23 décembre, une avalanche abîme l\'église et ce qu\'elle contient.', src: 'Ministère de la Culture, notice sur une statue de Gouaux-de-Larboust', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001414' },
+  ] },
+  // Lège
+  '31290': { L: [
+    { y: 1760, s: 10, titre: 'La cloche', recit: 'C\'est la date d\'une cloche de l\'église Saint-Jean-Baptiste.', src: 'Ministère de la Culture, notice sur la cloche de Lège', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002415' },
+    { y: 1891, s: 6, titre: 'L\'horloge du clocher', recit: 'Après cette année-là, l\'église reçoit une horloge. Elle est sans doute de Dominique Mengarduque, de Saccourvielle.', src: 'Ministère de la Culture, notice sur l\'horloge de Lège', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002527' },
+  ] },
+  // Bachos
+  '31040': { L: [
+    { y: 1840, s: 10, titre: 'Bachos et Binos réunis', recit: 'Bachos et Binos, le village voisin, deviennent une seule commune.', src: 'Geneawiki, page sur Bachos', url: 'https://fr.geneawiki.com/wiki/31040_-_Bachos' },
+    { y: 1948, s: 6, titre: 'Chacun chez soi', recit: 'Après plus de cent ans ensemble, Binos redevient une commune. Bachos aussi est de nouveau seul.', src: 'Geneawiki, page sur Bachos', url: 'https://fr.geneawiki.com/wiki/31040_-_Bachos' },
+  ] },
+  // Mayrègne
+  '31335': { L: [
+    { y: 1518, s: 0, titre: 'La cloche', recit: 'C\'est la date d\'une cloche de l\'église de Mayrègne.', src: 'Ministère de la Culture, notice sur la cloche de Mayrègne', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000374' },
+    { y: 1876, s: 6, titre: 'L\'horloge du clocher', recit: 'Les frères Mengarduque, forgerons et horlogers à Saccourvielle, font l\'horloge de l\'église.', src: 'Ministère de la Culture, notice sur l\'horloge de Mayrègne', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002529' },
+  ] },
+  // Cathervielle
+  '31125': { L: [
+    { y: 1546, s: 0, titre: 'La cloche', recit: 'C\'est la date d\'une cloche de l\'église de Cathervielle.', src: 'Ministère de la Culture, notice sur la cloche de Cathervielle', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000105' },
+    { y: 1839, s: 10, titre: 'Non à la fusion', recit: 'Le 14 juillet, Cathervielle refuse d\'être réuni à Poubeau, ou à tout autre village.', src: 'Site de Trébons-de-Luchon, article Les mystères de Cathervielle', url: 'https://www.trebons-de-luchon.fr/les-mysteres-de-cathervielle/nggallery/image/cazarilht3/' },
+    { y: 1883, s: 6, titre: 'Une maison pour l\'école', recit: 'Le 12 mai, la commune décide d\'acheter une maison pour faire l\'école. Chaque famille est invitée à donner 50 francs.', src: 'Site de Trébons-de-Luchon, article Les mystères de Cathervielle', url: 'https://www.trebons-de-luchon.fr/les-mysteres-de-cathervielle/nggallery/image/cazarilht3/' },
+  ] },
+  // Saccourvielle
+  '31465': { L: [
+    { y: 1750, s: 10, titre: 'Des forgerons horlogers', recit: 'Vers ces années-là, la famille Mengarduque, des forgerons de Saccourvielle, commence à faire des horloges. Elle équipe les clochers des vallées du Larboust et d\'Oueil.', src: 'Ministère de la Culture, notice sur l\'horloge de Saccourvielle', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002547' },
+    { y: 1901, s: 6, titre: 'L\'horloge du village', recit: 'Antoine Mengarduque et son fils font l\'horloge de l\'église de Saccourvielle.', src: 'Ministère de la Culture, notice sur l\'horloge de Saccourvielle', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002547' },
+    { y: 1916, s: 6, titre: 'La fin des horlogers', recit: 'La famille Mengarduque arrête de faire des horloges, après plus de 150 ans.', src: 'Ministère de la Culture, notice sur l\'horloge de Saccourvielle', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002547' },
+  ] },
+  // Bourg-d'Oueil
+  '31081': { L: [
+    { y: 1509, s: 0, titre: 'La plus vieille cloche', recit: 'C\'est la date d\'une cloche de l\'église de Bourg-d\'Oueil.', src: 'Ministère de la Culture, notice sur une cloche de Bourg-d\'Oueil', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000074' },
+    { y: 1765, s: 10, titre: 'Une deuxième cloche', recit: 'Le fondeur Matheus de Laioya fait une autre cloche pour le village.', src: 'Ministère de la Culture, notice sur une cloche de Bourg-d\'Oueil', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000075' },
+  ] },
+  // Cazarilh-Laspènes
+  '31129': { L: [
+    { y: 1635, s: 0, titre: 'Les registres du curé', recit: 'À partir de cette année-là, on garde les registres de la paroisse de Cazarilh. Trébons en fait partie.', src: 'Site de Trébons-de-Luchon, monographie de 1886 sur Trébons et Cazarilh', url: 'https://www.trebons-de-luchon.fr/trebons-et-cazaril-monographie-1886/' },
+    { y: 1875, s: 6, titre: 'Le pont emporté', recit: 'La rivière déborde et emporte le pont de Mousquères, qui relie Cazarilh à Luchon.', src: 'Site de Trébons-de-Luchon, monographie de 1886 sur Trébons et Cazarilh', url: 'https://www.trebons-de-luchon.fr/trebons-et-cazaril-monographie-1886/' },
+    { y: 1966, s: 6, titre: 'L\'école ferme', recit: 'L\'école de Cazarilh ferme. Elle accueillait aussi les enfants de Trébons.', src: 'Site de Trébons-de-Luchon, article L\'école de Trébons 1810-1897', url: 'https://www.trebons-de-luchon.fr/lecole-de-trebons-1810-1897/' },
+    { y: 2014, s: 5, titre: 'Le retour du h', recit: 'Le 3 décembre, un décret rend au village son h : Cazaril redevient Cazarilh-Laspènes.', src: 'Site de Trébons-de-Luchon, monographie de 1886 sur Trébons et Cazarilh', url: 'https://www.trebons-de-luchon.fr/trebons-et-cazaril-monographie-1886/' },
+  ] },
+  // Trébons-de-Luchon
+  '31559': { L: [
+    { y: 1823, s: 10, titre: 'Le premier instituteur connu', recit: 'Fabien Jouaneton, 22 ans, fait la classe à Trébons. C\'est le premier instituteur dont on connaît le nom.', src: 'Site de Trébons-de-Luchon, article L\'école de Trébons 1810-1897', url: 'https://www.trebons-de-luchon.fr/lecole-de-trebons-1810-1897/' },
+    { y: 1867, s: 6, titre: 'L\'école rouvre', recit: 'À la rentrée, filles et garçons ont de nouveau une école à Trébons. La classe se fait dans une maison du village.', src: 'Site de Trébons-de-Luchon, article L\'école de Trébons 1810-1897', url: 'https://www.trebons-de-luchon.fr/lecole-de-trebons-1810-1897/' },
+    { y: 1966, s: 6, titre: 'Plus d\'école', recit: 'L\'école de Cazarilh, où allaient les enfants de Trébons, ferme. Il ne restait que quatre élèves.', src: 'Site de Trébons-de-Luchon, article L\'école de Trébons 1810-1897', url: 'https://www.trebons-de-luchon.fr/lecole-de-trebons-1810-1897/' },
+  ] },
+  // Cirès
+  '31146': { L: [
+    { y: 1472, s: 0, titre: 'La plus vieille cloche', recit: 'C\'est la date d\'une cloche de l\'église de Cirès.', src: 'Ministère de la Culture, notice sur une cloche de Cirès', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000155' },
+    { y: 1533, s: 0, titre: 'Une deuxième cloche', recit: 'C\'est la date d\'une autre cloche de Cirès.', src: 'Ministère de la Culture, notice sur une cloche de Cirès', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000156' },
+    { y: 1662, s: 0, titre: 'Un calice d\'argent', recit: 'L\'orfèvre Jean Saint-Raymond fait un calice, le vase du vin de messe, pour l\'église de Cirès.', src: 'Ministère de la Culture, notice sur le calice de Cirès', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000157' },
+    { y: 1895, s: 6, titre: 'L\'avalanche', recit: 'Le 3 janvier, à 9 heures du matin, une avalanche détruit quatre écuries et une maison à Cirès.', src: 'Site de Bourg-d\'Oueil, page Petites histoires', url: 'https://bourgdoueil.fr/fr/histoire/petite-histoire.html' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
