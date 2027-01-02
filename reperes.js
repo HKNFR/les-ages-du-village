@@ -3962,6 +3962,263 @@ export const REPERES = {
     { y: 1835, s: 10, titre: 'Milhas devient commune', recit: 'Vers cette année-là, Milhas se sépare d\'Aspet et devient une commune. Le hameau de Razecueillé en fait partie.', src: 'Geneawiki, page sur Milhas', url: 'https://fr.geneawiki.com/wiki/31342_-_Milhas' },
     { y: 1870, s: 6, titre: 'Razecueillé s\'en va', recit: 'Milhas perd le hameau de Razecueillé.', src: 'Geneawiki, page sur Milhas', url: 'https://fr.geneawiki.com/wiki/31342_-_Milhas' },
   ] },
+  // Haute-Garonne, lot 5
+  // Mauran
+  '31327': { L: [
+    { y: 1722, s: 10, titre: 'Les terres du roi vendues', recit: 'Le 27 septembre, Jean Louis d\'Anceau, conseiller au parlement de Toulouse, achète les domaines du roi à Mauran.', src: 'Commune de Mauran, page Histoire', url: 'https://mairie-mauran31.fr/fr/le-village/historique.html' },
+    { y: 1776, s: 10, titre: 'La faïencerie de Coutz', recit: 'Une fabrique de faïence ouvre à Coutz. Elle travaille pendant 95 ans.', src: 'Commune de Mauran, page Histoire', url: 'https://mairie-mauran31.fr/fr/le-village/historique.html' },
+    { y: 1831, s: 10, titre: 'Le village au plus haut', recit: 'Mauran compte 455 habitants. Le village n\'en aura jamais autant ensuite.', src: 'Commune de Mauran, page Histoire', url: 'https://mairie-mauran31.fr/fr/le-village/historique.html' },
+    { y: 1875, s: 6, titre: 'La Garonne en crue', recit: 'Les 22, 23 et 24 juin, l\'inondation abîme les deux fabriques de faïence. Une cinquantaine d\'ouvriers se retrouvent sans travail.', src: 'Commune de Mauran, page Histoire', url: 'https://mairie-mauran31.fr/fr/le-village/historique.html' },
+  ] },
+  // Fabas
+  '31178': { L: [
+    { y: 1653, s: 0, titre: 'Le fer à hosties', recit: 'C\'est la date d\'un moule à hosties de Fabas. Il porte le nom de la paroisse, ce qui est rare.', src: 'Ministère de la Culture, notice sur le fer à hosties de Fabas', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001624' },
+    { y: 1696, s: 0, titre: 'Le plafond de fleurs', recit: 'On fait le plafond de bois de l\'église de Saint-Pé-d\'Arès. Ses petits caissons sont peints de fleurs.', src: 'Ministère de la Culture, notice sur l\'église de Saint-Pé-d\'Arès', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094330' },
+    { y: 1785, s: 10, titre: 'La cloche', recit: 'C\'est la date de la cloche de Fabas.', src: 'Ministère de la Culture, notice sur la cloche de Fabas', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000195' },
+  ] },
+  // Montmaurin
+  '31385': { L: [
+    { y: 1949, s: 6, titre: 'Une mâchoire très ancienne', recit: 'Le 18 juin, Raoul Cammas trouve une mâchoire humaine dans la grotte de la Niche. Elle aurait plus de 200 000 ans.', src: 'Commission européenne, Cordis, article sur la mâchoire de Montmaurin', url: 'https://cordis.europa.eu/article/id/136139-the-montmaurinla-niche-mandible-reveals-the-complexity-of-the-neanderthals-origin/fr' },
+    { y: 1953, s: 6, titre: 'La villa romaine sauvée', recit: 'L\'État achète la villa Lassalles, une grande maison de campagne de l\'époque romaine. L\'archéologue Georges Fouet y mène des fouilles.', src: 'Site archéologique de Montmaurin, page sur son histoire', url: 'https://www.montmaurin-archeo.fr/en/discover/history-of-the-montmaurin-archaeological-site' },
+    { y: 1965, s: 6, titre: 'La Hillère', recit: 'L\'État achète aussi le domaine de la Hillère. On y venait déjà à la préhistoire, puis en pèlerinage au Moyen Âge.', src: 'Site archéologique de Montmaurin, page sur son histoire', url: 'https://www.montmaurin-archeo.fr/en/discover/history-of-the-montmaurin-archaeological-site' },
+  ] },
+  // Montgazin
+  '31379': { L: [
+    { y: 1533, s: 0, titre: 'La cloche', recit: 'C\'est la date d\'une cloche de l\'église de Montgazin.', src: 'Ministère de la Culture, notice sur les cloches de Montgazin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000424' },
+    { y: 1588, s: 0, titre: 'Une date dans la pierre', recit: 'On grave cette date sur des pierres, à l\'intérieur de l\'église Sainte-Catherine.', src: 'Communauté de communes du Volvestre, page sur Montgazin', url: 'https://www.volvestre.fr/les-communes/montgazin/' },
+  ] },
+  // Saint-Laurent
+  '31494': { L: [
+    { y: 1151, s: 0, titre: 'Les religieuses s\'installent', recit: 'Roger de Noé donne ses droits sur l\'église à l\'ordre de Fontevraud. Un premier couvent de femmes s\'ouvre à Saint-Laurent.', src: 'Commune de Saint-Laurent, page Patrimoine', url: 'https://mairie-saintlaurentsursave.fr/fr/patrimoine.html' },
+    { y: 1791, s: 10, titre: 'Le couvent vendu', recit: 'On fait partir les dernières religieuses. Leurs biens sont vendus aux enchères.', src: 'Commune de Saint-Laurent, page Patrimoine', url: 'https://mairie-saintlaurentsursave.fr/fr/patrimoine.html' },
+    { y: 1935, s: 6, titre: 'Le fer forgé', recit: 'Les Desbarax, père et fils, font la chaire de l\'église en fer forgé.', src: 'Ministère de la Culture, notice sur l\'église de Saint-Laurent', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA31000052' },
+    { y: 1938, s: 6, titre: 'Les peintures', recit: 'Le peintre René Gaston-Lagorre commence à décorer l\'église. Il y travaille jusqu\'en 1942.', src: 'Ministère de la Culture, notice sur l\'église de Saint-Laurent', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA31000052' },
+    { y: 1977, s: 6, titre: 'L\'inondation', recit: 'Le 24 mai et le 8 juillet, de violents orages inondent et dévastent le village. Le vieux couvent s\'effondre.', src: 'Commune de Saint-Laurent, page Patrimoine', url: 'https://mairie-saintlaurentsursave.fr/fr/patrimoine.html' },
+  ] },
+  // Balesta
+  '31043': { L: [
+    { y: 1730, s: 10, titre: 'L\'assemblée des habitants', recit: 'Le 23 avril, les habitants décident de faire mesurer leurs terres. Ils choisissent eux-mêmes leur arpenteur et le paient 120 livres.', src: 'Rando-Storia, page sur Balesta, d\'après la monographie de 1885', url: 'https://rando-storia.fr/lieu/balesta' },
+    { y: 1891, s: 6, titre: 'Le village au plus haut', recit: 'Balesta compte 605 habitants. Le village n\'en aura jamais autant ensuite.', src: 'Rando-Storia, page sur Balesta, d\'après la monographie de 1885', url: 'https://rando-storia.fr/lieu/balesta' },
+  ] },
+  // Mascarville
+  '31325': { L: [
+    { y: 1648, s: 0, titre: 'Le moulin d\'En Carretou', recit: 'Cette date se lit tout en haut de la tour du moulin à vent d\'En Carretou.', src: 'Ministère de la Culture, notice sur le moulin d\'En Carretou', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094687' },
+    { y: 1774, s: 10, titre: 'La cloche', recit: 'Le fondeur Mirepoix fait la cloche de l\'église de Mascarville.', src: 'Ministère de la Culture, notice sur la cloche de Mascarville', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000362' },
+    { y: 1832, s: 10, titre: 'Un deuxième moulin', recit: 'C\'est la date du second moulin à vent, bâti à côté du premier.', src: 'Ministère de la Culture, notice sur le moulin d\'En Carretou', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094687' },
+    { y: 1963, s: 6, titre: 'Le moulin s\'arrête', recit: 'Hippolyte Cazeneuve, le meunier, meurt. Le moulin d\'En Carretou s\'arrête de tourner.', src: 'Ministère de la Culture, notice sur le moulin d\'En Carretou', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094687' },
+  ] },
+  // Castagnède
+  '31112': { L: [
+    { y: 1652, s: 0, titre: 'Le calice', recit: 'L\'orfèvre Thierry Joos fait un calice, gardé à l\'église de Castagnède. Il porte la marque de Toulouse.', src: 'Ministère de la Culture, notice sur le calice de Castagnède', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001949' },
+    { y: 1791, s: 10, titre: 'La cloche', recit: 'On fond la cloche de Castagnède, pendant la Révolution.', src: 'Ministère de la Culture, notice sur la cloche de Castagnède', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000096' },
+  ] },
+  // Beauville
+  '31055': { L: [
+    { y: 1257, s: 0, titre: 'Le nom de Beauville', recit: 'Le nom de Beauville apparaît pour la première fois. C\'est dans une liste de biens confisqués pour hérésie.', src: 'Couleur Lauragais, article sur Beauville (2005)', url: 'https://couleur-lauragais.fr/pages/journaux/2005/cl76/village.html' },
+    { y: 1271, s: 0, titre: 'Le serment au roi', recit: 'Les trois consuls du village, c\'est-à-dire ses élus, jurent fidélité au roi.', src: 'Couleur Lauragais, article sur Beauville (2005)', url: 'https://couleur-lauragais.fr/pages/journaux/2005/cl76/village.html' },
+    { y: 1580, s: 0, titre: 'Le château pris', recit: 'Le 30 juin, pendant les guerres de Religion, des troupes venues de Castres prennent le château. L\'église Saint-Jean est pillée et détruite.', src: 'Couleur Lauragais, article sur Beauville (2005)', url: 'https://couleur-lauragais.fr/pages/journaux/2005/cl76/village.html' },
+    { y: 1997, s: 5, titre: 'Quatre mille arbres', recit: 'Plus de 60 personnes plantent 4 000 arbres en quelques jours. L\'opération s\'appelle « Beauville en vert ».', src: 'Couleur Lauragais, article sur Beauville (2005)', url: 'https://couleur-lauragais.fr/pages/journaux/2005/cl76/village.html' },
+  ] },
+  // Mourvilles-Hautes
+  '31393': { L: [
+    { y: 1329, s: 0, titre: 'L\'église', recit: 'On commence à bâtir l\'église de Mourvilles-Hautes. Le chantier semble durer jusqu\'à la fin du siècle.', src: 'Lauragais Revel Sorézois, page sur Mourvilles-Hautes', url: 'https://www.revel-lauragais.com/la-communaute-de-communes/le-territoire/commune-de-mourvilles-hautes/' },
+    { y: 1571, s: 0, titre: 'Le moulin à vent', recit: 'On bâtit un moulin à vent. C\'est le plus ancien du Sud-Ouest.', src: 'Ministère de la Culture, notice sur le moulin de Mourvilles-Hautes', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094403' },
+    { y: 1771, s: 10, titre: 'De nouvelles voûtes', recit: 'On pose des voûtes de brique dans l\'église. La nef devient moins haute.', src: 'Ministère de la Culture, notice sur l\'église de Mourvilles-Hautes', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094402' },
+    { y: 1789, s: 10, titre: 'Un deuxième moulin', recit: 'On construit un second moulin à vent à Mourvilles-Hautes.', src: 'Lauragais Revel Sorézois, page sur Mourvilles-Hautes', url: 'https://www.revel-lauragais.com/la-communaute-de-communes/le-territoire/commune-de-mourvilles-hautes/' },
+  ] },
+  // Valcabrère
+  '31564': { L: [
+    { y: 1200, s: 0, titre: 'La basilique bénie', recit: 'L\'évêque Raymond-Arnaud de Labarthe consacre la basilique aux saints Just et Pasteur.', src: 'Le Jour du Seigneur, page sur la basilique de Valcabrère', url: 'https://www.lejourduseigneur.com/patrimoine-religieux/basilique-saint-just-valcabrere' },
+    { y: 1840, s: 10, titre: 'Un monument protégé', recit: 'La basilique de Valcabrère est classée monument historique.', src: 'Le Jour du Seigneur, page sur la basilique de Valcabrère', url: 'https://www.lejourduseigneur.com/patrimoine-religieux/basilique-saint-just-valcabrere' },
+    { y: 1998, s: 5, titre: 'Le patrimoine mondial', recit: 'La basilique entre au patrimoine mondial de l\'Unesco, avec les chemins de Saint-Jacques-de-Compostelle.', src: 'Le Jour du Seigneur, page sur la basilique de Valcabrère', url: 'https://www.lejourduseigneur.com/patrimoine-religieux/basilique-saint-just-valcabrere' },
+  ] },
+  // Laréole
+  '31275': { L: [
+    { y: 1579, s: 0, titre: 'Le château', recit: 'On commence le château de Laréole, sur les plans de Dominique Bachelier. Il est fini en quatre ans.', src: 'Ministère de la Culture, notice sur le château de Laréole', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094362' },
+    { y: 1984, s: 5, titre: 'Le château sauvé', recit: 'Le château est en danger. Le conseil général de la Haute-Garonne décide de l\'acheter.', src: 'Grand Sud Insolite, page sur le château de Laréole', url: 'https://www.grandsudinsolite.fr/1319-31-haute-garonne-le-chateau-de-lareole--comme-au-temps-des-pasteliers.html' },
+  ] },
+  // Régades
+  '31449': { L: [
+    { y: 1770, s: 10, titre: 'L\'ouragan', recit: 'Dans la nuit du 7 novembre, un ouragan abîme les arbres et les bâtiments de Régades.', src: 'Site de Régades, monographie de l\'instituteur Grand (1886)', url: 'https://ville-de-regades.e-monsite.com/pages/menuaffiche/un-peu-d-histoire/monographie-transcrite.html' },
+    { y: 1781, s: 10, titre: 'Le village contre le baron', recit: 'Les habitants de Régades font un procès à leur baron. Il dure jusqu\'en 1783.', src: 'Site de Régades, monographie de l\'instituteur Grand (1886)', url: 'https://ville-de-regades.e-monsite.com/pages/menuaffiche/un-peu-d-histoire/monographie-transcrite.html' },
+    { y: 1790, s: 10, titre: 'Le premier maire', recit: 'Le 3 février, les habitants élisent Bertrand d\'Encausse comme maire, avec deux adjoints.', src: 'Site de Régades, monographie de l\'instituteur Grand (1886)', url: 'https://ville-de-regades.e-monsite.com/pages/menuaffiche/un-peu-d-histoire/monographie-transcrite.html' },
+    { y: 1860, s: 6, titre: 'L\'église agrandie', recit: 'On agrandit l\'église de Régades. L\'autel est redoré.', src: 'Site de Régades, monographie de l\'instituteur Grand (1886)', url: 'https://ville-de-regades.e-monsite.com/pages/menuaffiche/un-peu-d-histoire/monographie-transcrite.html' },
+  ] },
+  // Massabrac
+  '31326': { L: [
+    { y: 1561, s: 0, titre: 'La cloche', recit: 'C\'est la date de l\'ancienne cloche de Massabrac, écrite en lettres gothiques.', src: 'Ministère de la Culture, notice sur l\'ancienne cloche de Massabrac', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001439' },
+    { y: 1881, s: 6, titre: 'La première école', recit: 'Massabrac ouvre sa première école, pour les filles et les garçons. Le maire prête une salle sans rien demander, pendant trois ans.', src: 'Rando-Storia, page sur Massabrac, d\'après la monographie de 1886', url: 'https://rando-storia.fr/lieu/massabrac' },
+    { y: 1883, s: 6, titre: 'La maison d\'école', recit: 'On construit une maison d\'école à Massabrac.', src: 'Rando-Storia, page sur Massabrac, d\'après la monographie de 1886', url: 'https://rando-storia.fr/lieu/massabrac' },
+    { y: 1915, s: 6, titre: 'Le clocher s\'effondre', recit: 'Le clocher de Massabrac tombe. Sa vieille cloche de 1561 est perdue.', src: 'Ministère de la Culture, notice sur l\'ancienne cloche de Massabrac', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001439' },
+  ] },
+  // Lilhac
+  '31301': { L: [
+    { y: 1208, s: 0, titre: 'Les abbesses de Fabas', recit: 'Les religieuses de l\'abbaye de la Lumière-Dieu, à Fabas, deviennent seigneurs de Lilhac. Elles y ont aussi un couvent.', src: 'Commune de Lilhac, page Un peu d\'histoire', url: 'https://mairie-lilhac.fr/fr/histore-et-patrimoine/un-peu-d-histoire.html' },
+    { y: 1454, s: 0, titre: 'Lilhac revient au roi', recit: 'Le Comminges est rattaché à la couronne de France. Le roi prend à Lilhac les droits du comte.', src: 'Commune de Lilhac, page Un peu d\'histoire', url: 'https://mairie-lilhac.fr/fr/histore-et-patrimoine/un-peu-d-histoire.html' },
+    { y: 1668, s: 0, titre: 'Les registres du curé', recit: 'C\'est l\'année des plus anciens registres de Lilhac. La mairie les garde encore.', src: 'Commune de Lilhac, page Un peu d\'histoire', url: 'https://mairie-lilhac.fr/fr/histore-et-patrimoine/un-peu-d-histoire.html' },
+    { y: 1782, s: 10, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église de Lilhac.', src: 'Ministère de la Culture, notice sur la cloche de Lilhac', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000325' },
+  ] },
+  // Marsoulas
+  '31321': { L: [
+    { y: 1803, s: 10, titre: 'La cloche', recit: 'Le fondeur Berta fait la cloche de l\'église de Marsoulas.', src: 'Ministère de la Culture, notice sur la cloche de Marsoulas', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000351' },
+    { y: 1897, s: 6, titre: 'Des bisons sur la roche', recit: 'Félix Regnault découvre des peintures et des gravures sur les parois de la grotte de Marsoulas. Elles datent de la préhistoire.', src: 'Hominides, page sur la grotte de Marsoulas', url: 'https://www.hominides.com/musees-et-sites/la-grotte-de-marsoulas/' },
+    { y: 1904, s: 6, titre: 'Enfin reconnues', recit: 'Le 4 août, le savant Émile Cartailhac confirme que les peintures de la grotte sont bien très anciennes.', src: 'Hominides, page sur la grotte de Marsoulas', url: 'https://www.hominides.com/musees-et-sites/la-grotte-de-marsoulas/' },
+    { y: 1931, s: 6, titre: 'Le coquillage', recit: 'On trouve un gros coquillage à l\'entrée de la grotte. En 2021, des chercheurs l\'étudient de nouveau.', src: 'Hominides, page sur la grotte de Marsoulas', url: 'https://www.hominides.com/musees-et-sites/la-grotte-de-marsoulas/' },
+  ] },
+  // Antichan-de-Frontignes
+  '31009': { L: [
+    { y: 1773, s: 10, titre: 'Le décor de l\'église', recit: 'On appelle Mathieu Rouède, sculpteur de Valentine, pour faire l\'autel et le retable, le grand décor placé derrière. Il reçoit 500 livres.', src: 'Ministère de la Culture, notice sur le retable d\'Antichan', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001932' },
+    { y: 1833, s: 10, titre: 'La Vierge redorée', recit: 'Le doreur Claverie redore la statue de la Vierge et celle d\'un saint évêque.', src: 'Ministère de la Culture, notice sur la Vierge d\'Antichan', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001928' },
+  ] },
+  // Marliac
+  '31319': { L: [
+    { y: 1247, s: 0, titre: 'L\'hommage à l\'abbé', recit: 'Pierre de Justiniac rend hommage à l\'abbé de Lézat pour des terres près de Marliac. L\'église s\'appelle alors Sainte-Marie.', src: 'Commune de Marliac, document d\'histoire', url: 'https://mairiedemarliac.fr/uploads/documents/marliac-1786461366095.pdf' },
+    { y: 1876, s: 6, titre: 'Les traces du château', recit: 'On creuse pour bâtir le presbytère. On découvre les restes du château des seigneurs.', src: 'Commune de Marliac, document d\'histoire', url: 'https://mairiedemarliac.fr/uploads/documents/marliac-1786461366095.pdf' },
+    { y: 1890, s: 6, titre: 'L\'église réparée', recit: 'On restaure l\'église Saint-Jean-Baptiste de Marliac.', src: 'Commune de Marliac, document d\'histoire', url: 'https://mairiedemarliac.fr/uploads/documents/marliac-1786461366095.pdf' },
+  ] },
+  // Garin
+  '31213': { L: [
+    { y: 1682, s: 0, titre: 'Le grand décor de l\'autel', recit: 'On fait le retable de la chapelle Saint-Pé-de-la-Moraine. C\'est le grand décor placé derrière l\'autel.', src: 'Ministère de la Culture, notice sur le retable de Garin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31001373' },
+    { y: 1683, s: 0, titre: 'La cloche', recit: 'C\'est la date d\'une cloche de l\'église de Garin.', src: 'Ministère de la Culture, notice sur la cloche de Garin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000245' },
+    { y: 1739, s: 10, titre: 'Le calice', recit: 'L\'orfèvre Jean Lacère fait un calice pour l\'église de Garin.', src: 'Ministère de la Culture, notice sur le calice de Garin', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000247' },
+  ] },
+  // Saint-Germier
+  '31485': { L: [
+    { y: 1246, s: 0, titre: 'Vendu au comte', recit: 'Le 18 octobre, Raymond VII, comte de Toulouse, achète la seigneurie de Saint-Germier pour 2 500 sous.', src: 'Commune de Saint-Germier, page Histoire', url: 'https://saintgermier31.fr/histoire-geographie-patrimoine/' },
+    { y: 1567, s: 0, titre: 'La nouvelle église', recit: 'On finit l\'église de Saint-Germier. Sa construction avait été décidée en 1538.', src: 'Commune de Saint-Germier, page Histoire', url: 'https://saintgermier31.fr/histoire-geographie-patrimoine/' },
+    { y: 1858, s: 10, titre: 'L\'école', recit: 'On finit l\'école de Saint-Germier, sur les plans de l\'architecte Piette. En 1889, on la surélève pour loger l\'instituteur et la mairie.', src: 'Commune de Saint-Germier, page Histoire', url: 'https://saintgermier31.fr/histoire-geographie-patrimoine/' },
+    { y: 2014, s: 5, titre: 'Les cloches réparées', recit: 'On répare les cloches de Saint-Germier. La plus ancienne date de 1662.', src: 'Commune de Saint-Germier, page Histoire', url: 'https://saintgermier31.fr/histoire-geographie-patrimoine/' },
+  ] },
+  // Seyre
+  '31546': { L: [
+    { y: 1940, s: 6, titre: 'Une centaine d\'enfants réfugiés', recit: 'Une centaine d\'enfants juifs allemands arrivent à Seyre. Ils ont de 3 à 15 ans et ont fui la Belgique envahie. Le maire les prend en charge.', src: 'Chemins de mémoire, ministère des Armées, page sur Seyre', url: 'https://www.cheminsdememoire.gouv.fr/fr/seyre' },
+    { y: 1941, s: 6, titre: 'Le départ des enfants', recit: 'L\'hiver a été très dur. La Croix-Rouge suisse conduit les enfants dans un lieu plus confortable, le château de la Hille, en Ariège.', src: 'Chemins de mémoire, ministère des Armées, page sur Seyre', url: 'https://www.cheminsdememoire.gouv.fr/fr/seyre' },
+    { y: 2000, s: 5, titre: 'Le retour', recit: 'En septembre, les anciens enfants réfugiés reviennent à Seyre. L\'année d\'avant, on a retrouvé des dessins sur les murs d\'une grange du village.', src: 'Couleur Lauragais, article de Jean Odol (2001)', url: 'https://couleur-lauragais.fr/pages/journaux/2001/cl31/histoire.htm' },
+  ] },
+  // Saint-Araille
+  '31469': { L: [
+    { y: 1856, s: 10, titre: 'Le manoir', recit: 'C\'est la date du manoir de Saint-Araille, bâti en pierres et en briques.', src: 'Cœur de Garonne Tourisme, page sur Saint-Araille', url: 'https://tourismecoeurdegaronne.com/communes/saint-araille/' },
+    { y: 1875, s: 6, titre: 'Le moulin à vent', recit: 'C\'est la date du moulin à vent de Saint-Araille.', src: 'Cœur de Garonne Tourisme, page sur Saint-Araille', url: 'https://tourismecoeurdegaronne.com/communes/saint-araille/' },
+  ] },
+  // Lieoux
+  '31300': { L: [
+    { y: 1974, s: 6, titre: 'Réuni à Saint-Gaudens', recit: 'Lieoux n\'est plus une commune à part : le village est réuni à la ville de Saint-Gaudens.', src: 'Geneawiki, page sur Lieoux', url: 'https://fr.geneawiki.com/wiki/31300_-_Lieoux' },
+    { y: 2008, s: 5, titre: 'De nouveau une commune', recit: 'Lieoux se sépare de Saint-Gaudens et redevient une commune.', src: 'Geneawiki, page sur Lieoux', url: 'https://fr.geneawiki.com/wiki/31300_-_Lieoux' },
+  ] },
+  // Falga
+  '31180': { L: [
+    { y: 1681, s: 0, titre: 'Les Caffarelli au château', recit: 'Le 31 décembre, Philippe de Caffarelli achète le château du Falga.', src: 'Lauragais Patrimoine, page sur Le Falga', url: 'http://www.lauragais-patrimoine.fr/PATRIMOINE/WINTER/LE-FALGA.htm' },
+    { y: 1780, s: 10, titre: 'L\'église déplacée', recit: 'On démolit la vieille église et on en installe une nouvelle. Elle est bénie le 19 novembre.', src: 'Lauragais Patrimoine, page sur Le Falga', url: 'http://www.lauragais-patrimoine.fr/PATRIMOINE/WINTER/LE-FALGA.htm' },
+    { y: 1876, s: 6, titre: 'L\'horloge', recit: 'En décembre, la commune offre une horloge. C\'est Andraud qui la fabrique.', src: 'Lauragais Patrimoine, page sur Le Falga', url: 'http://www.lauragais-patrimoine.fr/PATRIMOINE/WINTER/LE-FALGA.htm' },
+    { y: 1982, s: 5, titre: 'La foudre, puis la tempête', recit: 'Le 19 avril, la foudre tombe sur le clocher. Le 7 novembre, une violente tempête aggrave les dégâts.', src: 'Lauragais Patrimoine, page sur Le Falga', url: 'http://www.lauragais-patrimoine.fr/PATRIMOINE/WINTER/LE-FALGA.htm' },
+  ] },
+  // Urau
+  '31562': { L: [
+    { y: 1819, s: 10, titre: 'Une église neuve', recit: 'On commence à construire l\'église Saint-Maurice d\'Urau.', src: 'Cagire Garonne Salat, page sur Urau', url: 'https://cagiregaronnesalat.fr/communes/urau/' },
+    { y: 1870, s: 6, titre: 'Urau sans Saleich', recit: 'Jusque-là, Urau dépendait du village de Saleich. Cette année-là, c\'est fini.', src: 'Cagire Garonne Salat, page sur Urau', url: 'https://cagiregaronnesalat.fr/communes/urau/' },
+    { y: 1876, s: 6, titre: 'L\'église agrandie', recit: 'En mai, on commence à réparer et à agrandir l\'église. Les travaux durent jusqu\'en décembre 1877.', src: 'Cagire Garonne Salat, page sur Urau', url: 'https://cagiregaronnesalat.fr/communes/urau/' },
+  ] },
+  // Ore
+  '31405': { L: [
+    { y: 1840, s: 10, titre: 'La statue redorée', recit: 'Le doreur Claverie redore une statue de saint évêque, à l\'église d\'Ore.', src: 'Ministère de la Culture, notice sur la statue d\'Ore', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002004' },
+    { y: 1864, s: 6, titre: 'Le cadeau de l\'empereur', recit: 'Napoléon III offre un objet d\'orfèvrerie à l\'église. Il remercie les habitants : ils ont réparé la voiture de l\'impératrice, en route pour Luchon.', src: 'Ministère de la Culture, notice sur l\'ostensoir d\'Ore', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31002002' },
+  ] },
+  // Montoussin
+  '31387': { L: [
+    { y: 1270, s: 0, titre: 'Le nom de Montoussin', recit: 'Le nom du village apparaît dans une charte, un texte qui fixe les règles de la vie commune.', src: 'Mosaïques d\'Histoire(s), article sur Montoussin (2025)', url: 'https://mosaiquesdhistoires.over-blog.com/2025/02/montoussin-entre-nature-et-patrimoine.html' },
+    { y: 1839, s: 10, titre: 'L\'église rebâtie', recit: 'On reconstruit entièrement l\'église Sainte-Anne. Ses fondations sont du douzième siècle.', src: 'Mosaïques d\'Histoire(s), article sur Montoussin (2025)', url: 'https://mosaiquesdhistoires.over-blog.com/2025/02/montoussin-entre-nature-et-patrimoine.html' },
+  ] },
+  // Montgras
+  '31382': { L: [
+    { y: 1860, s: 6, titre: 'L\'église Saint-Barthélemy', recit: 'C\'est la date de l\'église Saint-Barthélemy de Montgras.', src: 'Commune de Montgras, rapport du plan d\'urbanisme (2024)', url: 'https://data.geopf.fr/annexes/gpu/documents/DU_31382/28531ad1ec154e5753d321188cd308c5/31382_rapport_20240208.pdf' },
+    { y: 1903, s: 6, titre: 'La croix des Anglais', recit: 'On plante une croix sur la butte appelée « cimetière des Anglais ». On y a trouvé des os humains, sans doute du Moyen Âge.', src: 'Commune de Montgras, rapport du plan d\'urbanisme (2024)', url: 'https://data.geopf.fr/annexes/gpu/documents/DU_31382/28531ad1ec154e5753d321188cd308c5/31382_rapport_20240208.pdf' },
+  ] },
+  // Bélesta-en-Lauragais
+  '31060': { L: [
+    { y: 1271, s: 0, titre: 'Le nom de Bélesta', recit: 'On parle du village pour la première fois. Cette année-là, le comté de Toulouse passe au roi de France.', src: 'Lauragais Revel Sorézois, page sur Bélesta-en-Lauragais', url: 'https://www.revel-lauragais.com/la-communaute-de-communes/le-territoire/commune-de-belesta-en-lauragais/' },
+    { y: 1585, s: 0, titre: 'Le château abîmé', recit: 'Le château de Bélesta est endommagé pendant les guerres de Religion.', src: 'Lauragais Revel Sorézois, page sur Bélesta-en-Lauragais', url: 'https://www.revel-lauragais.com/la-communaute-de-communes/le-territoire/commune-de-belesta-en-lauragais/' },
+    { y: 1895, s: 6, titre: 'Le clocher réparé', recit: 'On restaure le clocher, touché par la foudre.', src: 'Lauragais Revel Sorézois, page sur Bélesta-en-Lauragais', url: 'https://www.revel-lauragais.com/la-communaute-de-communes/le-territoire/commune-de-belesta-en-lauragais/' },
+  ] },
+  // Melles
+  '31337': { L: [
+    { y: 1996, s: 5, titre: 'Le retour de l\'ours', recit: 'Le 19 mai, on relâche à Melles une ourse appelée Ziva. Une autre, Mellba, la rejoint le 6 juin.', src: 'Ferus et Pays de l\'ours, dossier de presse (2016)', url: 'https://www.ferus.fr/wp-content/uploads/2016/05/Dossier-de-presse_19_mai_2016.pdf' },
+    { y: 1997, s: 5, titre: 'Pyros', recit: 'Le 2 mai, on relâche à Melles un troisième ours, un mâle appelé Pyros.', src: 'Ferus et Pays de l\'ours, dossier de presse (2016)', url: 'https://www.ferus.fr/wp-content/uploads/2016/05/Dossier-de-presse_19_mai_2016.pdf' },
+  ] },
+  // Nizan-Gesse
+  '31398': { L: [
+    { y: 1546, s: 0, titre: 'La croix de procession', recit: 'C\'est la date d\'une croix que l\'on portait en procession à Nizan.', src: 'Ministère de la Culture, notice sur la croix de Nizan-Gesse', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000456' },
+    { y: 2022, s: 5, titre: 'L\'église en travaux', recit: 'L\'église est réparée : le toit était abîmé et une partie du plancher moisie. Le chantier coûte 150 000 euros.', src: 'Petite République, article du 25 mars 2022', url: 'https://www.petiterepublique.com/2022/03/25/nizan-sur-gesse-leglise-se-refait-une-beaute/' },
+  ] },
+  // Malvezie
+  '31313': { L: [
+    { y: 1118, s: 0, titre: 'Les seigneurs de Malvezie', recit: 'On parle pour la première fois des seigneurs de Malvezie. Ils servent le comte de Comminges.', src: 'Commune de Malvezie, page d\'histoire', url: 'https://www.malvezie.fr/qui-sommes-nous' },
+    { y: 1491, s: 0, titre: 'De nouveau une baronnie', recit: 'Le village avait été déclaré vide à la fin du siècle d\'avant, après la guerre et la peste. Malvezie redevient une baronnie.', src: 'Commune de Malvezie, page d\'histoire', url: 'https://www.malvezie.fr/qui-sommes-nous' },
+    { y: 1840, s: 10, titre: 'Plus de 540 habitants', recit: 'Vers cette année-là, Malvezie compte plus de 540 habitants. Beaucoup partent une partie de l\'année, comme moissonneurs ou colporteurs.', src: 'Commune de Malvezie, page d\'histoire', url: 'https://www.malvezie.fr/qui-sommes-nous' },
+  ] },
+  // Fougaron
+  '31191': { L: [
+    { y: 1719, s: 10, titre: 'Le portail de marbre', recit: 'On construit le portail en marbre de l\'église Saint-Bertrand.', src: 'Commune de Fougaron, page Village et patrimoine', url: 'https://fougaron.fr/village-et-patrimoine/' },
+    { y: 1772, s: 10, titre: 'Fougaron quitte Arbas', recit: 'Fougaron et Herran se séparent d\'Arbas.', src: 'Commune de Fougaron, page Village et patrimoine', url: 'https://fougaron.fr/village-et-patrimoine/' },
+    { y: 1851, s: 10, titre: 'Plus de mille habitants', recit: 'Fougaron compte environ 1 090 habitants. Le village n\'en aura jamais autant ensuite.', src: 'Commune de Fougaron, page Village et patrimoine', url: 'https://fougaron.fr/village-et-patrimoine/' },
+    { y: 1871, s: 6, titre: 'Herran s\'en va', recit: 'Herran se sépare à son tour de Fougaron.', src: 'Commune de Fougaron, page Village et patrimoine', url: 'https://fougaron.fr/village-et-patrimoine/' },
+    { y: 2014, s: 5, titre: 'Quatre vaches écossaises', recit: 'En mars, la commune achète quatre vaches Highland. Elles nettoient les terrains pleins de broussailles.', src: 'Commune de Fougaron, page Village et patrimoine', url: 'https://fougaron.fr/village-et-patrimoine/' },
+  ] },
+  // Burgalays
+  '31092': { L: [
+    { y: 1675, s: 0, titre: 'La croix du château', recit: 'C\'est la date de la croix du château, en marbre de Saint-Béat.', src: 'Commune de Burgalays, page Histoire et patrimoine', url: 'https://burgalays.fr/fr/mon-village/histoire-patrimoine.html' },
+    { y: 1866, s: 6, titre: 'Le village au plus haut', recit: 'Burgalays compte 433 habitants. Le village n\'en aura jamais autant ensuite.', src: 'Commune de Burgalays, page Histoire et patrimoine', url: 'https://burgalays.fr/fr/mon-village/histoire-patrimoine.html' },
+  ] },
+  // Oô
+  '31404': { L: [
+    { y: 1820, s: 10, titre: 'La pierre d\'Oô', recit: 'Le sous-préfet remarque une vieille pierre sculptée dans l\'église. Elle part au musée des Augustins, à Toulouse.', src: 'Mairie d\'Oô, page sur le village', url: 'https://oo.fr/village.html' },
+    { y: 1921, s: 6, titre: 'Le barrage du lac', recit: 'On termine le barrage du lac d\'Oô. Il relève le niveau du lac pour faire de l\'électricité.', src: 'Mairie d\'Oô, page sur le village', url: 'https://oo.fr/village.html' },
+    { y: 1927, s: 6, titre: 'Le lac protégé', recit: 'Au mois de mai, le lac d\'Oô est classé parmi les grands paysages.', src: 'Mairie d\'Oô, page sur le village', url: 'https://oo.fr/village.html' },
+    { y: 2013, s: 5, titre: 'L\'inondation', recit: 'En juin, des torrents d\'eau frappent durement le village.', src: 'Luchon d\'antan, livret sur la vallée d\'Oô', url: 'https://luchon.dantan.guide/doc/La_Vallee_dOo-Le_Long_du_Lac_et_de_la_Neste_dOo.pdf' },
+  ] },
+  // Sajas
+  '31520': { L: [
+    { y: 1882, s: 6, titre: 'L\'église réparée', recit: 'On répare le porche et la façade de l\'église de Sajas. Le chantier avait commencé en 1878.', src: 'Ministère de la Culture, notice sur l\'église de Sajas', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094481' },
+    { y: 1896, s: 6, titre: 'Le clocher', recit: 'On répare le clocher fortifié de Sajas.', src: 'Ministère de la Culture, notice sur l\'église de Sajas', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094481' },
+  ] },
+  // Plagne
+  '31422': { L: [
+    { y: 1303, s: 0, titre: 'La ville neuve des Templiers', recit: 'Les Templiers de Montsaunès et Raimond d\'Aspet, un petit seigneur, fondent Plagne ensemble.', src: 'Volvestre Patrimoine, page sur Plagne', url: 'http://volvestre-patrimoine.info/07-de-plagne-au-vallon-de-poueges/' },
+    { y: 1530, s: 0, titre: 'Le village des potiers', recit: 'Vers cette année-là, les premiers potiers travaillent à Plagne. Le métier y fait vivre le village jusque vers 1840.', src: 'Volvestre Patrimoine, page sur Plagne', url: 'http://volvestre-patrimoine.info/07-de-plagne-au-vallon-de-poueges/' },
+    { y: 1895, s: 6, titre: 'L\'église change de place', recit: 'On démolit la vieille église du Moyen Âge. La nouvelle est bâtie ailleurs.', src: 'Volvestre Patrimoine, page sur Plagne', url: 'http://volvestre-patrimoine.info/07-de-plagne-au-vallon-de-poueges/' },
+  ] },
+  // Casties-Labrande
+  '31122': { L: [
+    { y: 1537, s: 0, titre: 'Une femme seigneur', recit: 'Le 23 mars, le parlement de Toulouse donne toute la seigneurie de Casties à Jeanne de Vacques.', src: 'Cœur de Garonne, brochure sur Casties-Labrande (2023)', url: 'https://cdt31.media.tourinsoft.eu/upload/maquette-brochure-VL-V3Casties-Labrande2023.pdf' },
+    { y: 1791, s: 10, titre: 'Casties et Labrande réunies', recit: 'Un mariage réunit les deux seigneuries de Casties et de Labrande.', src: 'Cœur de Garonne, brochure sur Casties-Labrande (2023)', url: 'https://cdt31.media.tourinsoft.eu/upload/maquette-brochure-VL-V3Casties-Labrande2023.pdf' },
+    { y: 1856, s: 10, titre: 'Le village au plus haut', recit: 'Casties-Labrande compte 430 habitants. Le village n\'en aura jamais autant ensuite.', src: 'Cœur de Garonne, brochure sur Casties-Labrande (2023)', url: 'https://cdt31.media.tourinsoft.eu/upload/maquette-brochure-VL-V3Casties-Labrande2023.pdf' },
+    { y: 1877, s: 6, titre: 'La croix de mission', recit: 'On dresse la croix de mission de Casties-Labrande.', src: 'Cœur de Garonne, brochure sur Casties-Labrande (2023)', url: 'https://cdt31.media.tourinsoft.eu/upload/maquette-brochure-VL-V3Casties-Labrande2023.pdf' },
+  ] },
+  // Nogaret
+  '31400': { L: [
+    { y: 1137, s: 0, titre: 'Le prieuré', recit: 'Arnald Izarn donne une terre à l\'abbaye de Sorèze, pour y bâtir un prieuré, une petite maison de moines.', src: 'Lauragais Patrimoine, page sur Nogaret', url: 'http://lauragais-patrimoine.fr/PATRIMOINE/WINTER/NOGARET.htm' },
+    { y: 1367, s: 0, titre: 'Le droit de bâtir un fort', recit: 'Le 14 février, les habitants reçoivent le droit de bâtir un fort. Le village s\'appelle alors Nogaret-le-Fort.', src: 'Lauragais Patrimoine, page sur Nogaret', url: 'http://lauragais-patrimoine.fr/PATRIMOINE/WINTER/NOGARET.htm' },
+    { y: 1585, s: 0, titre: 'La procession attaquée', recit: 'Le 4 août, pendant les guerres de Religion, des protestants attaquent la procession. Ils tuent le vicaire, deux consuls et plusieurs habitants.', src: 'Lauragais Patrimoine, page sur Nogaret', url: 'http://lauragais-patrimoine.fr/PATRIMOINE/WINTER/NOGARET.htm' },
+    { y: 1774, s: 10, titre: 'Une paroisse à part', recit: 'Le 5 janvier, Nogaret devient une paroisse. Jusque-là, le village dépendait de Montégut.', src: 'Lauragais Patrimoine, page sur Nogaret', url: 'http://lauragais-patrimoine.fr/PATRIMOINE/WINTER/NOGARET.htm' },
+    { y: 1845, s: 10, titre: 'Les fossés comblés', recit: 'On comble les fossés de l\'ancien fort. Il avait été détruit à la Révolution.', src: 'Lauragais Patrimoine, page sur Nogaret', url: 'http://lauragais-patrimoine.fr/PATRIMOINE/WINTER/NOGARET.htm' },
+  ] },
+  // Cazeaux-de-Larboust
+  '31133': { L: [
+    { y: 1796, s: 10, titre: 'La cloche', recit: 'C\'est la date de la cloche de l\'église de Cazeaux.', src: 'Ministère de la Culture, notice sur la cloche de Cazeaux', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000122' },
+    { y: 1824, s: 10, titre: 'La lanterne', recit: 'Une lanterne de procession de l\'église porte cette date. Il y en avait deux : l\'autre a été perdue.', src: 'Ministère de la Culture, notice sur les lanternes de Cazeaux', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000121' },
+    { y: 1850, s: 10, titre: 'Les forêts gagnées', recit: 'Le 15 juillet, la cour d\'appel de Toulouse donne raison aux communes contre le préfet. Elles gardent les forêts de la vallée du Lys.', src: 'Commune de Cazeaux-de-Larboust, monographie de l\'instituteur Jourtau (1885)', url: 'https://cazeauxdelarboust.fr/assets/doc/Monographie.pdf' },
+    { y: 1873, s: 6, titre: 'Les peintures retrouvées', recit: 'Le peintre Bertrand Bernard retrouve de vieilles peintures sur les murs de l\'église. Elles étaient cachées sous du blanc.', src: 'Fondation du patrimoine, page sur l\'église de Cazeaux', url: 'https://www.fondation-patrimoine.org/les-projets/eglise-sainte-anne-a-cazeaux-de-larboust/105389' },
+  ] },
+  // Peyrissas
+  '31414': { L: [
+    { y: 1249, s: 0, titre: 'L\'abbaye change de maître', recit: 'L\'abbaye de Peyrissas est placée sous l\'autorité de celle de Lézat.', src: 'Ministère de la Culture, notice sur l\'église de Peyrissas', url: 'https://www.pop.culture.gouv.fr/notice/merimee/PA00094417' },
+    { y: 1926, s: 6, titre: 'Sauver les chapiteaux', recit: 'Vers cette année-là, le maire veut vendre deux chapiteaux, des pierres sculptées de l\'église. Des villageois s\'y opposent.', src: 'Sauvegarde de l\'art français, page sur Peyrissas', url: 'https://www.sauvegardeartfrancais.fr/projets/peyrissas-eglise-saint-roch/' },
+    { y: 2004, s: 5, titre: 'Le clocher', recit: 'L\'association Sauvegarde de l\'art français donne 4 000 euros pour restaurer le clocher.', src: 'Sauvegarde de l\'art français, page sur Peyrissas', url: 'https://www.sauvegardeartfrancais.fr/projets/peyrissas-eglise-saint-roch/' },
+  ] },
+  // Castillon-de-Larboust
+  '31123': { L: [
+    { y: 1579, s: 0, titre: 'La vieille cloche', recit: 'C\'est la date de la plus ancienne cloche de Castillon.', src: 'Ministère de la Culture, notice sur la cloche de 1579', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000101' },
+    { y: 1789, s: 10, titre: 'Une autre cloche', recit: 'Le fondeur Solano fait une autre cloche pour l\'église de Castillon.', src: 'Ministère de la Culture, notice sur la cloche de 1789', url: 'https://www.pop.culture.gouv.fr/notice/palissy/PM31000102' },
+  ] },
 };
 const nb = (n) => n.toLocaleString('fr-FR');
 export const decorDe = (y) => y < 1700 ? 0 : y < 1860 ? 10 : y < 1919 ? 2 : y < 1930 ? 3 : y < 1939 ? 13 : y < 1945 ? 8 : y < 1960 ? 12 : 5;
